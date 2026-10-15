@@ -5,7 +5,7 @@ TURBZ has three kinds of progress:
 | | Belongs to | Kept when your witch dies? |
 | --- | --- | --- |
 | **Character level** (no cap) | This witch | No, a new witch starts at 1 |
-| **Skills** (15 of them, no cap) | Your account | Yes |
+| **Skills** (32 of them, no cap) | Your account | Yes |
 | **Account level** (no cap) and **perks** | Your account | Yes |
 
 ## Character level
@@ -45,7 +45,7 @@ Spend skill points in **Verses** (**V**, Library tab):
 
 - **Unlock** a new verse for 1 point. **Any verse in the game** can be unlocked by any class. It goes straight onto your bar if there is room.
 - **Rank up** a verse for 1 point. Ranks 1–5 are **+15%** each (rank 5 = ×1.6). Ranks past 5 keep stacking at **+8%** each.
-- **Ghost slot:** 1 point lets one more spirit follow you (up to 7 extra). See [Spirits](Spirits).
+- Ghost slots are gone: 3 ghosts go out with you, 6 ride in your party, and a Ghost Box holds the rest. Points spent on ghost slots were refunded. See [Spirits](Spirits).
 
 Your **loadout** holds up to **9** equipped verses, and only those are used. Reorder or swap them in the Loadout tab. Hotkeys 1–9 follow that order.
 
@@ -54,6 +54,10 @@ Your **loadout** holds up to **9** equipped verses, and only those are used. Reo
 Skills are **account-wide** and stay through every death and both modes. Each gives a bonus per level with no level cap. Chance and reduction bonuses (fishing, magic cooldown, survival, cooking, and the rest) bend once they pass their old knee so they keep stacking without hitting 100% or a free shop. Damage, sell price, wayfinding speed, mining and woodcutting stay linear. Train them by doing the thing. Your class's **aptitude** speeds up or slows down each one, and **Hardcore gives 2.4× skill experience**.
 
 **Wayfinding**, **Survival** and **Cooking** are the exploration and camp skills. Wayfinding works in both modes. Survival and Cooking only pay off in Hardcore, because only Hardcore has hunger, thirst, rest and campfire recipes. You can still train them there and keep them if you go back to TurboHunt, the same way Adventuring's healing only works in TurboHunt.
+
+**Element masteries.** Every element has its own skill: Normal, Fire, Water, Earth, Air, Electric, Ice, Void, Light, Spirit and Ghoul Mastery. Casting a verse trains the mastery of its element (your ghosts' casts train it a little too). Each level gives +0.6% damage with that element's verses, yours and your ghosts', and a small cooldown cut.
+
+**Activity skills.** Building (camp pieces may refund a material), Ghostkeeping (ghost damage and health; trained by your ghosts fighting), Evasion (a chance to slip hits; trained by dodging), Bounty Hunting (damage against bounties, witches and hunters), Skinning (extra meat and hide) and Looting (Hardcore chests hold more and last longer).
 
 | Skill | Effect at level L (per level above 1) | At level 100 | At level 400 | Main ways to train |
 | --- | --- | --- | --- | --- |
@@ -72,6 +76,23 @@ Skills are **account-wide** and stay through every death and both modes. Each gi
 | **Wayfinding** | +… movement speed. 0.075% per level, no cap. | +7.4% movement speed | +29.9% movement speed | Walking (+1 per 10 tiles), first visit to a town (+30) or continent (+20). Fast travel gives none |
 | **Survival** | … slower hunger, thirst and rest drain (Hardcore). 0.2% per level. Past 50% it still slows you, but the bars never stop draining. | 19.8% slower hunger, thirst and rest drain (Hardcore) | 65.4% slower hunger, thirst and rest drain (Hardcore) | Hardcore: eating or drinking (+3), collecting water (+3), building a campfire (+12), waking rested (+15), living through a night (+40) |
 | **Cooking** | … chance a campfire recipe makes a second portion (Hardcore). 0.15% per level. Past 50% the chance still climbs, but it never reaches 85%. | 14.8% chance a campfire recipe makes a second portion (Hardcore) | 57.7% chance a campfire recipe makes a second portion (Hardcore) | Hardcore: campfire recipes (cook meat +8, cook fish +10, purify water +6) |
+| **Building** | … chance a wall, bed, campfire or Ghost Box refunds one material. 0.25% per level. Past 50% the chance still climbs, but it never reaches 85%. | 24.8% chance a wall, bed, campfire or Ghost Box refunds one material | 70.5% chance a wall, bed, campfire or Ghost Box refunds one material |  |
+| **Ghostkeeping** | Your ghosts deal +… damage and have +0.3% health. 0.4% and 0.3% per level, no cap. | Your ghosts deal +39.6% damage and have +29.7% health | Your ghosts deal +159.6% damage and have +119.7% health |  |
+| **Evasion** | … chance to slip a hit that lands on you. 0.05% per level. Past 15% the chance still climbs, but it never reaches 35%. | 5.0% chance to slip a hit that lands on you | 19.0% chance to slip a hit that lands on you |  |
+| **Bounty Hunting** | +… damage against bounties, witches and hunters. 0.5% per level, no cap. | +49.5% damage against bounties, witches and hunters | +199.5% damage against bounties, witches and hunters |  |
+| **Skinning** | … chance a hunted animal gives one more meat and hide. 0.3% per level. Past 60% the chance still climbs, but it never reaches 90%. | 29.7% chance a hunted animal gives one more meat and hide | 80.0% chance a hunted animal gives one more meat and hide |  |
+| **Looting** | … chance a loot chest holds one extra supply, and chests last +1 s. 0.15% per level (bends past 40%, never 75%) and 0.5 s per level. | 14.8% chance a loot chest holds one extra supply, and chests last +50 s | 52.7% chance a loot chest holds one extra supply, and chests last +200 s |  |
+| **Normal Mastery** | +… damage with Normal verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Normal verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Normal verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Fire Mastery** | +… damage with Fire verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Fire verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Fire verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Water Mastery** | +… damage with Water verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Water verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Water verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Earth Mastery** | +… damage with Earth verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Earth verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Earth verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Air Mastery** | +… damage with Air verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Air verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Air verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Electric Mastery** | +… damage with Electric verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Electric verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Electric verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Ice Mastery** | +… damage with Ice verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Ice verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Ice verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Void Mastery** | +… damage with Void verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Void verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Void verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Light Mastery** | +… damage with Light verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Light verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Light verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Spirit Mastery** | +… damage with Spirit verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Spirit verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Spirit verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
+| **Ghoul Mastery** | +… damage with Ghoul verses (yours and your ghosts'), and their cooldowns are 0.1% shorter. 0.6% damage per level, no cap. Cooldown is 0.05% per level; past 20% it still climbs but never reaches 40%. | +59.4% damage with Ghoul verses (yours and your ghosts'), and their cooldowns are 5.0% shorter | +239.4% damage with Ghoul verses (yours and your ghosts'), and their cooldowns are 20.0% shorter |  |
 
 ### Skill experience curve
 

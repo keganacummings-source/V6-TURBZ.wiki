@@ -28,7 +28,7 @@ Your power is **smoothed**. When you get stronger, foes catch up over about **5 
 | **Minion (summons, bounty spirits)** | 2 | 3.5% | +1 | 2.4 | 4.7% | +3 |
 | **Boss** | 10 | 10.5% | +4 | 12 | 14.2% | +6 |
 | **Evil witch** | 9 | 9.0% | +3 | 10.8 | 12.2% | +5 |
-| **Bounty mark (tier 1)** | 8 | 7.0% | +4 | 9.6 | 9.5% | +6 |
+| **Bounty mark (tier 1)** | 9 | 12.0% | +4 | 10.8 | 16.2% | +6 |
 | **Hunter (Wanted 1)** | 3 | 4.2% | +3 | 3.6 | 5.7% | +5 |
 
 - **Rarity** adds +0.75 hits, +1% hit share, +1 level and more speed per step (minions +0.25 hits and +0.3% per step).
