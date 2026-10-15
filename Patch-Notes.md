@@ -2,6 +2,13 @@
 
 The latest changes, newest first. This page is generated from the game's README.
 
+## Gear FX, ghost FX and uncapped skills
+
+- **Gear FX spread out.** Each slot owns a part of the body, and ordinary pieces show a small pattern at their own spot instead of all orbiting the chest. Only Epic+ outfits get one quiet ground ring.
+- **Signatures.** Rare (45%), Epic (75%) and Legendary (always) pieces roll their slot's signature, in the piece's element and accent: chest → wings (feathered, demon, crystal, spirit), legs → a tail (demon, flame whip, wisp, orb chain), feet → a trail (afterimages, footprints, ribbon, spark wake), head → a crown (halo, horns, shard crown, third eye), relic → a familiar (orb, star, moon), weapon → an imbue that adds a layer to every verse you cast (echo twin, extra burst, sigils, comet copy). The Bag names each piece's FX. Code: `fxTrait` in `fx-gene.ts`, `gear-fx.ts`, `imbueLayer` in `combat-fx.ts`.
+- **Ghost FX** (`ghost-fx.ts`), for your ghosts and enemy witches' ghosts, read from the ghost itself: element particles, rarity (count, crest, glow), level (spread), speed (pace and a speed streak), health (a guard ring) and shiny (rainbow). Rare+ and shiny ghosts imbue their own verses. The Spirits window describes each ghost's FX.
+- **Skills have no caps.** Every bend on skill bonuses is gone. Extra-roll chances go past 100% (each full 100% is a guaranteed extra), speed-ups are rates that improve forever (+100% = twice as fast), catching past 100% raises shiny odds and ghost health, and Evasion is a rating. Helpers: `procs`, `rateMult`, `ratingChance` in `overmax.ts`.
+
 ## Camps, ghosts, chests and skills update
 
 - **Veilreach is the base map.** The 500×500 world is embedded in the game (`src/game/maps/veilreach.json`) instead of fetched at startup, and the old generated overworld is no longer used. Fixed: leaving to the main menu and rejoining used to load the old map.
