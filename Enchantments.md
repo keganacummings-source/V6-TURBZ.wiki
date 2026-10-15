@@ -40,7 +40,7 @@ Every roll varies ±12%.
 | **Afterglow** | Armor | 20 (flat) | Restore 8.0 health when a foe falls (Afterglow 20 × 0.4). | Yes, up to 16 |
 | **Boss Bane** | Weapon | 28 | +28% damage to bosses. | Yes, up to 20 |
 | **Shroom Sense** | Any | 30 | Shroom Sense 30. At 20 or more, mushroom nodes drop one extra reagent. | Yes, up to 24 |
-| **Echo Guard** | Armor | 12 | 12% chance to ignore an entire hit. All Echo Guard together cannot rise above 40%. | Yes, up to 10 |
+| **Echo Guard** | Armor | 12 | 12% chance to ignore an entire hit. Past 40% combined, extra Echo Guard still helps but bends and never reaches 75%. | Yes, up to 10 |
 | **Spark of Life** | Armor | 40 (flat) | +40 maximum health. | Yes, up to 40 |
 | **Typed Edge** | Weapon | 16 | +16% damage when the attack type matches a worn piece (Typed Edge is added as a fraction: 16 ÷ 100). | Yes, up to 12 |
 | **Whetstone** | Weapon | 220 (flat) | +220 weapon damage, before level and skill multipliers. | No |
@@ -51,15 +51,15 @@ Every roll varies ±12%.
 | **Execute** | Weapon | 20 | +20% damage to foes under 35% health. | No |
 | **Giant Bane** | Weapon | 20 | +20% damage to foes above your level. | No |
 | **Last Stand** | Armor | 18 | +18% damage while you are under 40% health. | No |
-| **Crit Force** | Weapon | 18 | Critical hits deal +18% extra damage. All Crit Force together cannot add more than 80%. | No |
+| **Crit Force** | Weapon | 18 | Critical hits deal +18% extra damage. Past +80% combined, extra Crit Force still helps but bends and never reaches +97%. | No |
 | **Leech** | Weapon | 8 | Heal for 8% of the damage you deal. | No |
 | **Armor Crack** | Weapon | 80 (flat) | Ranged hits ignore 80 armor. | No |
 | **Plating** | Armor | 160 (flat) | +160 armor. | No |
 | **Vitality** | Armor | 280 (flat) | +280 maximum health. | No |
-| **Thorns** | Armor | 10 | Return 10% of damage taken to the nearest foe. All Thorns together cannot return more than 35%. | No |
+| **Thorns** | Armor | 10 | Return 10% of damage taken to the nearest foe. Past 35% combined, extra Thorns still help but bend and never reach 60%. | No |
 | **Deep Sip** | Relic | 16 | Potions restore 16% more health. | No |
-| **Swift Step** | Any | 12 | +12% movement speed. All Swift Step together cannot rise above 45%. | No |
-| **Focus** | Relic | 12 | Spell cooldowns are 12% shorter. All Focus together cannot shorten spells by more than 35%. | No |
+| **Swift Step** | Any | 12 | +12% movement speed. Past +45% combined, extra Swift Step still helps but bends and never reaches +85%. | No |
+| **Focus** | Relic | 12 | Spell cooldowns are 12% shorter. Past 35% combined, extra Focus still helps but bends and never reaches 70%. | No |
 | **Fortune** | Relic | 24 | +12.0% gear drop chance, stacking with Loot Find (Fortune 24 ÷ 200). | No |
 
 ## Caps on combined totals
