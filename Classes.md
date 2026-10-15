@@ -169,7 +169,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Passive | Discipline: never dozes, always breathing. |
 | Signature verse | Hundred Palm |
 | Starting verses | Hundred Palm, Measured Strike, Salt Riposte, Salt Roll, Flowing Step |
-| Skill aptitudes | Physical ×1.5, Adventuring ×1.3, Trading ×0.7 |
+| Skill aptitudes | Physical ×1.5, Adventuring ×1.3, Trading ×0.7, Wayfinding ×1.3 |
 
 #### Bloodrager
 
@@ -276,7 +276,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Passive | Cannot be rooted. Cannot sit still. |
 | Signature verse | Cyclone |
 | Starting verses | Cyclone, Ghost Gust, Banshee Reel, Gale Dash, Crow Hop |
-| Skill aptitudes | Adventuring ×1.5, Hunting ×1.2, Mining ×0.6 |
+| Skill aptitudes | Adventuring ×1.5, Hunting ×1.2, Mining ×0.6, Wayfinding ×1.5 |
 
 #### Seraph
 
@@ -291,7 +291,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Passive | Wings: the ground cannot hold it. |
 | Signature verse | Wingburst |
 | Starting verses | Wingburst, Dawn Lance, Lantern Vault, Halo Mend, Feather Glide |
-| Skill aptitudes | Adventuring ×1.5, Magic ×1.2, Mining ×0.6 |
+| Skill aptitudes | Adventuring ×1.5, Magic ×1.2, Mining ×0.6, Wayfinding ×1.5 |
 
 #### Moonhopper
 
@@ -306,7 +306,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Passive | Too bouncy to pin down. |
 | Signature verse | Moon Hop |
 | Starting verses | Moon Hop, Moon Hook, Crow Hop, Pirouette, Gale Dash |
-| Skill aptitudes | Adventuring ×1.5, Fishing ×1.2, Catching ×1.2, Mining ×0.6 |
+| Skill aptitudes | Adventuring ×1.5, Fishing ×1.2, Catching ×1.2, Mining ×0.6, Wayfinding ×1.5 |
 
 #### Bladedancer
 
@@ -321,7 +321,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Passive | Moving fast keeps every verse fresh. |
 | Signature verse | Whirling Veil |
 | Starting verses | Whirling Veil, Grave Waltz, Banshee Reel, Pirouette, Fleetfoot |
-| Skill aptitudes | Social ×1.4, Adventuring ×1.3, Mining ×0.7 |
+| Skill aptitudes | Social ×1.4, Adventuring ×1.3, Mining ×0.7, Wayfinding ×1.3 |
 
 ### Casters
 

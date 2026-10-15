@@ -5,7 +5,7 @@ TURBZ has three kinds of progress:
 | | Belongs to | Kept when your witch dies? |
 | --- | --- | --- |
 | **Character level** (1–400) | This witch | No, a new witch starts at 1 |
-| **Skills** (12 of them, 1–400) | Your account | Yes |
+| **Skills** (15 of them, 1–400) | Your account | Yes |
 | **Account level** (1–40) and **perks** | Your account | Yes |
 
 ## Character level
@@ -53,6 +53,8 @@ Your **loadout** holds up to **9** equipped verses, and only those are used. Reo
 
 Skills are **account-wide** and stay through every death and both modes. Each gives a small bonus per level with no cap until level 400. Train them by doing the thing. Your class's **aptitude** speeds up or slows down each one, and **Hardcore gives 2.4× skill experience**.
 
+**Wayfinding**, **Survival** and **Cooking** are the exploration and camp skills. Wayfinding works in both modes. Survival and Cooking only pay off in Hardcore, because only Hardcore has hunger, thirst, rest and campfire recipes. You can still train them there and keep them if you go back to TurboHunt, the same way Adventuring's healing only works in TurboHunt.
+
 | Skill | Effect at level L (per level above 1) | At level 100 | At level 400 | Main ways to train |
 | --- | --- | --- | --- | --- |
 | **Mining** | +… materials from each node. 0.3% per level, no cap, up to level 400. | +29.7% materials from each node | +119.7% materials from each node | Mining ore nodes (+14 XP) |
@@ -67,6 +69,9 @@ Skills are **account-wide** and stay through every death and both modes. Each gi
 | **Adventuring** | Out of combat, restore 1.5 health per second. The formula is 1.2 + level × 0.15. | Out of combat, restore 16.2 health per second | Out of combat, restore 61.2 health per second | New regions (+10), shrines (+6/+30), quests (+24), contracts (12–45), dodging hits (+1) |
 | **Physical** | +… damage with physical weapons. 2% per level, no cap. | +198% damage with physical weapons | +798% damage with physical weapons | Casting melee/ranged verses (+2), hunting animals (+4) |
 | **Magic** | +… spell damage, and spell cooldowns are 0.1% shorter. Damage is 2.5% per level. Cooldown reduction is 0.113% per level and stops at 45%. | +248% spell damage, and spell cooldowns are 11.2% shorter | +998% spell damage, and spell cooldowns are 45.0% shorter | Casting spells and channels (+3) |
+| **Wayfinding** | +… movement speed. 0.075% per level, about +30% at level 400. | +7.4% movement speed | +29.9% movement speed | Walking (+1 per 10 tiles), first visit to a town (+30) or continent (+20). Fast travel gives none |
+| **Survival** | … slower hunger, thirst and rest drain (Hardcore). 0.2% per level, cap 50%. | 19.8% slower hunger, thirst and rest drain (Hardcore) | 50.0% slower hunger, thirst and rest drain (Hardcore) | Hardcore: eating or drinking (+3), collecting water (+3), building a campfire (+12), waking rested (+15), living through a night (+40) |
+| **Cooking** | … chance a campfire recipe makes a second portion (Hardcore). 0.15% per level, cap 50%. | 14.8% chance a campfire recipe makes a second portion (Hardcore) | 50.0% chance a campfire recipe makes a second portion (Hardcore) | Hardcore: campfire recipes (cook meat +8, cook fish +10, purify water +6) |
 
 ### Skill experience curve
 
@@ -131,7 +136,9 @@ Every point of character experience you earn also goes to your **account**. Each
 ## Under the hood
 
 - **Max health** = (78 + 12 × level + Spark of Life + Vitality) × (1 + Vitality class stat %), never below 20.
-- **Movement speed** = 118 px/s × class Agility (never below ×0.5) × 1.45 while Swift × (1 + Swift Step %, at most +45%). Soak ×0.62. Hardcore exhaustion (rest under 15) ×0.7.
+- **Movement speed** = 118 px/s × class Agility (never below ×0.5) × 1.45 while Swift × (1 + Swift Step %, at most +45%) × (1 + 0.075% × Wayfinding levels above 1). Soak ×0.62. Hardcore exhaustion (rest under 15) ×0.7.
+- **Survival** multiplies how fast hunger, thirst and rest drain by (1 − 0.2% × Survival levels above 1), never below ×0.5. Empty bars still hurt as much; they just take longer to empty.
+- **Cooking** gives a campfire recipe a (0.15% × Cooking levels above 1) chance, at most 50%, to make a second portion for free.
 - **Out-of-combat healing** (TurboHunt) = (1.2 + 0.15 × Adventuring level) per second × (1 + class Recovery %).
 - The **Afterglow** enchantment heals 0.4 health per point whenever a foe falls (TurboHunt).
 - At level 400 experience stops; skills keep going.
