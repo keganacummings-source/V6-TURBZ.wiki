@@ -1695,7 +1695,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Kit
 
 - The list of verses an enemy can use. — [Enemies › Enemy kits](Enemies#enemy-kits)
-- *Mentioned in:* [Bounties](Bounties) ([In short](Bounties#in-short)) · [Combat Overview](Combat-Overview) ([The enemy's side](Combat-Overview#the-enemys-side)) · [Enemies](Enemies) ([In short](Enemies#in-short), [Enemy kits](Enemies#enemy-kits)) · [Patch Notes](Patch-Notes) ([Combat pace, free movement & smoother worlds](Patch-Notes#combat-pace-free-movement--smoother-worlds), [UI remake (V6.2)](Patch-Notes#ui-remake-v62), [Balance patch (V6.1)](Patch-Notes#balance-patch-v61)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood))
+- *Mentioned in:* [Bounties](Bounties) ([In short](Bounties#in-short)) · [Combat Overview](Combat-Overview) ([The enemy's side](Combat-Overview#the-enemys-side)) · [Enemies](Enemies) ([In short](Enemies#in-short), [Enemy kits](Enemies#enemy-kits)) · [Game Modes](Game-Modes) (top) · [Patch Notes](Patch-Notes) ([Combat pace, free movement & smoother worlds](Patch-Notes#combat-pace-free-movement--smoother-worlds), [UI remake (V6.2)](Patch-Notes#ui-remake-v62), [Balance patch (V6.1)](Patch-Notes#balance-patch-v61)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Kit%22&type=wikis)
 
 ### Knock-out
