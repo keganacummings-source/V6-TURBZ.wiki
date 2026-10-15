@@ -1,0 +1,137 @@
+# Leveling and Skills
+
+TURBZ has three kinds of progress:
+
+| | Belongs to | Kept when your witch dies? |
+| --- | --- | --- |
+| **Character level** (1–400) | This witch | No, a new witch starts at 1 |
+| **Skills** (12 of them, 1–400) | Your account | Yes |
+| **Account level** (1–40) and **perks** | Your account | Yes |
+
+## Character level
+
+Kill foes for experience. Each level:
+
+- **+12 max health** (before multipliers);
+- **+4.5% damage**;
+- **3 skill points** to spend on verses;
+- a **full heal** in TurboHunt.
+
+The cap is **level 400**.
+
+| Character level | XP to next level |
+| --- | --- |
+| 1 | 30 |
+| 2 | 35 |
+| 3 | 41 |
+| 5 | 56 |
+| 10 | 123 |
+| 15 | 270 |
+| 20 | 592 |
+| 30 | 1,074 |
+| 50 | 1,836 |
+| 75 | 2,790 |
+| 100 | 3,743 |
+| 150 | 5,649 |
+| 200 | 7,555 |
+| 300 | 11,367 |
+| 399 | 15,142 |
+
+The curve grows 17% per level up to level 20, then slowly after that.
+
+### Skill points and verse ranks
+
+Spend skill points in **Verses** (**V**, Library tab):
+
+- **Unlock** a new verse for 1 point. **Any verse in the game** can be unlocked by any class. It goes straight onto your bar if there is room.
+- **Rank up** a verse for 1 point, up to rank 5. Each rank is **+15%** to that verse's damage, heals and shields (rank 5 = ×1.6).
+- **Ghost slot:** 1 point lets one more spirit follow you (up to 7 extra). See [Spirits](Spirits).
+
+Your **loadout** holds up to **9** equipped verses, and only those are used. Reorder or swap them in the Loadout tab. Hotkeys 1–9 follow that order.
+
+## Skills
+
+Skills are **account-wide** and stay through every death and both modes. Each gives a small bonus per level with no cap until level 400. Train them by doing the thing. Your class's **aptitude** speeds up or slows down each one, and **Hardcore gives 2.4× skill experience**.
+
+| Skill | Effect at level L (per level above 1) | At level 100 | At level 400 | Main ways to train |
+| --- | --- | --- | --- | --- |
+| **Mining** | +… materials from each node. 0.3% per level, no cap, up to level 400. | +29.7% materials from each node | +119.7% materials from each node | Mining ore nodes (+14 XP) |
+| **Woodcutting** | +… materials from each node. 0.3% per level, no cap, up to level 400. | +29.7% materials from each node | +119.7% materials from each node | Chopping trees (+14 XP) |
+| **Hunting** | +… damage against wild foes. 0.2% per level, no cap. | +19.8% damage against wild foes | +79.8% damage against wild foes | Every kill (+10, bosses +28, bounties +24+2×tier) |
+| **Catching** | +… chance a fallen foe stays as a spirit. 0.12% per level. | +11.9% chance a fallen foe stays as a spirit | +47.9% chance a fallen foe stays as a spirit | A spirit staying after a fight (+16) |
+| **Trading** | Sell prices +…. Shops charge 99.9% of the list price. 0.2% sell and 0.125% off per level. Shops never go below 50%. | Sell prices +19.8% | Sell prices +79.8% | Buying (+4), selling gear (+8), selling materials (+10) |
+| **Fishing** | Bites come … sooner. 0.175% per level, cap 70%. | Bites come 17.3% sooner | Bites come 69.8% sooner | Landing a fish (+16), cooking a fish meal (+18) |
+| **Social** | Quest kyo +…. 0.15% per level. | Quest kyo +14.8% | Quest kyo +59.8% | Finishing story quests (+12) and contracts (+8) |
+| **Shroom** | … chance a patch drops one extra reagent. 0.2% per level, cap 80%. | 19.8% chance a patch drops one extra reagent | 79.8% chance a patch drops one extra reagent | Picking mushroom patches (+16) |
+| **Alchemy** | … chance to brew a second dose. 0.125% per level, cap 50%. | 12.4% chance to brew a second dose | 49.9% chance to brew a second dose | Brewing (+18), stitching gear (+22) |
+| **Adventuring** | Out of combat, restore 1.5 health per second. The formula is 1.2 + level × 0.15. | Out of combat, restore 16.2 health per second | Out of combat, restore 61.2 health per second | New regions (+10), shrines (+6/+30), quests (+24), contracts (12–45), dodging hits (+1) |
+| **Physical** | +… damage with physical weapons. 2% per level, no cap. | +198% damage with physical weapons | +798% damage with physical weapons | Casting melee/ranged verses (+2), hunting animals (+4) |
+| **Magic** | +… spell damage, and spell cooldowns are 0.1% shorter. Damage is 2.5% per level. Cooldown reduction is 0.113% per level and stops at 45%. | +248% spell damage, and spell cooldowns are 11.2% shorter | +998% spell damage, and spell cooldowns are 45.0% shorter | Casting spells and channels (+3) |
+
+### Skill experience curve
+
+| Skill level | XP to next level |
+| --- | --- |
+| 1 | 40 |
+| 2 | 44 |
+| 5 | 62 |
+| 10 | 110 |
+| 20 | 344 |
+| 30 | 1,069 |
+| 50 | 2,037 |
+| 100 | 4,134 |
+| 200 | 8,328 |
+| 300 | 12,523 |
+| 399 | 16,675 |
+
+## Account level and perks
+
+Every point of character experience you earn also goes to your **account**. Each account level gives **5 perk points** (account level cap 40). Spend them in **Skills** (**K**, Account perks tab). Perks are permanent copies of gear enchantments that stack with your gear.
+
+| Account level | Account XP to next level |
+| --- | --- |
+| 1 | 140 |
+| 2 | 184 |
+| 3 | 243 |
+| 5 | 425 |
+| 8 | 977 |
+| 10 | 1,703 |
+| 15 | 6,825 |
+| 20 | 27,354 |
+| 25 | 109,623 |
+| 30 | 439,310 |
+| 35 | 1,760,522 |
+| 39 | 5,344,873 |
+
+### Perks
+
+| Perk | Each point | Max points |
+| --- | --- | --- |
+| **Double Strike** | +1% chance that an attack or spell hits a second time (the total chance cannot rise above 85%) | 12 |
+| **Second Chance** | one survival at 1 health instead of dying, once per life | 1 |
+| **Loot Find** | +0.5% chance that a fallen foe drops gear (1 Loot Find ÷ 200) | 20 |
+| **XP Boost** | +1% experience from fights | 20 |
+| **Catch Boost** | +0.45% chance a fallen foe stays as a spirit (1 Catch Boost ÷ 220) | 20 |
+| **Kyo Magnet** | +1% kyo dropped by foes | 20 |
+| **Ward** | 0.625% less damage taken (Ward ÷ 160, and the reduction cannot rise above 45%) | 16 |
+| **Might** | +1% damage on every attack and spell | 20 |
+| **Swift** | 1% shorter cooldowns (cannot shorten by more than 40%) and 1 turn-speed per 8 Swift | 16 |
+| **Harvest** | +1% ore, timber, and mushrooms from every node | 20 |
+| **Fish Luck** | 1% sooner bites (all Fish Luck together cannot pass 75% sooner) | 20 |
+| **Shop Charm** | about 0.7% off every shop price (Shop Charm ÷ 140) | 20 |
+| **Merchant Tongue** | +1% kyo when you sell gear or materials | 20 |
+| **Crit Edge** | +1% critical chance | 12 |
+| **Afterglow** | +0.4 health whenever a foe falls | 16 |
+| **Boss Bane** | +1% damage to bosses | 20 |
+| **Shroom Sense** | 1 Shroom Sense. At 20 total, mushroom nodes drop one extra reagent | 24 |
+| **Echo Guard** | +1% chance to ignore an entire hit (the chance cannot rise above 40%) | 10 |
+| **Spark of Life** | +2 maximum health | 40 |
+| **Typed Edge** | +1% damage when your attack type matches a piece you are wearing | 12 |
+
+## Under the hood
+
+- **Max health** = (78 + 12 × level + Spark of Life + Vitality) × (1 + Vitality class stat %), never below 20.
+- **Movement speed** = 118 px/s × class Agility (never below ×0.5) × 1.45 while Swift × (1 + Swift Step %, at most +45%). Soak ×0.62. Hardcore exhaustion (rest under 15) ×0.7.
+- **Out-of-combat healing** (TurboHunt) = (1.2 + 0.15 × Adventuring level) per second × (1 + class Recovery %).
+- The **Afterglow** enchantment heals 0.4 health per point whenever a foe falls (TurboHunt).
+- At level 400 experience stops; skills keep going.
