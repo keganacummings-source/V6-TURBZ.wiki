@@ -2,6 +2,16 @@
 
 The latest changes, newest first. This page is generated from the game's README.
 
+## Hardcore respawn & fast travel
+
+- **Hardcore wakes you at the world's starting point.** A new witch no longer starts in a random tavern: she wakes at the hearth in Hearthmere's capital. TurboHunt still wakes you at a random tavern.
+- **Fast travel from the map (M), Hardcore only.** Towns you have walked into (plus the starting capital) get a white ring. Click one, then **Travel** to jump there. **Pin instead** drops a pin as before.
+  - Overworld only, and not while in a fight or a duel.
+  - Visited towns are kept when a witch dies.
+  - Free, no cooldown.
+- Every town you stand in is now remembered, even when a smaller landmark area sits inside it.
+- Code: `rebirth()`, `fastTravelTowns()`, `fastTravelTo()` in `src/game/engine.ts`; the click prompt is in `MapPanel` (`src/components/game-panels.tsx`).
+
 ## Veilreach is the world & new map
 
 - **Veilreach replaces both old overworlds** (TurboHunt and Hardcore). New hunters wake in Hearthmere's capital. Older saves on the old world wake at the new hearth once. Their campfires, logs and open rifts on the old world are cleared, because those spots no longer exist. Progress made on Veilreach while it was a separate map carries over.
