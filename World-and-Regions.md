@@ -84,6 +84,7 @@ Talk to NPCs by walking up and pressing **E**, or clicking them. The first time 
 | **Cantor Brine** | Tide shrine | Quest, Companionship | Water shrine keeper |
 | **Warden Sleet** | Frost shrine | Quest, Companionship | Ice shrine keeper |
 | **Ash Cantor Vesper** | Kiln shrine | Quest | Fire shrine keeper |
+| **Namida** | Tearwright | Talk | — |
 
 Companions fight beside you:
 

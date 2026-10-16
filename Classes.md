@@ -475,6 +475,21 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Starting verses | Royal Decree, Focus Lance, Three-Ward, Summon Bell, Royal Procession |
 | Skill aptitudes | Looting ×2.5 |
 
+#### Namida
+
+*A weeping bride of the veil. Her tears open a blank path.* Forge your own class through her rite. Grinds Ghostkeeping.
+
+|  |  |
+| --- | --- |
+| Element / race | Spirit · Vesper |
+| Role | Support |
+| Buffs | +22% Recovery, +16% Arcana, +8% Insight, +5% Affinity, Immune to Gloom |
+| Drawbacks | -12% Might, -6% Guard |
+| Passive | Speak her name and she weaves a class that did not exist. |
+| Signature verse | Soul Mend |
+| Starting verses | Soul Mend, Grave Whisper, Phantom Hands, Grave Waltz, Spirit Glide |
+| Skill aptitudes | Ghostkeeping ×2.5 |
+
 ### Marksmans
 
 #### Pathfinder
