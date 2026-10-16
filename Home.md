@@ -20,7 +20,7 @@ The tables (verses, classes, enemies, items, sets, enchantments and more) are **
 1. [Getting Started](Getting-Started): your first hour, step by step.
 2. [Controls and Interface](Controls-and-Interface): keys, windows and the HUD.
 3. [Combat Overview](Combat-Overview): how fights actually work.
-4. [Game Modes](Game-Modes): TurboHunt or Hardcore?
+4. [Game Modes](Game-Modes): TurboHunt, Hardcore, or Last Man Standing?
 
 ## Topics
 
@@ -38,11 +38,14 @@ The tables (verses, classes, enemies, items, sets, enchantments and more) are **
 
 ## The game at a glance
 
-- 29 playable **classes**, each with its own element, stats, passive and starting verses.
-- 144 **verses** across 11 elements, each with its own tactic (strike, heavy, channel, blink, roll and more).
-- Gear from level 1 to 1000, in six qualities, with 46 kinds of **enchantments** and 100 **armor sets**.
-- Enemies that **scale to you** in real time, with their own stats, traits and move kits.
-- **Bounties**, **Bounty Stars** and **hunter squads** for players who want a fight.
-- **Hardcore**: one life, hunger, thirst, nights that make everything twice as strong, and the hidden Green Cave.
+- Dozens of playable **classes** across six roles, each with its own element, stats, passive and starting verses.
+- Hundreds of **verses** across 11 elements, each with its own tactic (strike, heavy, channel, blink, lunge, roll, aura and more).
+- Gear from level 1 to 1000, in six qualities, with dozens of **enchantments** in seven categories and 100 **armor sets**.
+- Enemies that **scale to you live**, with their own stats, traits and move kits — never below your level, never fixed.
+- **Bounties**, **Bounty Stars** and **hunter squads** for players who want a real fight.
+- **Hardcore**: one life, hunger, thirst, camp building, loot chests, nights that make everything twice as strong, and the hidden Green Cave.
+- **Last Man Standing**: you vs 99 AI rivals on Veilreach, Hardcore rules, always night, everyone starts at level 1.
+- **Every new life gets its own 500×500 generated world** — or keep the last one.
+- **No level caps, no skill caps, no rank caps.** Everything bends instead of stopping.
 
 See [Patch Notes](Patch-Notes) for what changed recently.
