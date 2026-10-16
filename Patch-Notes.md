@@ -2,6 +2,36 @@
 
 The latest changes, newest first. This page is generated from the game's README.
 
+## A world for every life, random elements, no multiplayer
+
+- **Every new life gets its own 500×500 world.** Making a character, or starting again after a death, rolls a new world from a random seed. The number of lands, towns, islands and everything else comes from that seed. The seed is saved with the character, and the built world is cached on the device (`src/game/life-world.ts`, IndexedDB store `worlds`). Leaving, logging out or coming back opens the same world, and it is never re-rolled on load. Another device rebuilds the identical world from the seed.
+- **Keep Current World.** The YOU DIED screen (and the next-witch screen) has a toggle that keeps the current world for the next life instead of rolling a new one. A new world clears what was pinned to the old ground: campfires, logs, rifts, a placed Ghost Box (refunded in TurboHunt; the ghosts inside are kept) and that world's quest progress.
+- Characters from before this update stay on Veilreach until they die. Last Man Standing still uses Veilreach. In the Map Builder, **Use for my next life** queues a saved world for your next new life instead of a random roll.
+- **Random elements:** on top of the 45% random-kind roll, half of all overworld foes roll a random element. It shows in their name ("Fire Kusa"), and their moves, colours and the ghost they drop all follow it.
+- **Multiplayer removed.** No lobbies, P2P play, party chat or player trading. The `/api/rtc` route and the signaling Durable Object are gone (wrangler migration `v4` deletes `SignalingRoom`). Accounts, cloud saves, leaderboards, the Shiny collection and the Discord bot stay.
+
+## World generator 3, shinies, Ascension & death screen
+
+- **World generator 3** (`src/game/map-gen.ts`). Every seed is a new main world.
+  - Lands come in different shapes (round, long, twin-lobed), each with its own climate shuffled from the seed, patches of a second climate inland, its own ruggedness, lakes, and rivers (lava in the Ashen lands) with bridges where the roads cross.
+  - Ten kinds of settlement: capitals, towns, harbours, villages, hamlets, forts, abbeys, market towns, mining camps and infested ruins. Each is laid out in one of five street plans (crossroads, grid, ring-walled, high street, scattered) and filled with houses, shops, inns, smithies, temples, manors, warehouses, barracks and huts, plus wells, statues, stalls, gardens, farm fields, orchards and graveyards. Roads branch between towns instead of all running to the capital.
+  - Sixteen kinds of landmark (ruins, standing stones, watchtowers, crystal spires, graveyards, huts, old gates, dragon bones, obelisks, shipwrecks, craters, groves, statue galleries…) and scattered scenery: boulders, ponds, bones, blooms. Anything that blocks keeps a free ring around it, so it never cuts a path.
+  - **Resource nodes are placed one at a time.** No more grids or forest blocks: each node needs two clear tiles around it, and what grows depends on the ground (trees in wet green country, ore by the hills, mushrooms in bog, bone and void, fishing spots on shores).
+  - Quest XP is now a real share of a level, and new quests come from forts, abbeys, markets, mines, hamlets and foragers.
+  - Veilreach has been rebuilt with the new generator. Hunters on the old map wake at the hearth once.
+- **Quests are checked to be finishable** (`src/game/quest-check.ts`): reachable givers and targets, foes that really spawn, enough nodes for gather steps. The generator repairs everything before it hands the map over. The Map Builder's Quests tab has **Check quests** and **Fix quests**, and Check map lists any quest that cannot be done.
+- **Map Builder: New main world, Surprise me, Play this map as main world.** A generated (or hand-made) world can replace Veilreach as the overworld on this device; Back to Veilreach undoes it.
+- **Quest XP boost.** Map quest XP is doubled plus 15% of your current level bar; bounty-board contracts and classic quests now give XP too.
+- **Classes revamped.** Every class has one Focus (Defense, Spell Power, Summoning, Critical Hits, Tempo, Raw Power, Lifesteal, Endurance, Speed, Healing, Fortune, Insight…) carried by one big stat. The element is a side note (+5% Affinity with its verses). Renamed: Frostguard → Vanguard, Emberheart → Channeler, Tideshaper → Wellspring, Galeborn → Outrider, Radiant → Beacon, Umbral → Phasewalker.
+- **Overworld foes:** 45% of camp and spawn-point foes roll a random kind instead of their set one. Bosses, dungeons and rifts keep theirs.
+- **Ascension** (main menu): wipes every bit of account progress, locally and in the cloud, after two warnings (the second asks you to type ASCEND). The ascension count and the Shiny collection are kept.
+- **Shinys Seen** (main menu): every shiny ghost the account has ever picked up, animated. Shinies are recorded on pickup (old ones in your party or Ghost Box are added on load) and synced to the account (`/api/shinies`).
+- **Discord bot:** `/shiny username` answers with a GIF of that player's Shiny collection, and every shiny that drops for a player is posted to the /turbzhere channels as a "Shiny Ghost Seen" GIF saying who saw it. Run `scripts/discord/register.mjs` (the deploy does) to add the command.
+- **Sound:** every game sound is now the `public/sfx/sound-fx1` sample, pitched, timed and coloured per event (high and short for pickups, low and gritty for hits). Dying plays `public/sfx/you-died` and shows a **YOU DIED** screen with the witch's stats, then **Play again** or **Go to menu**.
+- **Ghosts float on their own:** spirits pick their own spots around you, drift there on momentum, trail when you walk and catch up. Shinies are restless little sparks that zip and loop but stay close.
+- **Tiny followers:** tag up to 20 Ghost Box ghosts (Spirits → Tiny followers) to float with you at a quarter size, on your shoulders or over your head. Cosmetic only: no stats, no attacks.
+- Resource nodes no longer have labels; walk up to one to see "E Chop / Mine / Forage".
+
 ## Last Man Standing, Circle War and smarter autoplay
 
 - **Last Man Standing** (new main-menu mode). You and 99 rival witches start at level 1, spread evenly over the 500×500 Veilreach map with its townsfolk and quests removed. Hardcore rules, one life, and a night that never ends: the world holds only ghosts. Pick a class and step in as the challenger. Rivals play like you do: they grind ghosts, gather, cook, brew potions, spend skill points (a heal first, then a ward, a dodge, then attacks and ranks), gear up from drops, and once they hold a full set at level 14+ they hunt other witches (after 18 minutes everyone hunts). In a fight they kite at their best range, heal and ward when hurt, drink potions, dodge your strikes and flee to recover. A fallen rival drops a loot chest. The match HUD shows who is left, your kills, the time, how many are hunting and the nearest rival. Rivals far from you are simulated in coarse steps so a full lobby stays at 60 fps. A typical match runs 30–40 minutes. Code: `src/game/lms.ts`, `lmsWorldFile` in `builtin-maps.ts`, hooks in `engine.ts`, `LmsHud` in `turbz-app.tsx`.

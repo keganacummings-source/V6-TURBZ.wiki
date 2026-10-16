@@ -54,7 +54,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Banshee Howl** | Air | Strike | Spell | 46 | 90% | 10% | 2 | Gloom | 156 | 1.22s | Fear in a clean note. |
 | **Banshee Reel** | Air | Strike | Ranged (fast) | 40 | 96% | 12% | 3 | Gloom | 150 | 0.75s | A dancing cut that arrives early. |
 | **Crow Hop** | Air | Blink | Melee | 14 | 100% | 12% | 3 | — | 150 | 0.37s | A bird-step. The nick is a feather. |
-| **Cyclone** | Air | Strike | Ranged (long) | 50 | 94% | 14% | 2 | — | 198 | 0.95s | Galeborn signature. A fast tearing wind. |
+| **Cyclone** | Air | Strike | Ranged (long) | 50 | 94% | 14% | 2 | — | 198 | 0.95s | Outrider signature. A fast tearing wind. |
 | **Dread Ballad** | Air | Channel | Spell | 54 | 92% | 8% | 1 | Gloom | 160 | 1.82s | Songweaver signature. A verse that unsettles the ring. |
 | **Fleetfoot** | Air | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Run far faster for four seconds. |
 | **Gale Dash** | Air | Dash | Melee | 14 | 100% | 10% | 3 | — | 40 | 1.6s | Ride the wind forward and nick anything you pass. |
@@ -94,7 +94,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Glass Grin** | Fire | Strike | Melee | 48 | 90% | 28% | 1 | Expose | 44 | 0.8s | A smiling cut that opens guard. |
 | **Hearth Line** | Fire | Strike | Ranged (fast) | 34 | 96% | 8% | 1 | Burn | 150 | 0.85s | A straight road of coals. |
 | **Iaido Draw** | Fire | Strike | Melee | 58 | 94% | 32% | 3 | Burn | 44 | 0.76s | Ronin signature. Draw and cut before they blink. |
-| **Inferno** | Fire | Channel | Spell | 76 | 86% | 10% | 0 | Burn | 160 | 2.37s | Emberheart signature. Become the fire for a heartbeat. |
+| **Inferno** | Fire | Channel | Spell | 76 | 86% | 10% | 0 | Burn | 160 | 2.37s | Channeler signature. Become the fire for a heartbeat. |
 | **Kiln Breath** | Fire | Strike | Ranged (fast) | 50 | 88% | 10% | 1 | Burn | 150 | 1.03s | The kiln exhales. |
 | **Pyre Lunge** | Fire | Lunge | Melee | 30 | 86% | 14% | 1 | Burn | 150 | 0.64s | A burning step that only chips. |
 | **Rampage** | Fire | Heavy | Melee | 82 | 80% | 14% | 0 | Burn | 44 | 2.48s | Bloodrager signature. An unhinged overhead that sets them alight. |
@@ -111,7 +111,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Frost Glide** | Ice | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Skate on your own ice for four seconds. |
 | **Frost Mail** | Ice | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | A coat of rime on the witch. |
 | **Frost Skate** | Ice | Roll | Melee | 6 | 100% | 8% | 3 | — | 110 | 2.6s | Skate the length of the blow. |
-| **Glacier Charge** | Ice | Lunge | Melee | 40 | 92% | 14% | 1 | Root | 150 | 0.73s | Frostguard signature. Charge in and freeze their feet. |
+| **Glacier Charge** | Ice | Lunge | Melee | 40 | 92% | 14% | 1 | Root | 150 | 0.73s | Vanguard signature. Charge in and freeze their feet. |
 | **Glass Parry** | Ice | Strike | Ranged (fast) | 22 | 100% | 20% | 3 | Expose | 150 | 0.55s | A cold answer. Fail and the glass is yours. |
 | **Ice Crown** | Ice | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Three seconds of glass. |
 | **Ice Shard** | Ice | Strike | Ranged (long) | 36 | 100% | 16% | 2 | — | 198 | 0.79s | A clean frozen needle. |
@@ -134,7 +134,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Lantern Rain** | Light | Strike | Ranged (volley) | 36 | 100% | 8% | 1 | Expose | 150 | 0.87s | Votives fall in a line. |
 | **Lantern Vault** | Light | Blink | Melee | 14 | 100% | 8% | 3 | — | 150 | 0.37s | Leap the blow and tap them with the lantern. |
 | **Royal Procession** | Light | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Make way. Faster stride for four seconds. |
-| **Sunburst** | Light | Channel | Spell | 70 | 90% | 12% | 0 | Expose | 160 | 2.26s | Radiant signature. A noon that burns through shadow. |
+| **Sunburst** | Light | Channel | Spell | 70 | 90% | 12% | 0 | Expose | 160 | 2.26s | Beacon signature. A noon that burns through shadow. |
 | **Three-Ward** | Light | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | No incoming harm for three seconds. |
 | **Unhex** | Light | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | Pull a hex off the witch. |
 | **Wingburst** | Light | Blink | Melee | 30 | 96% | 14% | 3 | — | 180 | 0.51s | Seraph signature. Fly to them on a burst of feathers. |
@@ -164,7 +164,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Spirit Mend** | Spirit | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Knit the witch's wounds from the veil. |
 | **Vigil Ward** | Spirit | Ward | Spell | 10 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vigilant signature. Spirits stand guard for three seconds. |
 | **Whirling Veil** | Spirit | Strike | Melee | 46 | 94% | 16% | 2 | Gloom | 44 | 0.72s | Bladedancer signature. A spinning dance of silk and steel. |
-| **Abyss Rift** | Void | Channel | Spell | 74 | 86% | 14% | 0 | Gloom | 170 | 2.33s | Umbral signature. Tear a hole and let it stare. |
+| **Abyss Rift** | Void | Channel | Spell | 74 | 86% | 14% | 0 | Gloom | 170 | 2.33s | Phasewalker signature. Tear a hole and let it stare. |
 | **Chain Hex** | Void | Strike | Spell | 40 | 92% | 16% | 1 | Spark | 156 | 1.23s | Hexes leap once. |
 | **Hex Carousel** | Void | Strike | Ranged (long) | 42 | 90% | 16% | 1 | Spark | 198 | 0.94s | Hexes ride a wheel and hop once. |
 | **Hollow Dirge** | Void | Strike | Spell | 54 | 84% | 18% | 0 | Sleep | 156 | 1.55s | The long note under the floor. |
@@ -185,7 +185,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Brine Lash** | Water | Strike | Melee | 52 | 86% | 14% | 0 | Soak | 44 | 0.9s | Salt that bites twice in memory. |
 | **Cutlass Flurry** | Water | Strike | Melee | 50 | 94% | 16% | 2 | Soak | 44 | 0.76s | Corsair signature. Three salted cuts. |
 | **Drip Hex** | Water | Strike | Ranged (fast) | 32 | 100% | 6% | 1 | Soak | 150 | 0.83s | Soaks the joints. |
-| **Maelstrom** | Water | Channel | Spell | 68 | 88% | 8% | 0 | Soak | 160 | 2.22s | Tideshaper signature. A whirlpool that drowns their stride. |
+| **Maelstrom** | Water | Channel | Spell | 68 | 88% | 8% | 0 | Soak | 160 | 2.22s | Wellspring signature. A whirlpool that drowns their stride. |
 | **Pale Foam** | Water | Strike | Ranged (long) | 30 | 100% | 4% | 2 | — | 198 | 0.72s | Soft water, perfect tempo. |
 | **Rising Dirge** | Water | Strike | Spell | 44 | 92% | 10% | 1 | — | 156 | 1.29s | The hymn of the reach. |
 | **Salt Cathedral** | Water | Heal | Spell | 18 | 100% | 0% | 2 | Mend | 40 | 3.2s | A chapel of brine knits you. |
