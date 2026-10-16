@@ -1,5 +1,12 @@
 # Patch Notes
 
+## Close Quarters Update — melee vs ranged
+
+- **Melee only works within 2 tiles (64 px) or less.** The old 1–4 tile melee reach is gone. Melee verses (strikes, heavies, blinks, lunges) can no longer start from across the screen, and the extra casting slack melee used to get is removed.
+- **Ranged verses and spells now sit clearly beyond melee**, at 96 px (3 tiles) minimum. Short-reach signature ranged verses were pulled out to that floor, so the two forms never overlap.
+- **Verse tags show the band:** "melee · within 2 tiles" and "ranged / spell · 3+ tiles".
+- **Ghosts** now only dart in with melee verses from 2 tiles, down from about 4. Foe melee (62 px) is unchanged.
+
 ## Reaver Update — melee ignores all armor
 
 - **Melee now ignores 100% of armor and defenses** (it used to ignore half). Armor, physical resist, Ward, Guard, the Warded enchant and the Shell status do nothing against a melee hit, whoever swings it: you, foes, ghosts, Last Man Standing rivals and arena fighters. Dodges, evade windows and Echo Guard still work. Spells already skipped armor; ranged hits still face all of it.
