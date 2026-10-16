@@ -37,6 +37,24 @@ Everything that goes in the **Bag** that isn't gear. Use an item from the Bag.
 | **Raw Meat** | 9 kyo | From hunted animals. Cook on a campfire before eating in Hardcore. Heals 22 (or 7.3% of max HP, whichever is more) in TurboHunt. |
 | **Hide Leather** | 14 kyo | Ten hides and ten mushrooms stitch a piece at your account level. |
 | **Shroom** | 11 kyo | The patch was generous. |
+| **Bone Shard** | 7 kyo | Cracked from a ghoul. Brews a tincture. |
+| **Cinder Ash** | 8 kyo | Still warm. Fire foes leave it behind. |
+| **Tide Pearl** | 12 kyo | A hard drop from something that lived in water. |
+| **Heartroot Resin** | 7 kyo | Sticky sap pulled off an earth foe. |
+| **Beast Fang** | 8 kyo | From a beast, or from anything that bites. |
+| **Spark Core** | 11 kyo | A buzzing stone. Electric foes crack one loose. |
+| **Frost Crystal** | 9 kyo | Ice that does not melt in a pocket. |
+| **Veil Dust** | 10 kyo | What a void thing leaves when it comes apart. |
+| **Spirit Ash** | 10 kyo | Cold ash from a spirit. |
+| **Lantern Mote** | 9 kyo | A pinch of light that used to be a foe. |
+| **Mushroom Stew** | 16 kyo | A campfire bowl. Restores 45 hunger. Heals 28 (or 9.3% of max HP, whichever is more) in TurboHunt. |
+| **Hearty Skewer** | 24 kyo | Two cuts of meat over the fire. Restores 70 hunger. Heals 36 (or 12% of max HP, whichever is more) in TurboHunt. |
+| **Fish Stew** | 22 kyo | Fish, shroom and boiled water. Restores 60 hunger. Heals 32 (or 10.7% of max HP, whichever is more) in TurboHunt. |
+| **Bone Broth** | 14 kyo | A thin, hot cup. Restores 35 hunger. Heals 20 (or 6.7% of max HP, whichever is more) in TurboHunt. |
+| **Resin Jerky** | 18 kyo | Meat dried with heartroot. Restores 55 hunger. Heals 24 (or 8% of max HP, whichever is more) in TurboHunt. |
+| **Pearl Salve** | — | A tide pearl ground into a ward. Heals 80 (or 26.7% of max HP, whichever is more) in TurboHunt. 25-second buff. |
+| **Spark Flask** | — | Crits come easier for a short while. Heals 20 (or 6.7% of max HP, whichever is more) in TurboHunt. 25-second buff. |
+| **Spirit Lamp** | — | Spirit ash in a lantern. Favors fire. Heals 40 (or 13.3% of max HP, whichever is more) in TurboHunt. 25-second buff. |
 | **Green Mushroom** | 400 kyo | Hardcore, level 30+. Eat it and wake in a fresh Green Cave. Black market only. |
 
 ## Using items

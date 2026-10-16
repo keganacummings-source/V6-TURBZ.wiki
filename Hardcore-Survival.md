@@ -32,6 +32,11 @@ The **Survival** skill slows all three bars. The old knee is half speed. Past th
 | **Cooked Meat** | 50 |
 | **Fish Meal** | 40 |
 | **Shroom** | 8 |
+| **Mushroom Stew** | 45 |
+| **Hearty Skewer** | 70 |
+| **Fish Stew** | 60 |
+| **Bone Broth** | 35 |
+| **Resin Jerky** | 55 |
 | **Drinking Water** | 50 thirst |
 
 - Raw meat and fish must be **cooked** at a campfire first.

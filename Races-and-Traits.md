@@ -6,7 +6,7 @@ Your race comes from your class's element, and it decides which **armor sets** y
 
 | Race | Element | Classes | Description |
 | --- | --- | --- | --- |
-| **Vesper** | Void | Soulmender, Nightblade, Ironpalm, Dreadknight, Radiant, Umbral, Absolver, Vigilant, Coinmaster, Hexbinder, Warlord, Nightlord, Oathkeeper, Seraph, Bladedancer, Sovereign | Pale chapel blood. Long dark hair, a quiet step, void in the teeth. |
+| **Vesper** | Void | Spirit Caller, Nightblade, Ironpalm, Dreadknight, Radiant, Umbral, Absolver, Vigilant, Coinmaster, Hexbinder, Warlord, Nightlord, Oathkeeper, Seraph, Bladedancer, Sovereign | Pale chapel blood. Long dark hair, a quiet step, void in the teeth. |
 | **Cinder** | Fire | Bloodrager, Emberheart, Ronin | Ash-court daughters. Short flame-cut hair and a hotter basic strike. |
 | **Tide** | Water | Tideshaper, Corsair | Reach-born. Wave hair, fin-tips at the ear, brine on every lash. |
 | **Thorn** | Earth | Bulwark, Earthshaker | Hollow gardeners. Braided briar, wider stance, roots that answer. |

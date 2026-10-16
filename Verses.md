@@ -159,7 +159,7 @@ Sorted by element. Use Ctrl+F or the [Glossary](Glossary) to find one.
 | **Night Bite** | Spirit | Strike | Melee | 52 | 86% | 18% | 1 | Leech | 44 | 0.84s | Teeth with a receipt. |
 | **Pack Fear** | Spirit | Strike | Ranged (fast) | 18 | 100% | 4% | 2 | Gloom | 160 | 0.59s | The ring flinches. Little damage, long chill. |
 | **Shadow Creep** | Spirit | Strike | Spell | 42 | 94% | 12% | 1 | Gloom | 156 | 1.26s | Arrives before the body does. |
-| **Soul Mend** | Spirit | Heal | Spell | 34 | 100% | 0% | 2 | Mend | 40 | 3.2s | Soulmender signature. Borrowed spirits knit your wounds. |
+| **Soul Mend** | Spirit | Heal | Spell | 34 | 100% | 0% | 2 | Mend | 40 | 3.2s | Spirit Caller signature. Borrowed spirits knit your wounds. |
 | **Spirit Glide** | Spirit | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Drift like a ghost. Faster for four seconds. |
 | **Spirit Mend** | Spirit | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Knit the witch's wounds from the veil. |
 | **Vigil Ward** | Spirit | Ward | Spell | 10 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vigilant signature. Spirits stand guard for three seconds. |

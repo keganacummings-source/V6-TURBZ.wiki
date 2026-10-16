@@ -45,6 +45,16 @@ Open **Crafting** (**X**) or talk to Spore Broker Lise. Each brew gives 18 Alche
 | **Potion** | 2× Shroom, 1× Embercap | 1× Potion | Two shrooms and an embercap. A modest mend. |
 | **Big Potion** | 2× Ironroot, 1× Dreamspore, 1× Blue Lantern | 1× Big Potion | The long brew. Two roots, a spore, a lantern. |
 | **Spirit Candy** | 1× Dreamspore, 1× Shroom, 1× Blue Lantern | 1× Spirit Candy | Spore, shroom, and lantern light. A rush of spirit. |
+| **Ash Tonic** | 1× Cinder Ash, 1× Embercap | 1× Warmth Tonic | Cinder ash and an embercap. The same fire as a warmth tonic. |
+| **Pearl Salve** | 1× Tide Pearl, 1× Ironroot | 1× Pearl Salve | A tide pearl and ironroot. A heavy mend and a bark ward. |
+| **Fang Draught** | 1× Beast Fang, 1× Dreamspore | 1× Cat's Eye Draught | A beast fang and dreamspore. Crits come easier. |
+| **Spark Flask** | 1× Spark Core, 1× Blue Lantern | 1× Spark Flask | A spark core and a blue lantern. |
+| **Rime Phial** | 1× Frost Crystal, 1× Ironroot | 1× Ironroot Phial | Frost crystal and ironroot. Another bark ward. |
+| **Veil Candy** | 1× Veil Dust, 1× Dreamspore, 1× Shroom | 2× Spirit Candy | Veil dust, spore and a shroom. Two pieces of spirit candy. |
+| **Spirit Lamp** | 1× Spirit Ash, 1× Blue Lantern | 1× Spirit Lamp | Spirit ash in lantern light. Heals, and favors fire. |
+| **Lantern Oil** | 1× Lantern Mote, 1× Embercap | 1× Warmth Tonic | A lantern mote and an embercap. A warmth tonic. |
+| **Bone Tincture** | 2× Bone Shard, 1× Shroom | 2× Potion | Two bone shards and a shroom. Two modest potions. |
+| **Resin Balm** | 1× Heartroot Resin, 1× Shroom, 1× Embercap | 1× Potion | Resin, a shroom and an embercap. A modest potion. |
 
 ## Stitching gear
 
@@ -59,6 +69,12 @@ Build a campfire (3 logs), then cook at it:
 | **Cook Meat** | 1× Raw Meat, 1× Logs | 1× Cooked Meat |
 | **Cook Fish** | 1× Raw Fish, 1× Logs | 1× Fish Meal |
 | **Purify Water** | 1× Raw Water, 1× Logs | 1× Drinking Water |
+| **Mushroom Stew** | 2× Shroom, 1× Raw Water, 1× Logs | 1× Mushroom Stew |
+| **Hearty Skewer** | 2× Raw Meat, 1× Logs | 1× Hearty Skewer |
+| **Fish Stew** | 1× Raw Fish, 1× Shroom, 1× Raw Water, 1× Logs | 1× Fish Stew |
+| **Field Rations** | 1× Cooked Meat, 1× Shroom | 2× Trail Ration |
+| **Bone Broth** | 1× Bone Shard, 1× Shroom, 1× Raw Water, 1× Logs | 1× Bone Broth |
+| **Resin Jerky** | 1× Raw Meat, 1× Heartroot Resin, 1× Logs | 1× Resin Jerky |
 
 See [Hardcore Survival](Hardcore-Survival).
 
