@@ -143,9 +143,18 @@ Spend perks in **Skills** (**K**, Account perks tab). Perks are permanent copies
 | **Echo Guard** | +1% chance to ignore an entire hit (past 40% it still climbs, but never reaches 75%) | 10 |
 | **Spark of Life** | +2 maximum health | 40 |
 | **Typed Edge** | +1% damage when your attack type matches a piece you are wearing | 12 |
+| **Leech** | heal for 1% of the damage you deal | 6 |
+| **Thorns** | +1% of damage taken returned to the nearest foe | 10 |
+| **Swift Step** | +1% movement speed | 12 |
+| **Focus** | 1% shorter spell cooldowns | 10 |
 | **Long Reach** | +1% reach on every attack and spell | 15 |
+| **Aura Ease** | auras reserve 1% less of your health (all Aura Ease together cannot cut it by more than half) | 15 |
 | **Quick Hands** | 1% faster gathering | 15 |
 | **Spirit Bond** | +1% damage from your ghosts | 15 |
+| **Shiny Charm** | +1% shiny odds on every ghost you find | 25 |
+| **Ghost Mentor** | +2% XP for your ghosts (out with you, tagged, or hunting alone) | 40 |
+| **Spirit Resonance** | +1% strength for every ghost ability (each ability's cap still holds) | 20 |
+| **Wide Arc** | +1% damage from splash, nova, chain and boomerang hits | 20 |
 
 ### Under the hood
 

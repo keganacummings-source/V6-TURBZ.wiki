@@ -33,7 +33,7 @@ TurboHunt and Hardcore keep **separate saves**. Your account-wide progress (skil
 | --- | --- | --- |
 | Lives | Infinite (dungeon deaths knock out, not kill) | One — death ends the witch |
 | Out-of-combat healing | Yes, scales with Adventuring skill | No |
-| Potions heal | Yes | No — only healing verses |
+| Potions heal | Yes, in full | Yes, at ¾ strength (4 s potion cooldown in both) |
 | Gear auto-equip | Yes | No — double-click to wear |
 | Hunger / thirst / rest | No | Yes |
 | Night | No | 15 min night, 10 min day |

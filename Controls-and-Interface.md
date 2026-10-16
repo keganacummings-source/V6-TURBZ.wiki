@@ -11,6 +11,7 @@
 | **Mouse wheel** | Zoom in and out |
 | **1–9** (or numpad 1–9) | Cast the verse in that slot |
 | **Numpad 0** / **Numpad Enter** | Attack the nearest foe in range with your best verse |
+| **Space** | Use the item on Space (set and queue up to 3 in the Bag) |
 | **E** | Interact: talk, gather a node, fish, enter a dungeon or rift, use a bounty board, open a loot chest (Hardcore), inspect a lingering ghost |
 | **B** | Bag (items and materials) |
 | **I** | Gear Inventory (all gear, sets, stash) |

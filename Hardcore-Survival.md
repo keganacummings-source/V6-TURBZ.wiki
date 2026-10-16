@@ -5,7 +5,7 @@
 ## In short
 
 - **One life.** Any death ends the witch (your account progress stays).
-- **Healing only from verses.** No regeneration, potions don't heal, level-ups don't heal.
+- **Healing is scarce.** No regeneration and level-ups don't heal. Healing verses, potions (at three quarters strength) and meals mend you.
 - **You attack yourself.** Your witch doesn't auto-fight unless you turn on **Grind nodes** (Autogrind).
 - **Hunger, thirst and rest** drain over time. Empty bars hurt.
 - **Night** lasts 15 minutes and doubles enemy health and damage (and triples experience).
