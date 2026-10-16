@@ -2,6 +2,16 @@
 
 The latest changes, newest first. This page is generated from the game's README.
 
+## Moves, auras, gear and sound
+
+- **Move ranges and cooldowns vary much more.** Every verse has a shape: melee jabs (36–72 reach), lunges and blinks (120–250), spells (140–290), volleys, reloads and long shots (130–340). Longer reach costs a longer cooldown (`moveCdFactor` in `content.ts`), and each verse gets its own ±20% twist so no two feel alike. Signature verses have hand-set reach and cooldown. The Verses panel shows each verse's live reach and cooldown. Foes can never reach past 240, so nothing snipes you from off screen.
+- **Auras** (13, e.g. Aegis, Thorns, Bloom, Fury, Farsight, Spirit Lure, Harvest, Gold): slot one on the bar and cast it to switch it on or off. While on, it holds back a share of your max health (8–18% each; total capped at 60%). Up to 3 at once. They cover shields, damage, longer reach, more ghosts caught, gathering, kyo and more. The Aura Ease enchant cuts the cost by up to half.
+- **Enchantments have categories:** Combat, Defense, Reach, Gathering, Fortune, Spirits and Travel. New ones: Reach, Aura Ease, Quick Hands (faster gathering), Prospector (ore), Lumberjack (timber), Forager (mushrooms), Spirit Bond (your ghosts hit harder) and Wayfarer (out-of-combat speed).
+- **Gear has a purpose.** Each piece rolls one (shown in its name: *Gatherer's*, *Lucky*, *Farshot*, *Warded*, *Spirit-bound*, *Wanderer's*) and draws most of its enchantments from it, so some gear is for farming and some is for fighting.
+- **Gear Inventory (I)** is its own window, separate from the Bag (B, items only). Filter by purpose (with counts), quality, element, slot, worn or locked; search covers set and enchantment names; sort by power for any purpose. The **Sets** tab groups set pieces and can wear the best piece of each slot. The stash is there too.
+- **New sounds.** Every effect except the You Died sting is now synthesised in `src/game/sfx-bank.ts` when audio starts (hits, thuds, slams, booms, magic swells, chimes, reward arpeggios, a fanfare, gathering taps, clicks, chest rattles, cast whooshes). Nothing downloads and every sound is level-matched. The old `fx1`–`fx7` files are gone.
+- **FET master bus.** All audio (effects, music and You Died) runs through one FET-style compressor (8:1, ~1 ms attack, 90 ms release, hard knee), light saturation, makeup gain and a limiter, so the mix is even and never clips.
+
 ## A world for every life, random elements, no multiplayer
 
 - **Every new life gets its own 500×500 world.** Making a character, or starting again after a death, rolls a new world from a random seed. The number of lands, towns, islands and everything else comes from that seed. The seed is saved with the character, and the built world is cached on the device (`src/game/life-world.ts`, IndexedDB store `worlds`). Leaving, logging out or coming back opens the same world, and it is never re-rolled on load. Another device rebuilds the identical world from the seed.
@@ -10,14 +20,7 @@ The latest changes, newest first. This page is generated from the game's README.
 - **Random elements:** on top of the 45% random-kind roll, half of all overworld foes roll a random element. It shows in their name ("Fire Kusa"), and their moves, colours and the ghost they drop all follow it.
 - **Multiplayer removed.** No lobbies, P2P play, party chat or player trading. The `/api/rtc` route and the signaling Durable Object are gone (wrangler migration `v4` deletes `SignalingRoom`). Accounts, cloud saves, leaderboards, the Shiny collection and the Discord bot stay.
 - **Ghost Box in TurboHunt:** Spirits (G) → Ghost Box has **Place Ghost Box here** (4 timber + 4 ore) and **Buy & place** (150 kyo). Once placed, **Move Ghost Box here** brings it to you from anywhere in the overworld. Right-clicking the ground also offers Place / Move Ghost Box here.
-- **New sound cues** (`public/sfx/fx2`–`fx7`, the CUES table in `engine.ts`). These are trimmed and level-matched from Kegan's recordings, with a little random pitch so repeats never sound identical.
-  - **Weapon blows and chopping/mining:** FX7 strikes.
-  - **Foes falling, getting hit, and ominous events** (hunters, bounty stars, nightfall, evil witches, bosses): FX6 thuds and booms.
-  - **Travel, ferries/portals, waking, dawn, shinies and loot:** FX5 swells and sparkles.
-  - **Level-ups, quest hand-ins, bounty claims and victory:** FX3 bursts and fanfares.
-  - **Gathering:** an FX4 pulse that lasts as long as the channel.
-  - **Building, chests, selling and the Ghost Box:** FX2 clicks and rattles.
-  - Spells keep the pitched FX1 voice. Every cue falls back to the old tone if its sound cannot load.
+- Sound effects were later replaced by the synthesised bank (see **Moves, auras, gear and sound** below).
 
 ## World generator 3, shinies, Ascension & death screen
 
@@ -36,7 +39,7 @@ The latest changes, newest first. This page is generated from the game's README.
 - **Ascension** (main menu): wipes every bit of account progress, locally and in the cloud, after two warnings (the second asks you to type ASCEND). The ascension count and the Shiny collection are kept.
 - **Shinys Seen** (main menu): every shiny ghost the account has ever picked up, animated. Shinies are recorded on pickup (old ones in your party or Ghost Box are added on load) and synced to the account (`/api/shinies`).
 - **Discord bot:** `/shiny username` answers with a GIF of that player's Shiny collection, and every shiny that drops for a player is posted to the /turbzhere channels as a "Shiny Ghost Seen" GIF saying who saw it. Run `scripts/discord/register.mjs` (the deploy does) to add the command.
-- **Sound:** every game sound is now the `public/sfx/sound-fx1` sample, pitched, timed and coloured per event (high and short for pickups, low and gritty for hits). Dying plays `public/sfx/you-died` and shows a **YOU DIED** screen with the witch's stats, then **Play again** or **Go to menu**.
+- **Sound:** dying plays `public/sfx/you-died` and shows a **YOU DIED** screen with the witch's stats, then **Play again** or **Go to menu**.
 - **Ghosts float on their own:** spirits pick their own spots around you, drift there on momentum, trail when you walk and catch up. Shinies are restless little sparks that zip and loop but stay close.
 - **Tiny followers:** tag up to 20 Ghost Box ghosts (Spirits → Tiny followers) to float with you at a quarter size, on your shoulders or over your head. Cosmetic only: no stats, no attacks.
 - Resource nodes no longer have labels; walk up to one to see "E Chop / Mine / Forage".

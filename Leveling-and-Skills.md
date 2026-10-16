@@ -160,6 +160,9 @@ Every point of character experience you earn also goes to your **account**. Each
 | **Echo Guard** | +1% chance to ignore an entire hit (past 40% it still climbs, but never reaches 75%) | 10 |
 | **Spark of Life** | +2 maximum health | 40 |
 | **Typed Edge** | +1% damage when your attack type matches a piece you are wearing | 12 |
+| **Long Reach** | +1% reach on every attack and spell | 15 |
+| **Quick Hands** | 1% faster gathering | 15 |
+| **Spirit Bond** | +1% damage from your ghosts | 15 |
 
 ## Under the hood
 

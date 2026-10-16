@@ -61,6 +61,14 @@ Every roll varies ±12%.
 | **Swift Step** | Any | 12 | +12% movement speed. Past +45% combined, extra Swift Step still helps but bends and never reaches +85%. | No |
 | **Focus** | Relic | 12 | Spell cooldowns are 12% shorter. Past 35% combined, extra Focus still helps but bends and never reaches 70%. | No |
 | **Fortune** | Relic | 24 | +12.0% gear drop chance, stacking with Loot Find (Fortune 24 ÷ 200). | No |
+| **Long Reach** | Weapon | 30 | Attacks and spells reach 30% further. Past +60% combined, extra Long Reach still helps but bends and never reaches +100%. | Yes, up to 15 |
+| **Aura Ease** | Relic | 30 | Auras reserve 30% less of your health. All Aura Ease together cannot cut it by more than half. | No |
+| **Quick Hands** | Any | 30 | Mine, chop and forage 30% faster. All Quick Hands together cannot make it more than 60% faster. | Yes, up to 15 |
+| **Prospector** | Any | 40 | +40% ore from veins, and a 32% better chance of Ironroot. | No |
+| **Lumberjack** | Any | 40 | +40% timber from trees. | No |
+| **Forager** | Any | 40 | +40% mushrooms, and a 24% chance of an extra reagent from every patch. | No |
+| **Spirit Bond** | Any | 30 | Your ghosts deal 30% more damage. | Yes, up to 15 |
+| **Wayfarer** | Any | 30 | +30% movement speed while out of combat. Past +50% combined it bends and never reaches +90%. | No |
 
 ## Caps on combined totals
 

@@ -40,7 +40,7 @@ The tables (verses, classes, enemies, items, sets, enchantments and more) are **
 
 - 29 playable **classes**, each with its own element, stats, passive and starting verses.
 - 144 **verses** across 11 elements, each with its own tactic (strike, heavy, channel, blink, roll and more).
-- Gear from level 1 to 1000, in six qualities, with 38 kinds of **enchantments** and 100 **armor sets**.
+- Gear from level 1 to 1000, in six qualities, with 46 kinds of **enchantments** and 100 **armor sets**.
 - Enemies that **scale to you** in real time, with their own stats, traits and move kits.
 - **Bounties**, **Bounty Stars** and **hunter squads** for players who want a fight.
 - **Hardcore**: one life, hunger, thirst, nights that make everything twice as strong, and the hidden Green Cave.
