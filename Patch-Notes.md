@@ -6,12 +6,14 @@
 - **Ranged verses and spells now sit clearly beyond melee**, at 96 px (3 tiles) minimum. Short-reach signature ranged verses were pulled out to that floor, so the two forms never overlap.
 - **Verse tags show the band:** "melee · within 2 tiles" and "ranged / spell · 3+ tiles".
 - **Ghosts** now only dart in with melee verses from 2 tiles, down from about 4. Foe melee (62 px) is unchanged.
+- **Starter verses refreshed.** 24 of the 29 classes now start with the new melee verses (the Reaver batch) or the newer spells and ranged verses, so each kit sits clearly in one band: melee classes fight within 2 tiles, casters and marksmen from 3+ tiles. Signature verses and every class's movement verse are unchanged.
 
 ## Reaver Update — melee ignores all armor
 
 - **Melee now ignores 100% of armor and defenses** (it used to ignore half). Armor, physical resist, Ward, Guard, the Warded enchant and the Shell status do nothing against a melee hit, whoever swings it: you, foes, ghosts, Last Man Standing rivals and arena fighters. Dodges, evade windows and Echo Guard still work. Spells already skipped armor; ranged hits still face all of it.
 - **Foes no longer "adapt" to your armor against melee.** The ×0.65 to ×1.35 swing from freshly changed armor only applies to ranged hits now.
 - **30 new melee verses (the Reaver batch).** 20 strikes, 6 heavies and 4 lunges across all 11 elements, from Coffin Nail and Reed Slash up to Barrow Maul and Null Cleave. Some cleave (Ember Cleave, Wind Scythe), chain (Arc Hook), hit everyone around you (Censer Swing) or rake twice (Double Rake). Find them all in [Verses](Verses).
+- **Shiny alert.** When a shiny ghost drops, a large **✦ SHINY DROPPED ✦** pops up near the top of your screen for about two seconds. It never blocks clicks.
 - **Gear FX:** two new wing styles (Moth and Void) and 8 new patterns. See [Gear FX](Gear-FX).
 
 ## V6.2 — UI Remake
