@@ -9,7 +9,6 @@ Trees, ore veins and mushroom patches dot the world. Stand beside one and press 
   - **Hardcore:** when you finish a sleep at camp, or when a new day dawns.
   - **TurboHunt:** once every in-game day (10 minutes of play).
 - Used-up nodes are saved, so reloading or walking through a door does not bring them back early.
-- **Starter nodes** near Crownfall are picked up just by walking over them (TurboHunt).
 
 | Node | You get | Skill |
 | --- | --- | --- |

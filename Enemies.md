@@ -151,41 +151,41 @@ Hover any foe for the full **mouse-over card**: level, element, HP bar, what hit
 
 | Monster | Element | Found in | Twist (on top of its element) | Description |
 | --- | --- | --- | --- | --- |
-| **Onibi** | Fire | Ashen Wastes | damage ×1.1; likes Brutal | A funeral flame that learned a face. |
-| **Nobi** | Fire | Ashen Wastes | health ×0.8; speed ×1.25; likes Swift | Small, quick, and already angry. |
-| **Hinotama** | Fire | Ashen Wastes | health ×0.85; damage ×1.2 | A fireball with opinions. |
-| **Kagaribi** | Fire | Ashen Wastes | health ×1.2; likes Thorned | The watchfire that left its post. |
-| **Shizuku** | Water | Tide Reach | health ×1.15; likes Regenerating | One drop, endless patience. |
-| **Nami** | Water | Tide Reach | damage ×1.12; likes Frenzied | A wave that stands up. |
-| **Uroko** | Water | Tide Reach | +15% phys. resist; likes Armored | Scales without the fish. |
-| **Kasa** | Water | Tide Reach | +8% dodge; likes Evasive | An umbrella that rains upward. |
-| **Tsuchi** | Earth | Verdant Hollow | health ×1.3; speed ×0.85; likes Giant | Clay that refused the grave. |
-| **Kusa** | Earth | Verdant Hollow | likes Regenerating, Thorned | Grass with a grudge. |
-| **Yanagi** | Earth | Verdant Hollow | +6% dodge; likes Evasive | Willow hair, no woman under it. |
-| **Mokuzu** | Earth | Verdant Hollow | damage ×1.1; likes Vampiric | River weed that learned to hunt. |
-| **Yuki** | Ice | Frost Marches | +12% spell resist; likes Warded | A child-shaped winter. |
-| **Raiju** | Electric | Ashen Wastes | speed ×1.3; +6% crit; likes Swift | Thunder's pet, off the leash. |
-| **Kaze** | Air | Frost Marches | speed ×1.25; +6% dodge | Wind wearing a beak. |
-| **Hikari** | Light | Crownfall Citadel, Frost Marches | likes Spellward | A halo that bites. |
-| **Yami** | Spirit | Crownfall Citadel, Bone Garden | +10% dodge; likes Evasive, Vampiric | The dark between two lanterns. |
-| **Kage** | Void | Void Expanse | +14% dodge; +6% crit; likes Evasive | Your shadow, employed. |
-| **Yomi** | Void | Void Expanse | health ×1.2; likes Warded | A door that walks. |
-| **Naraku** | Void | Void Expanse | health ×1.35; damage ×1.1; speed ×0.85; likes Giant, Frenzied | The pit grew teeth. |
-| **Muma** | Ghoul | Void Expanse, Bone Garden | likes Vampiric | A nun who kept the hunger. |
-| **Umoregi** | Earth | Verdant Hollow | health ×1.25; +15% phys. resist; likes Armored, Regenerating | Buried wood, still growing. |
-| **Gaikotsu** | Ghoul | Crownfall Citadel, Bone Garden | +18% phys. resist; likes Armored, Thorned | Bones on patrol. |
-| **Tide Wisp** | Spirit | Tide Reach | +10% dodge; likes Evasive | Marsh-light with a hook. |
-| **Marrow Saintling** | Light | Bone Garden | +15% spell resist; likes Warded, Regenerating | A small saint. Still a problem. |
+| **Onibi** | Fire | Ashen land | damage ×1.1; likes Brutal | A funeral flame that learned a face. |
+| **Nobi** | Fire | Ashen land | health ×0.8; speed ×1.25; likes Swift | Small, quick, and already angry. |
+| **Hinotama** | Fire | Ashen land | health ×0.85; damage ×1.2 | A fireball with opinions. |
+| **Kagaribi** | Fire | Ashen land | health ×1.2; likes Thorned | The watchfire that left its post. |
+| **Shizuku** | Water | Tide land | health ×1.15; likes Regenerating | One drop, endless patience. |
+| **Nami** | Water | Tide land | damage ×1.12; likes Frenzied | A wave that stands up. |
+| **Uroko** | Water | Tide land | +15% phys. resist; likes Armored | Scales without the fish. |
+| **Kasa** | Water | Tide land | +8% dodge; likes Evasive | An umbrella that rains upward. |
+| **Tsuchi** | Earth | Verdant land | health ×1.3; speed ×0.85; likes Giant | Clay that refused the grave. |
+| **Kusa** | Earth | Verdant land | likes Regenerating, Thorned | Grass with a grudge. |
+| **Yanagi** | Earth | Verdant land | +6% dodge; likes Evasive | Willow hair, no woman under it. |
+| **Mokuzu** | Earth | Verdant land | damage ×1.1; likes Vampiric | River weed that learned to hunt. |
+| **Yuki** | Ice | Frost land | +12% spell resist; likes Warded | A child-shaped winter. |
+| **Raiju** | Electric | Ashen land | speed ×1.3; +6% crit; likes Swift | Thunder's pet, off the leash. |
+| **Kaze** | Air | Frost land | speed ×1.25; +6% dodge | Wind wearing a beak. |
+| **Hikari** | Light | Crown land, Frost land | likes Spellward | A halo that bites. |
+| **Yami** | Spirit | Crown land, Bone land | +10% dodge; likes Evasive, Vampiric | The dark between two lanterns. |
+| **Kage** | Void | Void land | +14% dodge; +6% crit; likes Evasive | Your shadow, employed. |
+| **Yomi** | Void | Void land | health ×1.2; likes Warded | A door that walks. |
+| **Naraku** | Void | Void land | health ×1.35; damage ×1.1; speed ×0.85; likes Giant, Frenzied | The pit grew teeth. |
+| **Muma** | Ghoul | Void land, Bone land | likes Vampiric | A nun who kept the hunger. |
+| **Umoregi** | Earth | Verdant land | health ×1.25; +15% phys. resist; likes Armored, Regenerating | Buried wood, still growing. |
+| **Gaikotsu** | Ghoul | Crown land, Bone land | +18% phys. resist; likes Armored, Thorned | Bones on patrol. |
+| **Tide Wisp** | Spirit | Tide land | +10% dodge; likes Evasive | Marsh-light with a hook. |
+| **Marrow Saintling** | Light | Bone land | +15% spell resist; likes Warded, Regenerating | A small saint. Still a problem. |
 
 ## Animals
 
 | Animal | Element | Found in | Behaviour | Drops | Description |
 | --- | --- | --- | --- | --- | --- |
-| **Briar Hare** | Earth | Verdant Hollow, Frost Marches, Crownfall Citadel, Tide Reach | Flees | 1 meat, 1 leather | Quick hide. A little meat. Speed ×1.3. |
-| **Tusk Boar** | Earth | Verdant Hollow, Ashen Wastes | Fights back | 2 meat, 1 leather | Charges. Leather if you live. |
-| **Glass Stag** | Air | Verdant Hollow, Frost Marches | Flees | 2 meat, 2 leather | The good hide. Speed ×1.2. |
-| **Marrow Wolf** | Ghoul | Frost Marches, Bone Garden, Void Expanse | Fights back | 1 meat, 1 leather | Hunts back. Speed ×1.2. |
-| **Veil Crow** | Air | Crownfall Citadel, Tide Reach, Bone Garden, Ashen Wastes, Void Expanse | Flees | 1 meat, 1 leather | Feathers, a strip of meat. Speed ×1.35. |
+| **Briar Hare** | Earth | Verdant land, Frost land, Crown land, Tide land | Flees | 1 meat, 1 leather | Quick hide. A little meat. Speed ×1.3. |
+| **Tusk Boar** | Earth | Verdant land, Ashen land | Fights back | 2 meat, 1 leather | Charges. Leather if you live. |
+| **Glass Stag** | Air | Verdant land, Frost land | Flees | 2 meat, 2 leather | The good hide. Speed ×1.2. |
+| **Marrow Wolf** | Ghoul | Frost land, Bone land, Void land | Fights back | 1 meat, 1 leather | Hunts back. Speed ×1.2. |
+| **Veil Crow** | Air | Crown land, Tide land, Bone land, Ashen land, Void land | Flees | 1 meat, 1 leather | Feathers, a strip of meat. Speed ×1.35. |
 
 ## Respawns and spawns
 

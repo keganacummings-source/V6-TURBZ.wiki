@@ -147,7 +147,7 @@ Spend perks in **Skills** (**K**, Account perks tab). Perks are permanent copies
 | **Thorns** | +1% of damage taken returned to the nearest foe | 10 |
 | **Swift Step** | +1% movement speed | 12 |
 | **Focus** | 1% shorter spell cooldowns | 10 |
-| **Long Reach** | +1% reach on every attack and spell | 15 |
+| **Long Reach** | +1% reach on ranged attacks and spells | 15 |
 | **Aura Ease** | auras reserve 1% less of your health (all Aura Ease together cannot cut it by more than half) | 15 |
 | **Quick Hands** | 1% faster gathering | 15 |
 | **Spirit Bond** | +1% damage from your ghosts | 15 |

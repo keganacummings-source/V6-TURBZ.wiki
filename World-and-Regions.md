@@ -40,13 +40,13 @@ TurboHunt has no fast travel. A dead witch wakes at a random tavern instead.
 
 | Region | Monsters | Animals | Tavern |
 | --- | --- | --- | --- |
-| **Void Expanse** | Kage, Yomi, Naraku, Muma | Veil Crow, Marrow Wolf | Pit Rest |
-| **Frost Marches** | Yuki, Kaze, Hikari | Glass Stag, Marrow Wolf, Briar Hare | March Lodge |
-| **Verdant Hollow** | Kusa, Yanagi, Mokuzu, Umoregi, Tsuchi | Briar Hare, Tusk Boar, Glass Stag | Hollow Inn |
-| **Crownfall Citadel** | Gaikotsu, Yami, Hikari | Briar Hare, Veil Crow | Crownfall Tap |
-| **Bone Garden** | Gaikotsu, Muma, Yami, Marrow Saintling | Veil Crow, Marrow Wolf | Lid Tavern |
-| **Tide Reach** | Shizuku, Nami, Uroko, Kasa, Tide Wisp | Veil Crow, Briar Hare | Salt House |
-| **Ashen Wastes** | Onibi, Nobi, Hinotama, Kagaribi, Raiju | Tusk Boar, Veil Crow | Kiln Bar |
+| **Void land** | Kage, Yomi, Naraku, Muma | Veil Crow, Marrow Wolf | Pit Rest |
+| **Frost land** | Yuki, Kaze, Hikari | Glass Stag, Marrow Wolf, Briar Hare | March Lodge |
+| **Verdant land** | Kusa, Yanagi, Mokuzu, Umoregi, Tsuchi | Briar Hare, Tusk Boar, Glass Stag | Hollow Inn |
+| **Crown land** | Gaikotsu, Yami, Hikari | Briar Hare, Veil Crow | Crownfall Tap |
+| **Bone land** | Gaikotsu, Muma, Yami, Marrow Saintling | Veil Crow, Marrow Wolf | Lid Tavern |
+| **Tide land** | Shizuku, Nami, Uroko, Kasa, Tide Wisp | Veil Crow, Briar Hare | Salt House |
+| **Ashen land** | Onibi, Nobi, Hinotama, Kagaribi, Raiju | Tusk Boar, Veil Crow | Kiln Bar |
 
 ## Taverns
 
@@ -54,13 +54,13 @@ Every tavern has a **bounty board** by its door. In TurboHunt, a new witch wakes
 
 | Tavern | Region |
 | --- | --- |
-| **Crownfall Tap** | Crownfall Citadel |
-| **Hollow Inn** | Verdant Hollow |
-| **March Lodge** | Frost Marches |
-| **Salt House** | Tide Reach |
-| **Kiln Bar** | Ashen Wastes |
-| **Pit Rest** | Void Expanse |
-| **Lid Tavern** | Bone Garden |
+| **Crownfall Tap** | Crown land |
+| **Hollow Inn** | Verdant land |
+| **March Lodge** | Frost land |
+| **Salt House** | Tide land |
+| **Kiln Bar** | Ashen land |
+| **Pit Rest** | Void land |
+| **Lid Tavern** | Bone land |
 
 ## NPCs
 
@@ -69,13 +69,13 @@ Talk to NPCs by walking up and pressing **E**, or clicking them. The first time 
 | NPC | Role | Offers | Notes |
 | --- | --- | --- | --- |
 | **Caretaker Miret** | Hearth keeper | Quest, Companionship | Quests: First Steps |
-| **Captain Vey** | Citadel guard | Quest, Companionship | Quests: Ember Hunt |
+| **Captain Vey** | Hearth guard | Quest, Companionship | Quests: Ember Hunt |
 | **Scribe Orien** | Ledger scribe | Talk | — |
 | **Quartermaster Holt** | Stores | Trade, Quest | General store · Quests: Salt Run |
 | **Spore Broker Lise** | Alchemist | Trade | Alchemy stall |
 | **Fisher Bram** | Tide runner | Quest | Quests: Marsh Walk |
-| **Sister Ada** | Chancel sister | Quest, Companionship | Light shrine keeper |
-| **Warden Brask** | Chancel warden | Companionship | — |
+| **Sister Ada** | Light shrine sister | Quest, Companionship | Light shrine keeper |
+| **Warden Brask** | Shrine warden | Companionship | — |
 | **Digger Wren** | Barrow digger | Quest, Companionship | Quests: Bone Patrol |
 | **Priest Keel** | Barrow priest | Quest | Quests: Keeper's Lanterns, The Bone King |
 | **Quiet Pike** | Fence | Trade | Fence (gear) |

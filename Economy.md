@@ -14,7 +14,7 @@
 
 | Where | Sells |
 | --- | --- |
-| **Quartermaster Holt** (Crownfall) | Potions, Big Potions, Ghost Jars, Cleanse Salt, Spirit Candy, Smoke Bombs (+ rations and cooked meat in Hardcore). Buys your material pack. |
+| **Quartermaster Holt** (near the hearth) | Potions, Big Potions, Ghost Jars, Cleanse Salt, Spirit Candy, Smoke Bombs (+ rations and cooked meat in Hardcore). Buys your material pack. |
 | **Spore Broker Lise** | Opens Crafting for alchemy. |
 | **Quiet Pike** (fence) and **Peddler Nessa** (armor) | Four random gear pieces at your level, rolled when you talk to them. |
 | **Scribe Orien** | Opens your verse library. |

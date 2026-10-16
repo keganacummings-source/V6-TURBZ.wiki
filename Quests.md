@@ -8,13 +8,13 @@ Seven chapters that walk you around the world. Talk to the giver (they offer **Q
 
 | Chapter | Quest | Giver | Goal | Reward |
 | --- | --- | --- | --- | --- |
-| I · The Hearth | **First Steps** | Miret | Win 3 battles anywhere in the wilds. | 40 kyo, 2× Potion, 2× Ghost Jar |
+| I · The Hearth | **First Steps** | Miret | Win 3 fights anywhere. | 40 kyo, 2× Potion, 2× Ghost Jar |
 | II · Two Flames | **Keeper's Lanterns** | Keel | Catch a Light spirit and a Fire spirit. | 70 kyo, 2× Blue Lantern, 1× Big Potion |
-| III · Salt Road | **Marsh Walk** | Bram | Visit Tide Reach, then catch a Water spirit. | 60 kyo, 3× Ghost Jar |
-| IV · Cinder Yard | **Ember Hunt** | Vey | Catch two Fire spirits in the Ashen Wastes. | 80 kyo, 3× Potion, 2× Embercap |
-| V · The Tithe | **Salt Run** | Holt | Bring 2 Cleanse Salt to the ledger. | 90 kyo, 1× Big Potion |
+| III · Salt Road | **Marsh Walk** | Bram | Walk into Tide land (coast and marsh), then catch a Water spirit. | 60 kyo, 3× Ghost Jar |
+| IV · Cinder Yard | **Ember Hunt** | Vey | Catch two Fire spirits while standing in Ashen land (scorched ground and lava). | 80 kyo, 3× Potion, 2× Embercap |
+| V · The Tithe | **Salt Run** | Holt | Bring 2 Cleanse Salt to Quartermaster Holt (Turn in salt). | 90 kyo, 1× Big Potion |
 | VI · The Door | **Bone Patrol** | Wren | Lay down 2 skeletons inside the Tiny Crypt. | 100 kyo, 2× Spirit Candy |
-| VII · The Lid | **The Bone King** | Keel | Walk the Bone Garden path and break the Bone King. | 180 kyo, 2× Big Potion, 2× Ghost Jar |
+| VII · The Lid | **The Bone King** | Keel | Enter the Tiny Crypt and break the Bone King in its last room. | 180 kyo, 2× Big Potion, 2× Ghost Jar |
 
 Story rewards are boosted by your **Social** skill (+0.15% per level). Each gives 24 Adventuring and 12 Social experience.
 
