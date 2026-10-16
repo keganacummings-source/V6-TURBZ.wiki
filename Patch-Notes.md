@@ -9,6 +9,7 @@ The latest changes, newest first. This page is generated from the game's README.
 - Characters from before this update stay on Veilreach until they die. Last Man Standing still uses Veilreach. In the Map Builder, **Use for my next life** queues a saved world for your next new life instead of a random roll.
 - **Random elements:** on top of the 45% random-kind roll, half of all overworld foes roll a random element. It shows in their name ("Fire Kusa"), and their moves, colours and the ghost they drop all follow it.
 - **Multiplayer removed.** No lobbies, P2P play, party chat or player trading. The `/api/rtc` route and the signaling Durable Object are gone (wrangler migration `v4` deletes `SignalingRoom`). Accounts, cloud saves, leaderboards, the Shiny collection and the Discord bot stay.
+- **Ghost Box in TurboHunt:** Spirits (G) → Ghost Box has **Place Ghost Box here** (4 timber + 4 ore) and **Buy & place** (150 kyo). Once placed, **Move Ghost Box here** brings it to you from anywhere in the overworld. Right-clicking the ground also offers Place / Move Ghost Box here.
 
 ## World generator 3, shinies, Ascension & death screen
 
