@@ -119,6 +119,34 @@ Every point of character XP also goes to your **account**. Each account level gi
 
 Spend perks in **Skills** (**K**, Account perks tab). Perks are permanent copies of gear enchantments that stack with your gear. A perk can be bought past its old maximum, and chance or reduction effects bend before they can break a fight.
 
+### Perks
+
+| Perk | Each point | Max points |
+| --- | --- | --- |
+| **Double Strike** | +1% chance that an attack or spell hits a second time (the total chance cannot rise above 85%) | 12 |
+| **Second Chance** | one survival at 1 health instead of dying, once per life | 1 |
+| **Loot Find** | +0.5% chance that a fallen foe drops gear (1 Loot Find ÷ 200) | 20 |
+| **XP Boost** | +1% experience from fights | 20 |
+| **Catch Boost** | +0.45% chance a fallen foe stays as a spirit (1 Catch Boost ÷ 220) | 20 |
+| **Kyo Magnet** | +1% kyo dropped by foes | 20 |
+| **Ward** | 0.625% less damage taken (Ward ÷ 160, and the reduction cannot rise above 45%) | 16 |
+| **Might** | +1% damage on every attack and spell | 20 |
+| **Swift** | 1% shorter cooldowns (cannot shorten by more than 40%) and 1 turn-speed per 8 Swift | 16 |
+| **Harvest** | +1% ore, timber, and mushrooms from every node | 20 |
+| **Fish Luck** | 1% sooner bites (all Fish Luck together cannot pass 75% sooner) | 20 |
+| **Shop Charm** | about 0.7% off every shop price (Shop Charm ÷ 140) | 20 |
+| **Merchant Tongue** | +1% kyo when you sell gear or materials | 20 |
+| **Crit Edge** | +1% critical chance | 12 |
+| **Afterglow** | +0.4 health whenever a foe falls | 16 |
+| **Boss Bane** | +1% damage to bosses | 20 |
+| **Shroom Sense** | 1 Shroom Sense. At 20 total, mushroom nodes drop one extra reagent | 24 |
+| **Echo Guard** | +1% chance to ignore an entire hit (past 40% it still climbs, but never reaches 75%) | 10 |
+| **Spark of Life** | +2 maximum health | 40 |
+| **Typed Edge** | +1% damage when your attack type matches a piece you are wearing | 12 |
+| **Long Reach** | +1% reach on every attack and spell | 15 |
+| **Quick Hands** | 1% faster gathering | 15 |
+| **Spirit Bond** | +1% damage from your ghosts | 15 |
+
 ### Under the hood
 
 - **Max health** = (78 + 12 × level + Spark of Life + Vitality) × (1 + Vitality class stat %), never below 20.

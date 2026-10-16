@@ -147,13 +147,54 @@ Far plates fade. Crowded ordinary foes collapse to a slim bar. The foe you are t
 
 Hover any foe for the full **mouse-over card**: level, element, HP bar, what hits it harder, every trait with its description, its whole move kit and bounty details.
 
+## Monsters
+
+| Monster | Element | Found in | Twist (on top of its element) | Description |
+| --- | --- | --- | --- | --- |
+| **Onibi** | Fire | Ashen Wastes | damage ×1.1; likes Brutal | A funeral flame that learned a face. |
+| **Nobi** | Fire | Ashen Wastes | health ×0.8; speed ×1.25; likes Swift | Small, quick, and already angry. |
+| **Hinotama** | Fire | Ashen Wastes | health ×0.85; damage ×1.2 | A fireball with opinions. |
+| **Kagaribi** | Fire | Ashen Wastes | health ×1.2; likes Thorned | The watchfire that left its post. |
+| **Shizuku** | Water | Tide Reach | health ×1.15; likes Regenerating | One drop, endless patience. |
+| **Nami** | Water | Tide Reach | damage ×1.12; likes Frenzied | A wave that stands up. |
+| **Uroko** | Water | Tide Reach | +15% phys. resist; likes Armored | Scales without the fish. |
+| **Kasa** | Water | Tide Reach | +8% dodge; likes Evasive | An umbrella that rains upward. |
+| **Tsuchi** | Earth | Verdant Hollow | health ×1.3; speed ×0.85; likes Giant | Clay that refused the grave. |
+| **Kusa** | Earth | Verdant Hollow | likes Regenerating, Thorned | Grass with a grudge. |
+| **Yanagi** | Earth | Verdant Hollow | +6% dodge; likes Evasive | Willow hair, no woman under it. |
+| **Mokuzu** | Earth | Verdant Hollow | damage ×1.1; likes Vampiric | River weed that learned to hunt. |
+| **Yuki** | Ice | Frost Marches | +12% spell resist; likes Warded | A child-shaped winter. |
+| **Raiju** | Electric | Ashen Wastes | speed ×1.3; +6% crit; likes Swift | Thunder's pet, off the leash. |
+| **Kaze** | Air | Frost Marches | speed ×1.25; +6% dodge | Wind wearing a beak. |
+| **Hikari** | Light | Crownfall Citadel, Frost Marches | likes Spellward | A halo that bites. |
+| **Yami** | Spirit | Crownfall Citadel, Bone Garden | +10% dodge; likes Evasive, Vampiric | The dark between two lanterns. |
+| **Kage** | Void | Void Expanse | +14% dodge; +6% crit; likes Evasive | Your shadow, employed. |
+| **Yomi** | Void | Void Expanse | health ×1.2; likes Warded | A door that walks. |
+| **Naraku** | Void | Void Expanse | health ×1.35; damage ×1.1; speed ×0.85; likes Giant, Frenzied | The pit grew teeth. |
+| **Muma** | Ghoul | Void Expanse, Bone Garden | likes Vampiric | A nun who kept the hunger. |
+| **Umoregi** | Earth | Verdant Hollow | health ×1.25; +15% phys. resist; likes Armored, Regenerating | Buried wood, still growing. |
+| **Gaikotsu** | Ghoul | Crownfall Citadel, Bone Garden | +18% phys. resist; likes Armored, Thorned | Bones on patrol. |
+| **Tide Wisp** | Spirit | Tide Reach | +10% dodge; likes Evasive | Marsh-light with a hook. |
+| **Marrow Saintling** | Light | Bone Garden | +15% spell resist; likes Warded, Regenerating | A small saint. Still a problem. |
+
+## Animals
+
+| Animal | Element | Found in | Behaviour | Drops | Description |
+| --- | --- | --- | --- | --- | --- |
+| **Briar Hare** | Earth | Verdant Hollow, Frost Marches, Crownfall Citadel, Tide Reach | Flees | 1 meat, 1 leather | Quick hide. A little meat. Speed ×1.3. |
+| **Tusk Boar** | Earth | Verdant Hollow, Ashen Wastes | Fights back | 2 meat, 1 leather | Charges. Leather if you live. |
+| **Glass Stag** | Air | Verdant Hollow, Frost Marches | Flees | 2 meat, 2 leather | The good hide. Speed ×1.2. |
+| **Marrow Wolf** | Ghoul | Frost Marches, Bone Garden, Void Expanse | Fights back | 1 meat, 1 leather | Hunts back. Speed ×1.2. |
+| **Veil Crow** | Air | Crownfall Citadel, Tide Reach, Bone Garden, Ashen Wastes, Void Expanse | Flees | 1 meat, 1 leather | Feathers, a strip of meat. Speed ×1.35. |
+
 ## Respawns and spawns
 
 - **TurboHunt:** normal foes respawn **22 s** after dying; bosses **70 s** (a zone can set its own timer).
 - **Hardcore overworld:** every ordinary foe and world boss comes back in **2 minutes**, even if you walk away. Rifts, shrines, bounties, witch hunts and hunter squads don't respawn.
 - **Proximity spawning.** Foes from spawn points are only created when you come within about a screen (never less than 900 px). They are packed away again when you are far off. Time away still counts toward respawns. Bosses, witches, bounties and hunters are always live.
 - New spawns appear near your level: within 5 levels either way in TurboHunt, never below your level − 1 in Hardcore.
-- **55%** of foes are ghost-type spirits with their own look (eyes, horns, tails, glow). Spirit-element foes always are.
+- **55%** of foes are ghost-type spirits with their own look (eyes, horns, tails, glow). Spirit-element foes always are. Ghost foes wear their rarity's colour wash and glow (see [Spirits](Spirits#rarity)).
+- **Camps everywhere.** Generated worlds put a monster camp on every stretch of reachable land: after the usual camps are laid out, any reachable ground more than 18 tiles from a camp gets one of its own, borrowing its kinds of foe and levels from the nearest camp. Worlds made by older builds (and Veilreach) are topped up the same way when they load.
 
 ## Under the hood
 

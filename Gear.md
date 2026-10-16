@@ -94,9 +94,13 @@ A dedicated window separate from the Bag (which holds consumables only):
 
 **Lock** a piece to protect it from selling. **Sell all unequipped** (optionally up to a quality) sells everything that isn't worn or locked.
 
-## The Bag (B)
+## The Bag
 
-The Bag now holds **items only** (potions, brews, crafting materials, food, ghost jars, cleanse salts, etc.). Gear has moved to Gear Inventory (I).
+Press **B**. The Bag holds **items only** (potions, brews, crafting materials, food, ghost jars, cleanse salts, etc.). Gear has moved to Gear Inventory (I).
+
+## Disenchanting
+
+Select a piece in Gear Inventory and **Disenchant** (80 kyo) to strip its last enchantment into your stash. From the stash you can set it onto another piece: a matching enchantment adds its power (up to that enchantment's maximum), otherwise it takes a new line (20 lines at most).
 
 ## Auto-equip
 
