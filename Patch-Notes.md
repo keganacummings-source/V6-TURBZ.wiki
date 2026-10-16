@@ -10,6 +10,14 @@ The latest changes, newest first. This page is generated from the game's README.
 - **Random elements:** on top of the 45% random-kind roll, half of all overworld foes roll a random element. It shows in their name ("Fire Kusa"), and their moves, colours and the ghost they drop all follow it.
 - **Multiplayer removed.** No lobbies, P2P play, party chat or player trading. The `/api/rtc` route and the signaling Durable Object are gone (wrangler migration `v4` deletes `SignalingRoom`). Accounts, cloud saves, leaderboards, the Shiny collection and the Discord bot stay.
 - **Ghost Box in TurboHunt:** Spirits (G) → Ghost Box has **Place Ghost Box here** (4 timber + 4 ore) and **Buy & place** (150 kyo). Once placed, **Move Ghost Box here** brings it to you from anywhere in the overworld. Right-clicking the ground also offers Place / Move Ghost Box here.
+- **New sound cues** (`public/sfx/fx2`–`fx7`, the CUES table in `engine.ts`). These are trimmed and level-matched from Kegan's recordings, with a little random pitch so repeats never sound identical.
+  - **Weapon blows and chopping/mining:** FX7 strikes.
+  - **Foes falling, getting hit, and ominous events** (hunters, bounty stars, nightfall, evil witches, bosses): FX6 thuds and booms.
+  - **Travel, ferries/portals, waking, dawn, shinies and loot:** FX5 swells and sparkles.
+  - **Level-ups, quest hand-ins, bounty claims and victory:** FX3 bursts and fanfares.
+  - **Gathering:** an FX4 pulse that lasts as long as the channel.
+  - **Building, chests, selling and the Ghost Box:** FX2 clicks and rattles.
+  - Spells keep the pitched FX1 voice. Every cue falls back to the old tone if its sound cannot load.
 
 ## World generator 3, shinies, Ascension & death screen
 
