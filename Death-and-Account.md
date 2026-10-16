@@ -40,7 +40,7 @@ The new witch:
 - keeps **85%** of the old kyo;
 - gets a fresh bag (2 potions, plus 2 trail rations in Hardcore);
 - gets a **fresh bounty board**, with no stars and no price on her head;
-- keeps your caught **spirits**.
+- keeps **every ghost**: your party and your Ghost Box, in TurboHunt and in Hardcore. When a witch dies her ghosts are banked on your account, and the next witch of that mode gets them back, even if you go back to the title screen and start a brand-new witch instead of choosing one on the death screen. The first ones join the party (up to 6), the rest wait in the Ghost Box.
 
 In Hardcore, survival bars, the clock and map quests reset too.
 
@@ -56,7 +56,7 @@ In Hardcore, survival bars, the clock and map quests reset too.
 | Finished sets (per class) | |
 | Caught spirits | |
 
-Skills, account level, perks and Account Score are shared between TurboHunt and Hardcore. Spirits and finished sets belong to each mode's own save.
+Skills, account level, perks and Account Score are shared between TurboHunt and Hardcore. Ghosts and finished sets belong to each mode: TurboHunt ghosts pass to your next TurboHunt witch, Hardcore ghosts to your next Hardcore witch.
 
 ## Second Chance
 

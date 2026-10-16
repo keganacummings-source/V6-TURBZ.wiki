@@ -119,7 +119,18 @@ In Hardcore, anything a foe drops goes into a **chest** where it fell: ordinary 
 
 - Walk up and press **E**, or click the chest. The game does **not** pause.
 - **Click** an item to read it (gear shows its stats, enchantments and how it compares to what you wear). **Shift+click** to take it straight away, or use **Take everything**.
-- A chest vanishes after **5 minutes**, or as soon as it is empty.
+- A chest vanishes after **5 minutes**, or as soon as it is empty. Its label turns red and the chest blinks in the last 30 seconds.
+- **Drops close together share one chest.** A foe that falls within 3 tiles of a chest adds its loot to that chest instead of making a new one, and the chest hops. A number on the chest shows how many drops are in the pile; it lasts as long as its newest drop.
+
+### Reading a chest from afar
+
+| What you see | What is inside |
+| --- | --- |
+| Plain chest, no light, label **SUPPLIES** | Items only (potions, meat, ore...) |
+| Beam of light and a ring on the ground, label **RARE GEAR ×2** | Gear. The colour is the best piece inside: grey worn, white common, green fine, blue rare, purple epic, orange legendary. Better gear has a taller beam. |
+| Gold sparkles circling it, label **BOSS LOOT** | A world boss, bounty or rival witch's drop |
+
+The chest window repeats this at the top (how much gear, how many items, how many drops merged) and has a **Reading chests** key.
 - Hardcore never puts gear on you by itself. **Double-click** a piece in the Bag to wear it.
 
 ## Resource nodes
