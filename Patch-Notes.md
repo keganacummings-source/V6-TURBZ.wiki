@@ -1,5 +1,12 @@
 # Patch Notes
 
+## Reaver Update — melee ignores all armor
+
+- **Melee now ignores 100% of armor and defenses** (it used to ignore half). Armor, physical resist, Ward, Guard, the Warded enchant and the Shell status do nothing against a melee hit, whoever swings it: you, foes, ghosts, Last Man Standing rivals and arena fighters. Dodges, evade windows and Echo Guard still work. Spells already skipped armor; ranged hits still face all of it.
+- **Foes no longer "adapt" to your armor against melee.** The ×0.65 to ×1.35 swing from freshly changed armor only applies to ranged hits now.
+- **30 new melee verses (the Reaver batch).** 20 strikes, 6 heavies and 4 lunges across all 11 elements, from Coffin Nail and Reed Slash up to Barrow Maul and Null Cleave. Some cleave (Ember Cleave, Wind Scythe), chain (Arc Hook), hit everyone around you (Censer Swing) or rake twice (Double Rake). Find them all in [Verses](Verses).
+- **Gear FX:** two new wing styles (Moth and Void) and 8 new patterns. See [Gear FX](Gear-FX).
+
 ## V6.2 — UI Remake
 
 Every screen except the Character Sheet was rebuilt on one shared kit (`src/components/ui-kit.tsx`).

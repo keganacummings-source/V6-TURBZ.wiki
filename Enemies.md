@@ -101,7 +101,7 @@ Foes roll traits from their species and element preferences (55% of the time), o
 | Brutal | BRUT | +15% crit chance. |
 | Regenerating | REGN | Slowly heals over time. |
 | Evasive | EVAD | Higher dodge chance. |
-| Armored | ARMR | Higher physical resist. |
+| Armored | ARMR | Higher physical resist against ranged hits. Melee ignores it. |
 | Spellward | SPLW | Higher spell resist. |
 | Giant | GINT | More health and damage; larger sprite. |
 | Unshakable | UNSH | Immune to sleep. |

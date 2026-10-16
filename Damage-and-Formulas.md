@@ -42,14 +42,14 @@ Every factor below multiplies the base.
 
 ### Melee cuts through defenses
 
-Every melee hit, everywhere (you on foes, foes on you, ghosts, Last Man Standing rivals and arena fighters), treats the target's **armor and defense stats at half**: armor, physical resistance, Ward and Guard. Spells still ignore armor entirely; ranged hits face all of it.
+Every melee hit, everywhere (you on foes, foes on you, ghosts, Last Man Standing rivals and arena fighters), **ignores all of the target's armor and defenses**: armor, physical resistance, Ward and Guard, plus the Warded enchant on foes and the Shell status on you. Spells already ignore armor; ranged hits face all of it. Dodges, evade windows and Echo Guard still work, because they stop a hit rather than reduce it.
 
 ### Step 3: armor, exposure and resistance
 
-- **Armor stops melee and ranged hits; spells ignore it.** Damage × 100 ÷ (100 + armor). **Melee counts only half the target's armor.** A normal foe has 4 + 2 × level armor (bosses +24, bounties and witches 10 + 3 × level, most animals 2). **Armor Crack** removes armor.
+- **Armor stops melee and ranged hits; spells ignore it.** Damage × 100 ÷ (100 + armor). **Melee ignores armor completely.** A normal foe has 4 + 2 × level armor (bosses +24, bounties and witches 10 + 3 × level, most animals 2). **Armor Crack** removes armor.
 - **Exposed** targets take ×1.25.
-- The foe's **physical resist** (melee and ranged, halved against melee) or **spell resist** is used as stored. Past 55% it bends toward 88% and never becomes immunity.
-- **Warded** foes take 15% less from everything.
+- The foe's **physical resist** (ranged only: melee ignores it) or **spell resist** is used as stored. Past 55% it bends toward 88% and never becomes immunity.
+- **Warded** foes take 15% less from everything, except melee.
 
 ### Step 4: chance rolls
 
@@ -119,7 +119,7 @@ Then:
 
 - **Melee:** ×1.1.
 - **Element (not spells):** the matchup against your **chest armor's element** (or your weapon's if no chest). Strong ×1.3, weak ×0.75, immune ×0.35.
-- **Armor (not spells):** × (100 + your smoothed armor) ÷ (100 + your armor now), held between ×0.65 and ×1.35. Against melee your armor now counts half. Gear you just put on cuts damage until the foes catch up.
+- **Armor (not spells):** × (100 + your smoothed armor) ÷ (100 + your armor now), held between ×0.65 and ×1.35. Melee ignores your armor, so this swing never applies to it. Gear you just put on cuts ranged damage until the foes catch up.
 - **Night** ×2 (Hardcore), **enraged** ×1.6, **Frenzied** below half health ×1.35.
 - **Crit:** the foe's crit chance (base 3%, Brutal +15%) for ×1.75.
 

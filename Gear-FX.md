@@ -14,7 +14,7 @@ Good gear shows. Every **Fine-or-better** piece you wear adds its own animated e
 
 | Part | Options |
 | --- | --- |
-| **Pattern** | orbit, comet, helix, sigil, shards, halo, wisps, petals, spiral, pulse… (16 patterns) |
+| **Pattern** | orbit, comet, helix, sigil, shards, halo, wisps, petals, spiral, pulse, nova, tendrils, rune, swarm, ribbons, flicker, aurora, void rift… (24 patterns) |
 | **Particle shape** | 8 shapes |
 | **Accent element** | A second element's colour mixed in (more likely on better quality) |
 | **Speed, spin, size, density, height** | Each varies per piece |
@@ -34,12 +34,32 @@ Rare (45%), Epic (75%) and Legendary (always) pieces roll their slot's signature
 
 | Slot | Signature |
 | --- | --- |
-| **Chest** | Wings: feathered, demon, crystal or spirit |
+| **Chest** | Wings: feathered, demon, crystal, spirit, moth or void |
 | **Legs** | Tail: demon, flame whip, wisp or orb chain |
 | **Feet** | Trail: afterimages, footprints, ribbon or spark wake |
 | **Head** | Crown: halo, horns, shard crown or third eye |
 | **Relic** | Familiar: orb, star or moon |
 | **Weapon** | Imbue: adds an extra layer to every verse you cast (echo twin, extra burst, sigils, comet copy) |
+
+### Wings — what changed
+
+The four original wing styles have been sharpened and extended:
+
+- **Feathered** — barbs now alternate accent colour; the outermost tip gets a rare glint frame.
+- **Demon** — the primary spar carries a travelling pulse of light along its vein.
+- **Crystal** — thin lattice connector lines run between each shard position.
+- **Spirit** — soft motes now drift upward off each wing tip.
+
+Two new styles were added:
+
+- **Moth Wings** — broad rounded membranes with a scattered scale pattern and an eyespot on the lower wing.
+- **Void Wings** — inky black fills with drifting light rifts that bleed through from the inside out.
+
+## Pet
+
+A tiny companion based on your custom sprite may appear alongside your witch. The pet wanders nearby on its own, following you loosely rather than staying fixed to your body.
+
+**Spawn chance is 5%**, rolling once when your gear set loads (only on Rare+ pieces). It is stable — your pet stays or stays away for as long as you wear the same gear. Swapping a key piece rerolls the chance.
 
 ## Set auras
 

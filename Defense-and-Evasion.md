@@ -62,7 +62,7 @@ How much of a blow a roll avoids depends on distance travelled versus the attack
 
 ## Damage reduction, in order
 
-Against a **melee** hit, Ward and Guard below count at half (melee ignores 50% of defenses).
+Against a **melee** hit, Ward, Guard and the Shell status are ignored completely (melee ignores all defenses). Items 3 to 7 still apply.
 
 1. **Ward** enchantment: damage × (1 − Ward ÷ 160). An **Ironroot Phial** adds 20%. Together they used to stop at **45%** off. Past that the reduction still grows but bends toward **80%** and never reaches it.
 2. **Guard** (class and trait stat): the old knee is **60%** off. Past that it bends toward **90%**. A negative Guard bends toward **80%** more damage taken (the old knee was 50% more).
