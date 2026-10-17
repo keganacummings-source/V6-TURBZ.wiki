@@ -120,6 +120,30 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Orbit Strike** | Air | Strike | Vortex | 54 | Expose | — | Circle the enemy in a tight arc. Land the full loop undamaged and the finishing cut always crits. |
 | **Grave Circle** | Spirit | Strike | Vortex | 50 | Gloom | — | Walk a slow ring around them. An unbroken orbit seals the curse and crits. |
 | **Ember Spin** | Fire | Strike | Vortex | 52 | Burn | — | Spin a burning path around the target. Complete the ring and ignite — guaranteed. |
+| **Storm Lattice** | Electric | Strike | Chain | 46 | Spark | chains to 4 more within 130px, 80% per jump | A lattice of bolts that leaps across five foes. |
+| **Thunder Glyph** | Electric | Channel | Sigil | 62 | Spark | splash 52px at 40% | Draw a glyph and let it strike four times. |
+| **Requiem** | Spirit | Strike | Spectral | 40 | Gloom | hits every foe within 104px of you (85%); returns for a 60% second cut | The choir sings in a ring, then sings again. |
+| **Storm Volley** | Air | Strike | Barrage | 30 | — | splash 48px at 50% | Six arrows in a fan; the far ones still bite. |
+| **Shockwave Palm** | Normal | Heavy | Wave | 60 | Expose | splash 70px at 55% | One palm so heavy the air behind them breaks. |
+| **Skullsplitter** | Fire | Heavy | Meteor | 88 | Expose | splash 40px at 50% | Raise the axe high and bring it down through the guard. |
+| **Firestorm** | Fire | Channel | Meteor | 40 | Burn | splash 64px at 60% | Meteors fall in waves around the target. |
+| **Tsunami** | Water | Strike | Wave | 50 | Soak | splash 80px at 70% | A wall of water that rolls over everything in front of it. |
+| **Whirlpool** | Water | Strike | Vortex | 28 | Soak | hits every foe within 70px of you (85%) | A whirlpool that keeps pulling, hit after hit. |
+| **Gale Blades** | Air | Strike | Boomerang | 30 | — | returns for a 60% second cut | Four wind blades that boomerang back. |
+| **Boulder Toss** | Earth | Strike | Meteor | 64 | Root | splash 70px at 60% | Rip up a boulder and throw it. It shatters on landing. |
+| **Daybreak** | Light | Strike | Nova | 46 | Expose | hits every foe within 96px of you (85%); returns for a 60% second cut | The sun rises in a ring around you, twice. |
+| **Event Horizon** | Void | Channel | Vortex | 44 | Gloom | splash 66px at 60% | A small black hole that chews everything near it. |
+| **Judgment Bell** | Light | Strike | Pillar | 34 | Silence | hits every foe within 92px of you (85%) | A bell rings out over everyone close and silences them. |
+| **Jackpot** | Normal | Strike | Barrage | 18 | — | — | Seven coins, fired so fast they sound like one. |
+| **Voodoo Doll** | Spirit | Strike | Sigil | 24 | Gloom | — | Pins in the doll, one at a time. |
+| **Hemorrhage** | Ghoul | Channel | Bloom | 58 | Leech | hits every foe within 88px of you (85%) | Open every vein close by. |
+| **Lullaby** | Air | Strike | Wave | 20 | Sleep | hits every foe within 96px of you (85%) | A soft tune that puts a whole ring to sleep. |
+| **Divine Smite** | Light | Heavy | Pillar | 70 | Expose | splash 56px at 60% | A pillar of light follows the blade down. |
+| **Feather Storm** | Light | Strike | Barrage | 24 | Expose | splash 56px at 50% | A storm of razor feathers falling around the target. |
+| **Crownfall** | Light | Strike | Meteor | 52 | Silence | splash 72px at 65% | A golden crown falls from the sky and shatters. |
+| **Sob Wave** | Water | Strike | Wave | 30 | Soak | hits every foe within 90px of you (85%) | One sob, and a wave rolls out around her. |
+| **Monsoon** | Water | Channel | Barrage | 22 | Soak | splash 70px at 50% | The sky cries with her: five falling waves. |
+| **Heartbreak** | Water | Heavy | Bloom | 66 | Gloom | hits every foe within 80px of you (85%); returns for a 50% second cut | Everything she held in, all at once. |
 
 ## All verses
 
@@ -129,6 +153,8 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Banshee Reel** | Air | Strike | Ranged (fast) | 40 | 96% | 12% | 3 | Gloom | 177 | 0.75s | A dancing cut that arrives early. |
 | **Bounce Cut** | Air | Strike | Ranged (volley) | 30 | 98% | 18% | 3 | — | 132 | 0.64s | Moonhopper starter. A cut on the bounce. |
 | **Chorus** | Air | Strike | Spell | 28 | 100% | 8% | 1 | Gloom | 263 | 1.05s | Songweaver starter. The chorus hits everyone in the ring. |
+| **Crater Crash** | Air | Heavy | Melee | 54 | 88% | 14% | 0 | Root | 60 | 1.95s | Hop to the moon and land on them. |
+| **Crescendo** | Air | Strike | Spell | 26 | 100% | 8% | 1 | Gloom | 194 | 1.02s | Each note louder than the last, four in all. |
 | **Crow Hop** | Air | Blink | Melee | 14 | 100% | 12% | 3 | — | 64 | 0.37s | A bird-step. The nick is a feather. |
 | **Crow Shot** | Air | Strike | Ranged (long) | 48 | 90% | 22% | 1 | — | 314 | 1s | Pathfinder starter. One careful shot. It looks for the eye. |
 | **Cyclone** | Air | Strike | Ranged (long) | 50 | 94% | 14% | 2 | — | 180 | 0.95s | Outrider signature. A fast tearing wind. |
@@ -136,6 +162,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Dread Ballad** | Air | Channel | Spell | 54 | 92% | 8% | 1 | Gloom | 220 | 1.82s | Songweaver signature. A verse that unsettles the ring. |
 | **Fleetfoot** | Air | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Run far faster for four seconds. |
 | **Flip** | Air | Roll | Melee | 8 | 100% | 16% | 3 | — | 64 | 2.6s | Moonhopper starter. Flip out of the hit. |
+| **Gale Blades** | Air | Strike | Ranged (long) | 30 | 96% | 16% | 2 | — | 293 | 0.72s | Four wind blades that boomerang back. |
 | **Gale Dash** | Air | Dash | Melee | 14 | 100% | 10% | 3 | — | 40 | 1.6s | Ride the wind forward and nick anything you pass. |
 | **Gale Vortex** | Air | Strike | Spell | 40 | 92% | 8% | 1 | Root | 227 | 1.23s | A whirlwind that pins everything near the target. |
 | **Ghost Gust** | Air | Strike | Ranged (fast) | 38 | 96% | 14% | 3 | — | 260 | 0.73s | A fast cutting gust. |
@@ -143,6 +170,10 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Gull Rush** | Air | Lunge | Melee | 30 | 94% | 14% | 2 | — | 64 | 0.58s | Dive in on a screech, clip them, wheel out. |
 | **Gust Roll** | Air | Roll | Melee | 8 | 100% | 10% | 3 | — | 64 | 2.6s | Outrider starter. The wind rolls you out of the blow. |
 | **Hop Dash** | Air | Dash | Melee | 10 | 100% | 14% | 3 | — | 40 | 1.6s | Moonhopper starter. Another hop. They still haven't pinned you. |
+| **Hunter's Trap** | Air | Strike | Ranged (fast) | 36 | 96% | 10% | 1 | Root | 175 | 0.87s | A snare arrow that pins the target and everyone beside it. |
+| **Jetstream** | Air | Dash | Melee | 26 | 100% | 12% | 3 | — | 40 | 1.6s | Ride the jetstream and cut a line through the pack. |
+| **Lullaby** | Air | Strike | Spell | 20 | 96% | 0% | 1 | Sleep | 96 | 0.93s | A soft tune that puts a whole ring to sleep. |
+| **Lunar Barrage** | Air | Strike | Ranged (fast) | 22 | 96% | 20% | 2 | — | 215 | 0.63s | Moonbeam kicks from above, three hops in a row. |
 | **Marking Flare** | Air | Strike | Ranged (long) | 26 | 100% | 8% | 2 | Expose | 293 | 0.68s | Pathfinder starter. A flare that opens the guard for the volley. |
 | **Moon Boomerang** | Air | Strike | Ranged (fast) | 32 | 94% | 16% | 2 | — | 208 | 0.75s | A crescent that cuts on the way out and again on the way back. |
 | **Moon Hook** | Air | Strike | Ranged (fast) | 32 | 94% | 18% | 2 | — | 280 | 0.75s | A hooked cut that lifts them. |
@@ -157,13 +188,17 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Reed Slash** | Air | Strike | Melee | 34 | 98% | 20% | 3 | — | 60 | 0.55s | A whip-fast cut. Always first. |
 | **Rest Note** | Air | Heal | Spell | 32 | 100% | 0% | 2 | Mend | 40 | 3.2s | Songweaver starter. The quiet bar. It mends. |
 | **Slipstream** | Air | Dash | Melee | 12 | 100% | 12% | 3 | — | 40 | 1.6s | Outrider starter. Dash on the slipstream and nick what you pass. |
+| **Storm Volley** | Air | Strike | Ranged (long) | 30 | 92% | 12% | 1 | — | 289 | 0.8s | Six arrows in a fan; the far ones still bite. |
 | **Tail Strike** | Air | Strike | Ranged (long) | 36 | 96% | 16% | 2 | — | 323 | 0.79s | Outrider starter. A shot loosed without slowing down. |
 | **Verse Hook** | Air | Strike | Spell | 36 | 96% | 10% | 2 | Gloom | 278 | 1.07s | Songweaver starter. A hooked note that unsettles. |
 | **Wind Pin** | Air | Strike | Ranged (volley) | 34 | 94% | 10% | 1 | Root | 147 | 0.85s | Pathfinder starter. An arrow that nails their foot to the ground. |
 | **Wind Scythe** | Air | Strike | Melee | 44 | 92% | 16% | 1 | — | 64 | 0.77s | A wide reaping arc that catches the neighbours. |
+| **Aegis Quake** | Earth | Heavy | Melee | 58 | 90% | 8% | 0 | Root | 56 | 2.03s | Slam the shield three times; the ground ripples out each time. |
 | **Barrow Maul** | Earth | Heavy | Melee | 78 | 78% | 8% | 0 | Root | 60 | 2.41s | A stone mallet that pins them to the barrow. |
+| **Boulder Toss** | Earth | Strike | Ranged (volley) | 64 | 84% | 10% | 0 | Root | 146 | 1.26s | Rip up a boulder and throw it. It shatters on landing. |
 | **Briar Cathedral** | Earth | Heavy | Melee | 54 | 86% | 8% | 0 | Root | 58 | 1.95s | The garden stands up and grabs. |
 | **Briar Roll** | Earth | Roll | Melee | 10 | 100% | 6% | 3 | — | 64 | 2.6s | A thorn nick on the way through. Not a kill. |
+| **Bulwark Charge** | Earth | Lunge | Melee | 40 | 92% | 6% | 1 | Expose | 64 | 0.73s | Charge behind the shield, cracking guards, then brace. |
 | **Bulwark Ward** | Earth | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Bulwark starter. The shield drinks the next blow. |
 | **Coffin Thorn** | Earth | Strike | Melee | 46 | 90% | 10% | 1 | — | 36 | 0.78s | A thorn from the lid. |
 | **Crash Down** | Earth | Lunge | Melee | 72 | 82% | 10% | 1 | Root | 160 | 1.02s | Sprint at them and land like a stone dropped from height. The ground cracks. |
@@ -182,6 +217,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Shield Rush** | Earth | Lunge | Melee | 32 | 90% | 8% | 1 | Root | 64 | 0.66s | Bulwark starter. Charge with the shield up and pin them. |
 | **Stone Knuckle** | Earth | Strike | Melee | 40 | 96% | 12% | 2 | Expose | 40 | 0.67s | A fist wrapped in grave stone. It cracks the guard. |
 | **Stone Ward** | Earth | Ward | Spell | 0 | 100% | 0% | 2 | Shell | 40 | 5.5s | Earthshaker starter. A slab between you and the hit. |
+| **Tectonic Fury** | Earth | Heavy | Melee | 54 | 86% | 8% | 0 | Root | 64 | 1.95s | Three quakes, each wider than the last. |
 | **Tectonic Slam** | Earth | Heavy | Melee | 86 | 78% | 8% | 0 | Root | 64 | 2.56s | Earthshaker signature. The ground breaks under them. |
 | **Thorn Answer** | Earth | Strike | Ranged (long) | 26 | 96% | 10% | 2 | Root | 257 | 0.68s | Roots bite the striker if you do not slip. |
 | **Thorn Bloom** | Earth | Strike | Spell | 40 | 94% | 8% | 1 | Root | 230 | 1.23s | A thorn flower opens under them and grabs the ring. |
@@ -197,9 +233,11 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Static Needle** | Electric | Strike | Spell | 28 | 100% | 12% | 3 | Spark | 288 | 0.84s | Spellweaver starter. A fast needle of lightning. |
 | **Storm Cleave** | Electric | Lunge | Melee | 66 | 84% | 14% | 1 | Spark | 165 | 0.96s | Close the gap in a bolt and cleave on arrival. The charge sparks everything near the landing. |
 | **Storm Lattice** | Electric | Strike | Ranged (long) | 48 | 90% | 12% | 2 | Spark | 250 | 0.92s | A cage of lightning. It jumps. |
+| **Storm Lattice** | Electric | Strike | Spell | 46 | 94% | 12% | 1 | Spark | 185 | 1.32s | A lattice of bolts that leaps across five foes. |
 | **Storm Step** | Electric | Blink | Spell | 16 | 100% | 10% | 3 | Spark | 152 | 0.66s | Spellweaver starter. Step through the bolt to their side. |
 | **Storm Wail** | Electric | Strike | Spell | 50 | 86% | 8% | 1 | Spark | 240 | 1.38s | The sky answers back. |
 | **Storm Ward** | Electric | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Spellweaver starter. A cage of sparks around you. |
+| **Thunder Glyph** | Electric | Channel | Spell | 62 | 86% | 10% | 0 | Spark | 174 | 2.11s | Draw a glyph and let it strike four times. |
 | **Weaver Lash** | Electric | Strike | Spell | 46 | 92% | 14% | 1 | Spark | 279 | 1.32s | Spellweaver starter. A lash that jumps to one more foe. |
 | **Ash Blink** | Fire | Blink | Spell | 14 | 100% | 8% | 3 | Burn | 185 | 0.63s | Channeler starter. Leave as ash and arrive as fire. |
 | **Ash Counter** | Fire | Strike | Ranged (fast) | 28 | 94% | 14% | 2 | Burn | 185 | 0.7s | A cinder flicked back. Small, mean, unreliable. |
@@ -208,17 +246,22 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Battle Rush** | Fire | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Adrenaline: faster feet and sharper crits. |
 | **Blood Rush** | Fire | Lunge | Melee | 40 | 86% | 14% | 1 | Burn | 64 | 0.73s | Bloodrager starter. A screaming charge that sets them alight. |
 | **Burning Edge** | Fire | Strike | Melee | 48 | 90% | 16% | 1 | Burn | 56 | 0.8s | Ronin starter. The edge stays hot. |
+| **Carnage** | Fire | Strike | Melee | 44 | 88% | 14% | 1 | Burn | 60 | 0.77s | Three wide burning swings that chew through a crowd. |
 | **Cinder Bite** | Fire | Strike | Melee | 55 | 85% | 18% | 0 | Burn | 58 | 0.93s | Close, cruel, and hot. |
 | **Cinder Lane** | Fire | Strike | Spell | 36 | 94% | 8% | 1 | Burn | 173 | 1.17s | Channeler starter. A lane of coals between you and them. |
 | **Cinder Tumble** | Fire | Roll | Melee | 8 | 100% | 4% | 3 | — | 64 | 2.6s | Roll through coals. Distance or a scorch. |
 | **Coal Rush** | Fire | Lunge | Melee | 36 | 90% | 12% | 1 | Burn | 64 | 0.7s | Charge through the coals and leave a scorch. |
+| **Crescent Moon** | Fire | Strike | Melee | 38 | 94% | 30% | 2 | Burn | 60 | 0.65s | A crescent arc of flame off the drawn blade. |
 | **Draw Lunge** | Fire | Lunge | Melee | 34 | 92% | 22% | 2 | Burn | 64 | 0.61s | Ronin starter. Draw on the way in. |
+| **Eightfold Cut** | Fire | Strike | Melee | 18 | 98% | 34% | 2 | Burn | 48 | 0.47s | Eight cuts in a single breath. |
 | **Ember Cleave** | Fire | Strike | Melee | 48 | 90% | 14% | 1 | Burn | 56 | 0.8s | A burning arc that licks the foes beside the target. |
 | **Ember Heart** | Fire | Heal | Spell | 18 | 100% | 0% | 2 | Mend | 40 | 3.2s | A warm coal of mending for the witch. |
 | **Ember Ring** | Fire | Strike | Spell | 30 | 100% | 8% | 2 | Burn | 80 | 0.98s | You flare. Every foe close to you catches. |
 | **Ember Spin** | Fire | Strike | Melee | 52 | 88% | 36% | 0 | Burn | 64 | 0.9s | Spin a burning path around the target. Complete the ring and ignite — guaranteed. |
 | **Ember Trail** | Fire | Strike | Spell | 42 | 95% | 12% | 1 | Burn | 200 | 1.26s | Leaves a burning stitch. |
+| **Firestorm** | Fire | Channel | Spell | 40 | 90% | 8% | 0 | Burn | 120 | 1.69s | Meteors fall in waves around the target. |
 | **First Wail** | Fire | Strike | Ranged (volley) | 30 | 100% | 6% | 2 | — | 240 | 0.72s | A thin cry that still burns. |
+| **Flame Whip** | Fire | Strike | Spell | 38 | 94% | 10% | 1 | Burn | 196 | 1.2s | A whip of fire that cracks across three foes. |
 | **Fury Dash** | Fire | Dash | Melee | 14 | 100% | 10% | 3 | Burn | 40 | 1.6s | Bloodrager starter. Dash through and leave a scorch. |
 | **Glass Grin** | Fire | Strike | Melee | 48 | 90% | 28% | 1 | Expose | 64 | 0.8s | A smiling cut that opens guard. |
 | **Hearth Line** | Fire | Strike | Ranged (fast) | 34 | 96% | 8% | 1 | Burn | 222 | 0.85s | A straight road of coals. |
@@ -233,16 +276,19 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Rampage** | Fire | Heavy | Melee | 82 | 80% | 14% | 0 | Burn | 60 | 2.48s | Bloodrager signature. An unhinged overhead that sets them alight. |
 | **Second Draw** | Fire | Strike | Melee | 36 | 96% | 28% | 3 | Burn | 52 | 0.57s | Ronin starter. The cut after the draw. Still early. |
 | **Sheath Dash** | Fire | Dash | Melee | 8 | 100% | 14% | 3 | — | 40 | 1.6s | Ronin starter. Sheathe and leave. |
+| **Skullsplitter** | Fire | Heavy | Melee | 88 | 78% | 18% | 0 | Expose | 60 | 2.6s | Raise the axe high and bring it down through the guard. |
 | **Solar Guillotine** | Fire | Heavy | Melee | 70 | 76% | 18% | 0 | Burn | 52 | 2.26s | One bright cut. The windup is honest. |
 | **Starfall** | Fire | Channel | Spell | 64 | 84% | 10% | 0 | Burn | 175 | 2.14s | Pull a burning star down on them. Everything close burns too. |
 | **Backbite** | Ghoul | Blink | Melee | 18 | 96% | 18% | 2 | Leech | 64 | 0.47s | A sip from the spine. Not a feast. |
 | **Bat Swarm** | Ghoul | Blink | Melee | 18 | 96% | 12% | 3 | Leech | 64 | 0.41s | Burst into bats and reform beside them. |
+| **Bat Swarm** | Ghoul | Strike | Spell | 22 | 100% | 8% | 1 | Leech | 290 | 0.96s | A swarm that bites five times and returns the blood. |
 | **Blood Blink** | Ghoul | Blink | Spell | 18 | 94% | 14% | 3 | Leech | 183 | 0.69s | Nightlord starter. Blink on a vein and arrive fed. |
 | **Blood Bound** | Ghoul | Lunge | Melee | 28 | 96% | 12% | 2 | Leech | 120 | 0.56s | The hunger carries you through three targets. Each sip is its own drink. |
 | **Blood Step** | Ghoul | Blink | Melee | 20 | 92% | 14% | 2 | Leech | 64 | 0.49s | Step through them and keep a drop. |
 | **Bone Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Dreadknight starter. Ribs lock across the next hit. |
 | **Carrion Rend** | Ghoul | Strike | Melee | 40 | 94% | 20% | 2 | Leech | 48 | 0.67s | Claws that remember the last meal. |
 | **Crimson Drain** | Ghoul | Strike | Spell | 48 | 94% | 10% | 1 | Leech | 170 | 1.35s | Nightlord signature. Pull their blood across the air. |
+| **Death Knell** | Ghoul | Strike | Melee | 50 | 90% | 10% | 1 | Leech | 58 | 0.82s | The greatsword rings twice and the dead answer. |
 | **Deep Thirst** | Ghoul | Channel | Spell | 62 | 84% | 10% | 0 | Leech | 114 | 2.11s | Nightlord starter. Hold the thirst until it is a river. |
 | **Double Rake** | Ghoul | Strike | Melee | 36 | 98% | 12% | 2 | Leech | 44 | 0.63s | Two drags of the claws. The second follows a heartbeat later. |
 | **Drink** | Ghoul | Strike | Spell | 42 | 92% | 12% | 1 | Leech | 181 | 1.26s | Nightlord starter. A short drink across the air. |
@@ -251,11 +297,14 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Grave Grasp** | Ghoul | Strike | Spell | 46 | 92% | 12% | 1 | Root | 191 | 1.32s | Cold hands close on their ankles and hold. |
 | **Grave Pounce** | Ghoul | Lunge | Melee | 22 | 88% | 16% | 2 | Leech | 64 | 0.51s | In, bite, out. The bite is a sip. |
 | **Grave Surge** | Ghoul | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Dreadknight starter. The hunger hurries the body. |
+| **Hemorrhage** | Ghoul | Channel | Spell | 58 | 88% | 10% | 0 | Leech | 88 | 2.03s | Open every vein close by. |
 | **Hunger Step** | Ghoul | Lunge | Melee | 28 | 92% | 14% | 2 | Leech | 64 | 0.56s | Dreadknight starter. Step in and take a mouthful. |
+| **Marrow Cleave** | Ghoul | Heavy | Melee | 72 | 84% | 12% | 0 | Leech | 62 | 2.29s | A slow cleave that drinks from everyone it touches. |
 | **Marrow Comet** | Ghoul | Channel | Spell | 62 | 82% | 14% | 0 | Leech | 183 | 2.11s | A rib torn into a comet. |
 | **Plate Bite** | Ghoul | Strike | Melee | 42 | 92% | 12% | 1 | Leech | 48 | 0.75s | Dreadknight starter. The plate bites, and you drink. |
 | **Soul Reap** | Ghoul | Heavy | Melee | 70 | 86% | 10% | 0 | Leech | 60 | 2.26s | Dreadknight signature. A scything blow that drinks deep. |
 | **Vein Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Nightlord starter. Their blood, worn as a ward. |
+| **Avalanche** | Ice | Lunge | Melee | 34 | 90% | 10% | 1 | Root | 64 | 0.68s | Crash forward like falling snow, three heavy blows. |
 | **Frost Bite** | Ice | Strike | Ranged (volley) | 44 | 92% | 12% | 1 | Sleep | 135 | 0.96s | Cold enough to dream. |
 | **Frost Glide** | Ice | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Skate on your own ice for four seconds. |
 | **Frost Mail** | Ice | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | A coat of rime on the witch. |
@@ -270,6 +319,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Icicle Thrust** | Ice | Strike | Melee | 36 | 96% | 24% | 2 | Sleep | 64 | 0.63s | A long thin stab. Cold enough to dream. |
 | **Long Winter** | Ice | Strike | Melee | 40 | 94% | 10% | 1 | Root | 56 | 0.73s | Vanguard starter. A patient cut that freezes the feet. |
 | **Mirror Ward** | Ice | Ward | Spell | 8 | 100% | 6% | 3 | Shell | 70 | 5.5s | A pane that answers with a shard. |
+| **Permafrost** | Ice | Strike | Melee | 48 | 92% | 8% | 1 | Root | 56 | 0.8s | Plant the blade; ice spikes burst in a ring. |
 | **Rime Edge** | Ice | Strike | Melee | 40 | 96% | 20% | 2 | Expose | 60 | 0.67s | A frosted edge that opens the guard. |
 | **Rime Guard** | Ice | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vanguard starter. Rime plates the next wound shut. |
 | **Rime Spire** | Ice | Strike | Ranged (fast) | 52 | 84% | 16% | 1 | Root | 191 | 1.05s | A spire from under their heel. |
@@ -285,12 +335,18 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Choir Bell** | Light | Channel | Spell | 58 | 88% | 10% | 1 | Expose | 167 | 1.89s | A bell that staggers the ring. |
 | **Court Step** | Light | Dash | Melee | 0 | 100% | 0% | 3 | — | 40 | 1.6s | Sovereign starter. The court makes way. |
 | **Crown Ward** | Light | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Sovereign starter. The crown takes the blow. |
+| **Crownfall** | Light | Strike | Spell | 52 | 90% | 10% | 0 | Silence | 258 | 1.52s | A golden crown falls from the sky and shatters. |
+| **Crusade** | Light | Lunge | Melee | 36 | 92% | 12% | 1 | Expose | 64 | 0.7s | Charge, strike, strike again, then raise the shield. |
 | **Dawn Blink** | Light | Blink | Spell | 12 | 100% | 10% | 3 | Expose | 157 | 0.6s | Beacon starter. Blink on a ray and leave them lit. |
 | **Dawn Lance** | Light | Strike | Spell | 40 | 100% | 10% | 2 | — | 284 | 1.13s | Focused and unkind to void. |
 | **Dawnblade** | Light | Strike | Melee | 46 | 94% | 14% | 2 | Expose | 64 | 0.72s | A blade of first light. |
+| **Daybreak** | Light | Strike | Spell | 46 | 92% | 14% | 1 | Expose | 96 | 1.32s | The sun rises in a ring around you, twice. |
+| **Divebomb** | Light | Lunge | Melee | 50 | 90% | 16% | 1 | Expose | 64 | 0.82s | Climb, then dive wings-first into the crowd. |
+| **Divine Smite** | Light | Heavy | Melee | 70 | 86% | 14% | 0 | Expose | 58 | 2.26s | A pillar of light follows the blade down. |
 | **Edict** | Light | Strike | Spell | 36 | 96% | 8% | 2 | Silence | 249 | 1.07s | Sovereign starter. A shorter decree. Still rude. |
 | **Feather Cut** | Light | Strike | Spell | 32 | 96% | 14% | 2 | Expose | 197 | 1.01s | Seraph starter. A cut from above. |
 | **Feather Glide** | Light | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Spread the wings and glide. |
+| **Feather Storm** | Light | Strike | Spell | 24 | 98% | 14% | 1 | Expose | 248 | 0.99s | A storm of razor feathers falling around the target. |
 | **Focus Lance** | Light | Strike | Ranged (volley) | 36 | 100% | 22% | 3 | Expose | 155 | 0.71s | A fast lance. It can speak before theirs. |
 | **Forgiven** | Light | Strike | Spell | 24 | 100% | 6% | 2 | Expose | 274 | 0.89s | Absolver starter. A soft blow that still opens the guard. |
 | **Full Grace** | Light | Heal | Spell | 46 | 100% | 0% | 2 | Mend | 40 | 3.2s | Absolver starter. The long prayer, said shorter. |
@@ -299,6 +355,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Halo Mend** | Light | Heal | Spell | 22 | 100% | 4% | 2 | Mend | 40 | 3.2s | Mends the caster. |
 | **Holy Flash** | Light | Strike | Spell | 46 | 90% | 14% | 2 | Expose | 230 | 1.22s | A lance of chapel-light. |
 | **Judgment** | Light | Heavy | Melee | 80 | 84% | 12% | 0 | Expose | 64 | 2.45s | Oathkeeper signature. A sentence carried out in steel. |
+| **Judgment Bell** | Light | Strike | Spell | 34 | 98% | 8% | 1 | Silence | 92 | 1.14s | A bell rings out over everyone close and silences them. |
 | **Lantern Guard** | Light | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | A lantern ward around the witch. |
 | **Lantern Rain** | Light | Strike | Ranged (volley) | 36 | 100% | 8% | 1 | Expose | 153 | 0.87s | Votives fall in a line. |
 | **Lantern Vault** | Light | Blink | Melee | 14 | 100% | 8% | 3 | — | 64 | 0.37s | Leap the blow and tap them with the lantern. |
@@ -309,8 +366,11 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Oath Charge** | Light | Lunge | Melee | 34 | 90% | 12% | 1 | Expose | 64 | 0.68s | Oathkeeper starter. Charge because you said you would. |
 | **Pilgrim Step** | Light | Dash | Melee | 0 | 100% | 0% | 3 | — | 40 | 1.6s | Absolver starter. A pilgrim's step out of the swing. |
 | **Prism Bloom** | Light | Strike | Spell | 38 | 98% | 16% | 2 | Expose | 209 | 1.1s | Shards of light unfold like petals and open their guard. |
+| **Prism Ray** | Light | Strike | Spell | 40 | 96% | 18% | 1 | Expose | 230 | 1.23s | A ray that splits through a prism to four more foes. |
 | **Reveal Beam** | Light | Strike | Spell | 34 | 98% | 10% | 2 | Expose | 191 | 1.04s | Beacon starter. A beam that shows the gap. |
+| **Royal Guard** | Light | Strike | Spell | 30 | 100% | 6% | 1 | Expose | 253 | 1.08s | Phantom guards strike every foe near the throne. |
 | **Royal Procession** | Light | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Make way. Faster stride for four seconds. |
+| **Sanctuary** | Light | Heal | Spell | 44 | 100% | 0% | 2 | Mend | 40 | 3.2s | A long mend that keeps knitting after the prayer. |
 | **Sky Mend** | Light | Heal | Spell | 28 | 100% | 0% | 2 | Mend | 40 | 3.2s | Seraph starter. Mend on the wing. |
 | **Smiting Rod** | Light | Heavy | Melee | 70 | 84% | 12% | 0 | Expose | 60 | 2.26s | A sentence carried out with a rod. |
 | **Sun Pillar** | Light | Channel | Spell | 60 | 90% | 12% | 0 | Expose | 154 | 2.07s | A column of noon bursts from the ground under them. |
@@ -328,15 +388,19 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Breath Roll** | Normal | Roll | Melee | 8 | 100% | 8% | 3 | — | 64 | 2.6s | Ironpalm starter. Roll on the exhale. Rarely slips. |
 | **Coffin Nail** | Normal | Strike | Melee | 28 | 100% | 22% | 3 | — | 36 | 0.5s | One quick jab with a rusted nail. Fast and mean. |
 | **Command Strike** | Normal | Strike | Melee | 44 | 94% | 10% | 1 | Expose | 56 | 0.77s | Warlord starter. A blow that tells the line where to look. |
+| **Commander's Arc** | Normal | Strike | Melee | 50 | 92% | 10% | 1 | Expose | 60 | 0.82s | A wide sweeping cut that tells the line to follow. |
 | **Deal Dash** | Normal | Dash | Melee | 0 | 100% | 0% | 3 | — | 40 | 1.6s | Coinmaster starter. Leave the table. Quickly. |
+| **Dragon Combo** | Normal | Strike | Melee | 24 | 98% | 14% | 2 | — | 42 | 0.53s | Jab, jab, palm, knee, uppercut: a five-step string. |
 | **Field Mend** | Normal | Heal | Spell | 26 | 100% | 0% | 2 | Mend | 40 | 3.2s | Warlord starter. A short mend between orders. |
 | **Flowing Step** | Normal | Dash | Melee | 8 | 100% | 8% | 3 | — | 40 | 1.6s | Water-smooth footwork. Rarely slips. |
 | **Gilded Toss** | Normal | Strike | Ranged (volley) | 38 | 98% | 20% | 2 | Expose | 160 | 0.81s | Coinmaster signature. A coin to the eye. Rude and effective. |
+| **Gold Rush** | Normal | Dash | Melee | 32 | 100% | 10% | 3 | Expose | 40 | 1.6s | Dash through the crowd scattering sharp coins. |
 | **Grapple Hook** | Normal | Lunge | Melee | 20 | 94% | 10% | 2 | — | 64 | 0.49s | Hook them and pull yourself in. |
 | **Gravedigger's Swing** | Normal | Heavy | Melee | 68 | 82% | 8% | 0 | Expose | 60 | 2.22s | A spade through the guard. The windup is honest. |
 | **Hundred Palm** | Normal | Strike | Melee | 52 | 96% | 14% | 2 | — | 36 | 0.77s | Ironpalm signature. A blur of open-hand strikes. |
 | **Interest** | Normal | Strike | Ranged (volley) | 40 | 92% | 18% | 1 | — | 131 | 0.91s | Coinmaster starter. The debt comes due as a thrown coin. |
 | **Iron Rush** | Normal | Lunge | Melee | 32 | 92% | 12% | 2 | — | 64 | 0.6s | Ironpalm starter. Close the step and the palms follow. |
+| **Jackpot** | Normal | Strike | Ranged (fast) | 18 | 96% | 20% | 2 | — | 171 | 0.59s | Seven coins, fired so fast they sound like one. |
 | **Line Charge** | Normal | Lunge | Melee | 36 | 88% | 10% | 1 | Expose | 64 | 0.7s | Warlord starter. The line charges with you. |
 | **Marrow Drain** | Normal | Strike | Spell | 34 | 95% | 6% | 1 | Leech | 178 | 1.14s | Takes the warmth out of a rib. |
 | **Measured Strike** | Normal | Strike | Melee | 30 | 100% | 5% | 2 | — | 44 | 0.58s | Clean tempo. Nothing wasted. |
@@ -350,8 +414,10 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Royal Decree** | Normal | Channel | Spell | 56 | 92% | 10% | 1 | Silence | 290 | 1.86s | Sovereign signature. By order of the crown, be quiet. |
 | **Salt Riposte** | Normal | Strike | Ranged (volley) | 24 | 100% | 16% | 3 | — | 174 | 0.58s | Catch the blade and return a chip. It slips often. |
 | **Salt Roll** | Normal | Roll | Melee | 0 | 100% | 0% | 3 | — | 64 | 2.6s | Distance decides the blow. Spam and you trip. |
+| **Shockwave Palm** | Normal | Heavy | Melee | 60 | 88% | 10% | 0 | Expose | 48 | 2.07s | One palm so heavy the air behind them breaks. |
 | **Temple Bell** | Normal | Heavy | Melee | 64 | 82% | 10% | 0 | Expose | 48 | 2.14s | Ironpalm starter. One heavy palm to the temple. |
 | **Tri Blitz** | Normal | Lunge | Melee | 34 | 96% | 14% | 2 | — | 120 | 0.61s | Shoot into three enemies in a row — one hit apiece, no stopping. |
+| **Warpath** | Normal | Lunge | Melee | 44 | 90% | 10% | 1 | Expose | 64 | 0.77s | Lead the charge: a lunge, a cleave, a shoulder. |
 | **Bell Step** | Spirit | Blink | Spell | 12 | 100% | 8% | 3 | — | 239 | 0.6s | Spirit Caller starter. A bell, and you are somewhere else. |
 | **Blood Pact** | Spirit | Channel | Spell | 60 | 88% | 12% | 0 | Leech | 190 | 2.07s | Hexbinder signature. A signed curse that pays you back. |
 | **Choir Pull** | Spirit | Strike | Spell | 36 | 94% | 8% | 1 | Leech | 241 | 1.17s | Spirit Caller starter. The choir takes a sip and hands it back. |
@@ -362,6 +428,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Grave Waltz** | Spirit | Lunge | Melee | 38 | 94% | 14% | 2 | Leech | 64 | 0.65s | Three steps, one sip. |
 | **Grave Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Spirit Caller starter. The dead stand between you and the blow. |
 | **Grave Whisper** | Spirit | Strike | Ranged (long) | 30 | 100% | 6% | 3 | Gloom | 304 | 0.64s | A low chill. |
+| **Hex Chain** | Spirit | Strike | Spell | 36 | 94% | 10% | 1 | Leech | 168 | 1.17s | A cursed chain that binds four foes together. |
 | **Hex Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Hexbinder starter. The hex sits on the next blow instead. |
 | **Keen Whisper** | Spirit | Surge | Melee | 0 | 100% | 0% | 2 | Expose | 40 | 8s | Sharpen the witch's next cuts. |
 | **Lantern Ring** | Spirit | Strike | Spell | 28 | 100% | 6% | 1 | Gloom | 255 | 1.05s | Vigilant starter. Fear rolls out in a ring. |
@@ -370,28 +437,37 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Pack Fear** | Spirit | Strike | Ranged (fast) | 18 | 100% | 4% | 2 | Gloom | 205 | 0.59s | The ring flinches. Little damage, long chill. |
 | **Pact Step** | Spirit | Blink | Spell | 16 | 96% | 12% | 3 | Leech | 199 | 0.66s | Hexbinder starter. Step through the pact and take a drop. |
 | **Phantom Hands** | Spirit | Strike | Spell | 44 | 94% | 10% | 1 | Leech | 188 | 1.29s | The dead reach up through the floor and take a sip. |
+| **Requiem** | Spirit | Strike | Spell | 40 | 96% | 8% | 1 | Gloom | 104 | 1.23s | The choir sings in a ring, then sings again. |
+| **Ribbon Lunge** | Spirit | Lunge | Melee | 30 | 96% | 18% | 2 | Gloom | 64 | 0.58s | Lunge on a ribbon and keep moving. |
+| **Sentinel Shot** | Spirit | Strike | Spell | 40 | 96% | 14% | 2 | Gloom | 187 | 1.13s | A watchfire bolt that jumps to two more foes. |
 | **Shadow Creep** | Spirit | Strike | Spell | 42 | 94% | 12% | 1 | Gloom | 202 | 1.26s | Arrives before the body does. |
 | **Signed Cut** | Spirit | Strike | Spell | 40 | 92% | 12% | 1 | Leech | 206 | 1.23s | Hexbinder starter. A cut with your name already on the blood. |
 | **Silk Roll** | Spirit | Roll | Melee | 10 | 100% | 14% | 3 | Gloom | 64 | 2.6s | Bladedancer starter. Silk, then you are behind the swing. |
 | **Sixfold Ring** | Spirit | Strike | Spell | 30 | 100% | 6% | 1 | Gloom | 275 | 1.08s | Spirit Caller starter. A ring of spirits hits everyone close. |
 | **Soul Mend** | Spirit | Heal | Spell | 34 | 100% | 0% | 2 | Mend | 40 | 3.2s | Spirit Caller signature. Borrowed spirits knit your wounds. |
+| **Soul Weave** | Spirit | Strike | Spell | 34 | 100% | 6% | 2 | Leech | 186 | 1.04s | Thread the dead between foes; every stitch drinks. |
 | **Spin Lunge** | Spirit | Lunge | Melee | 32 | 92% | 18% | 2 | Gloom | 64 | 0.6s | Bladedancer starter. Spin in and keep spinning. |
 | **Spirit Glide** | Spirit | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Drift like a ghost. Faster for four seconds. |
 | **Spirit Mend** | Spirit | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Knit the witch's wounds from the veil. |
 | **Step Cut** | Spirit | Strike | Melee | 34 | 98% | 16% | 3 | — | 52 | 0.55s | Bladedancer starter. The cut is the step. |
 | **Tempo** | Spirit | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Bladedancer starter. The tempo lifts. Verses come back hungry. |
 | **Veil Rend** | Spirit | Strike | Melee | 52 | 88% | 22% | 1 | Gloom | 56 | 0.84s | Tears the veil, and whoever stands behind it. |
+| **Veil Storm** | Spirit | Strike | Melee | 26 | 98% | 16% | 2 | Gloom | 50 | 0.54s | A spinning storm of silk and steel, six cuts around you. |
 | **Vigil Ward** | Spirit | Ward | Spell | 10 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vigilant signature. Spirits stand guard for three seconds. |
+| **Voodoo Doll** | Spirit | Strike | Spell | 24 | 100% | 8% | 1 | Gloom | 233 | 0.99s | Pins in the doll, one at a time. |
+| **Warding Circle** | Spirit | Strike | Spell | 30 | 100% | 6% | 1 | Gloom | 290 | 1.08s | A circle of lanterns that frightens and then flares. |
 | **Watch Mend** | Spirit | Heal | Spell | 30 | 100% | 0% | 2 | Mend | 40 | 3.2s | Vigilant starter. The watch mends its own. |
 | **Whirling Veil** | Spirit | Strike | Melee | 46 | 94% | 16% | 2 | Gloom | 64 | 0.72s | Bladedancer signature. A spinning dance of silk and steel. |
 | **Wraith Claw** | Spirit | Strike | Melee | 44 | 94% | 16% | 2 | Gloom | 52 | 0.7s | Cold fingers that arrive before the hand. |
 | **Abyss Rift** | Void | Channel | Spell | 74 | 86% | 14% | 0 | Gloom | 230 | 2.33s | Phasewalker signature. Tear a hole and let it stare. |
 | **Chain Hex** | Void | Strike | Spell | 40 | 92% | 16% | 1 | Spark | 210 | 1.23s | Hexes leap once. |
+| **Event Horizon** | Void | Channel | Spell | 44 | 90% | 12% | 0 | Gloom | 117 | 1.77s | A small black hole that chews everything near it. |
 | **Feint** | Void | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Nightblade starter. Sell the feint. Feet and crits sharpen. |
 | **Hex Carousel** | Void | Strike | Ranged (long) | 42 | 90% | 16% | 1 | Spark | 275 | 0.94s | Hexes ride a wheel and hop once. |
 | **Hex Sigil** | Void | Channel | Spell | 56 | 88% | 14% | 0 | Silence | 164 | 1.99s | A circle of runes draws itself under them, then goes off. |
 | **Hollow Cut** | Void | Strike | Melee | 42 | 94% | 18% | 1 | Gloom | 52 | 0.75s | A cut that leaves a quiet hole. |
 | **Hollow Dirge** | Void | Strike | Spell | 54 | 84% | 18% | 0 | Sleep | 246 | 1.55s | The long note under the floor. |
+| **Mirror Rift** | Void | Blink | Spell | 30 | 96% | 18% | 3 | Gloom | 151 | 0.87s | Blink, leaving a rift that cuts on both ends. |
 | **Nowhere** | Void | Dash | Melee | 0 | 100% | 0% | 3 | — | 40 | 1.6s | Phasewalker starter. A step that does not quite happen here. |
 | **Null Cleave** | Void | Heavy | Melee | 74 | 80% | 12% | 0 | Silence | 64 | 2.33s | A black cleaver that steals the next word from everyone near. |
 | **Opening Cut** | Void | Strike | Melee | 44 | 94% | 18% | 2 | Expose | 52 | 0.7s | Nightblade starter. The first honest cut after the feint. |
@@ -401,8 +477,10 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Shadow Strike** | Void | Blink | Melee | 34 | 96% | 30% | 3 | Expose | 64 | 0.55s | Nightblade signature. Blink behind them and open the guard. |
 | **Summon Bell** | Void | Channel | Spell | 12 | 100% | 4% | 1 | — | 203 | 1.03s | A bell for things that should stay buried. |
 | **The Stare** | Void | Strike | Spell | 44 | 90% | 12% | 1 | Gloom | 209 | 1.29s | Phasewalker starter. Let the rift look at them. |
+| **Thousand Cuts** | Void | Strike | Melee | 22 | 98% | 30% | 2 | Expose | 44 | 0.51s | Five cuts so fast they land as one. |
 | **Throat Nick** | Void | Strike | Melee | 30 | 98% | 34% | 3 | Expose | 40 | 0.51s | Nightblade starter. A small cut in the gap. It likes to crit. |
 | **Umbra Lunge** | Void | Lunge | Melee | 38 | 90% | 14% | 1 | Gloom | 64 | 0.71s | Slip across the gap in shadow and cut. |
+| **Umbral Step** | Void | Blink | Melee | 30 | 96% | 26% | 3 | Gloom | 64 | 0.51s | Step through their shadow and stab twice on arrival. |
 | **Veil Interrupt** | Void | Strike | Ranged (volley) | 22 | 100% | 8% | 4 | Silence | 168 | 0.47s | Cut their verse. Yours is small on purpose. |
 | **Veil Step** | Void | Blink | Melee | 16 | 100% | 10% | 3 | — | 64 | 0.39s | A short blink and a nick. It slips if you spam it. |
 | **Void Hymn** | Void | Channel | Spell | 72 | 84% | 12% | 0 | Gloom | 135 | 2.29s | The long note. Your hands are busy. |
@@ -419,19 +497,27 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Brine Cloak** | Water | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Salt on the shoulders. The next blow is smaller. |
 | **Brine Lash** | Water | Strike | Melee | 52 | 86% | 14% | 0 | Soak | 58 | 0.9s | Salt that bites twice in memory. |
 | **Brine Ward** | Water | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Wellspring starter. Salt on the skin. The next blow is smaller. |
+| **Broadside** | Water | Strike | Ranged (long) | 40 | 88% | 12% | 0 | Soak | 273 | 0.99s | A pistol volley and a cutlass slash in one motion. |
 | **Cutlass Flurry** | Water | Strike | Melee | 50 | 94% | 16% | 2 | Soak | 48 | 0.76s | Corsair signature. Three salted cuts. |
 | **Drip Hex** | Water | Strike | Ranged (fast) | 32 | 100% | 6% | 1 | Soak | 184 | 0.83s | Soaks the joints. |
+| **Heartbreak** | Water | Heavy | Spell | 66 | 86% | 18% | 0 | Gloom | 80 | 2.18s | Everything she held in, all at once. |
 | **Low Blow** | Water | Strike | Melee | 34 | 96% | 22% | 2 | Soak | 44 | 0.61s | Corsair starter. Below the belt. Salt in it. |
 | **Maelstrom** | Water | Channel | Spell | 68 | 88% | 8% | 0 | Soak | 190 | 2.22s | Wellspring signature. A whirlpool that drowns their stride. |
+| **Monsoon** | Water | Channel | Spell | 22 | 98% | 8% | 1 | Soak | 190 | 1.21s | The sky cries with her: five falling waves. |
 | **Pale Foam** | Water | Strike | Ranged (long) | 30 | 100% | 4% | 2 | — | 258 | 0.72s | Soft water, perfect tempo. |
 | **Plunder** | Water | Strike | Melee | 46 | 90% | 14% | 1 | Soak | 52 | 0.78s | Corsair starter. Take the cut and the coin of blood. |
+| **Puddle Step** | Water | Blink | Spell | 10 | 100% | 8% | 3 | Soak | 145 | 0.57s | Sink into a puddle and come up somewhere else. |
+| **Riptide Slash** | Water | Strike | Melee | 30 | 96% | 18% | 2 | Soak | 50 | 0.58s | A cross slash, then a reverse. |
 | **Rising Dirge** | Water | Strike | Spell | 44 | 92% | 10% | 1 | — | 274 | 1.29s | The hymn of the reach. |
 | **Salt Cathedral** | Water | Heal | Spell | 18 | 100% | 0% | 2 | Mend | 40 | 3.2s | A chapel of brine knits you. |
 | **Salt Gash** | Water | Strike | Melee | 42 | 94% | 18% | 1 | Soak | 52 | 0.75s | A salted cut that never quite closes. |
 | **Salt Roll** | Water | Roll | Melee | 10 | 100% | 10% | 3 | Soak | 64 | 2.6s | Corsair starter. Roll under the swing, soaking as you go. |
 | **Sip Vein** | Water | Strike | Ranged (volley) | 36 | 95% | 8% | 1 | Leech | 165 | 0.87s | Drinks a little life back. |
+| **Sob Wave** | Water | Strike | Spell | 30 | 100% | 6% | 1 | Soak | 90 | 1.08s | One sob, and a wave rolls out around her. |
+| **Sorrow Mend** | Water | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Crying it out. It helps. |
 | **Spring Mend** | Water | Heal | Spell | 40 | 100% | 0% | 2 | Mend | 40 | 3.2s | Wellspring starter. The spring closes the cut. |
 | **Spring Well** | Water | Strike | Spell | 34 | 94% | 6% | 1 | Soak | 180 | 1.14s | Wellspring starter. A well opens under them and soaks the ring. |
+| **Tear Lance** | Water | Strike | Spell | 48 | 94% | 12% | 1 | Soak | 189 | 1.35s | Crying Girl signature. A lance of tears that pierces three foes. |
 | **Tide Court** | Water | Strike | Ranged (fast) | 46 | 92% | 8% | 1 | Soak | 228 | 0.98s | A court of waves sits on them. |
 | **Tide Crasher** | Water | Lunge | Melee | 68 | 82% | 10% | 1 | Soak | 155 | 0.98s | Ride a wave of water at the target and break over them like a shore. |
 | **Tide Mend** | Water | Heal | Spell | 28 | 100% | 0% | 2 | Mend | 40 | 3.2s | Drink the fight back. |
@@ -439,8 +525,11 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Tide Slip** | Water | Lunge | Melee | 12 | 100% | 6% | 3 | Soak | 64 | 0.35s | Slide under the swing. Salt on the way out. |
 | **Tide Step** | Water | Dash | Melee | 10 | 100% | 6% | 3 | Soak | 40 | 1.6s | Wellspring starter. Step with the tide. |
 | **Tidebreaker** | Water | Heavy | Melee | 66 | 84% | 10% | 0 | Soak | 64 | 2.18s | A club of wave-worn timber. The splash soaks the ring. |
+| **Tsunami** | Water | Strike | Spell | 50 | 90% | 6% | 0 | Soak | 280 | 1.49s | A wall of water that rolls over everything in front of it. |
 | **Undertow** | Water | Strike | Spell | 46 | 92% | 8% | 1 | Soak | 279 | 1.32s | A wave rolls out and drags at everyone it reaches. |
 | **Urn Shell** | Water | Ward | Spell | 18 | 100% | 0% | 2 | Shell | 40 | 5.5s | A wet ward. |
+| **Weeping Blade** | Water | Strike | Melee | 26 | 98% | 16% | 2 | Soak | 52 | 0.54s | A blade of tears: three quick cuts, then she weeps again. |
+| **Whirlpool** | Water | Strike | Spell | 28 | 100% | 6% | 1 | Soak | 70 | 1.05s | A whirlpool that keeps pulling, hit after hit. |
 
 ## Verse ranks
 

@@ -160,6 +160,11 @@ Spend perks in **Skills** (**K**, Account perks tab). Perks are permanent copies
 | **Mana Flow** | 1% faster mana recovery | 20 |
 | **Stamina Flow** | +1% faster stamina recovery | 20 |
 | **Body Tide** | +1% health, which also lifts mana and stamina | 16 |
+| **Combo Core** | +1% damage on the extra hits of multi-hit verses | 16 |
+| **Trickster** | 1% shorter class gimmick cooldown (cannot pass 50%) | 15 |
+| **Showstopper** | +1% damage from your class gimmick | 20 |
+| **Shapeshifter** | +1% damage and 0.5% less damage taken while transformed | 16 |
+| **Afterimage** | +1% class gimmick duration | 15 |
 
 ### Under the hood
 

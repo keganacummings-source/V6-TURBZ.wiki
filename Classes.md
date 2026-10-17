@@ -57,9 +57,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Tank |
 | Buffs | +38% Guard, +10% Vitality, +5% Affinity |
 | Drawbacks | -10% Agility, -5% Haste |
-| Passive | Stands firm: heavy hits are blunted by a raised shield. |
+| Passive | Iron Bastion (R): plant the shield, take 80% less damage and send half of every blow back. |
 | Signature verse | Shield Bash |
-| Starting verses | Shield Bash, Rampart, Wall Drop, Bulwark Ward, Shield Rush |
+| Starting verses | Shield Bash, Rampart, Wall Drop, Bulwark Ward, Shield Rush, Aegis Quake, Bulwark Charge |
 | Skill aptitudes | Mining ×2.5 |
 
 #### Dreadknight
@@ -72,9 +72,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Tank |
 | Buffs | +18% Lifesteal, +10% Vitality, +5% Guard, +5% Affinity |
 | Drawbacks | -8% Agility, -30% Recovery |
-| Passive | Heals by taking, not by resting. |
+| Passive | Grave Tether (R): chain up to four foes and drink their health for 8s. |
 | Signature verse | Soul Reap |
-| Starting verses | Soul Reap, Plate Bite, Bone Ward, Grave Surge, Hunger Step |
+| Starting verses | Soul Reap, Plate Bite, Bone Ward, Grave Surge, Hunger Step, Death Knell, Marrow Cleave |
 | Skill aptitudes | Bounty Hunting ×2.5 |
 
 #### Vanguard
@@ -87,9 +87,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Tank |
 | Buffs | +42% Vitality, +5% Guard, +5% Affinity, Immune to Soak |
 | Drawbacks | -5% Agility, -10% Arcana |
-| Passive | Cold plate: water never weighs it down. |
+| Passive | Glacier Path (R): for 10s you leave a trail of ice that roots and cuts every foe that crosses it. |
 | Signature verse | Glacier Charge |
-| Starting verses | Glacier Charge, Long Winter, Ice Breath, Rime Guard, Skate |
+| Starting verses | Glacier Charge, Long Winter, Ice Breath, Rime Guard, Skate, Permafrost, Avalanche |
 | Skill aptitudes | Survival ×2.5 |
 
 #### Earthshaker
@@ -102,9 +102,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Tank |
 | Buffs | +22% Might, +18% Vitality, +5% Affinity, Immune to Root |
 | Drawbacks | -20% Agility, -8% Haste |
-| Passive | Unmovable stone. Slow to start, slower to fall. |
+| Passive | Meteor Leap (R): leap to your mouse and slam down, rooting everything you land near. |
 | Signature verse | Tectonic Slam |
-| Starting verses | Tectonic Slam, Hill Drop, Quake, Stone Ward, Root Step |
+| Starting verses | Tectonic Slam, Hill Drop, Quake, Stone Ward, Root Step, Tectonic Fury, Boulder Toss |
 | Skill aptitudes | Woodcutting ×2.5 |
 
 #### Oathkeeper
@@ -117,9 +117,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Tank |
 | Buffs | +22% Guard, +14% Might, +5% Affinity, Immune to Gloom |
 | Drawbacks | -15% Agility |
-| Passive | The oath holds against fear. |
+| Passive | Oath of Retribution (R): for 6s store every blow you take (you feel half), then release it twice over. |
 | Signature verse | Judgment |
-| Starting verses | Judgment, Answer, Vow, Sworn Ward, Oath Charge |
+| Starting verses | Judgment, Answer, Vow, Sworn Ward, Oath Charge, Divine Smite, Crusade |
 | Skill aptitudes | Building ×2.5 |
 
 ### Bruisers
@@ -134,9 +134,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +28% Haste, +5% Might, +10% Recovery, +5% Affinity, Immune to Sleep |
 | Drawbacks | -20% Arcana |
-| Passive | Discipline: never dozes, always breathing. |
+| Passive | Hundred Fists (R): plant your feet and strike everything around you ten times a second. |
 | Signature verse | Hundred Palm |
-| Starting verses | Hundred Palm, Palm Check, Temple Bell, Breath Roll, Iron Rush |
+| Starting verses | Hundred Palm, Palm Check, Temple Bell, Breath Roll, Iron Rush, Dragon Combo, Shockwave Palm |
 | Skill aptitudes | Physical ×2.5 |
 
 #### Bloodrager
@@ -149,9 +149,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +42% Might, +5% Affinity, +5% Vitality, Immune to Gloom |
 | Drawbacks | -25% Guard |
-| Passive | Fear never takes; every cut feeds the rage. |
+| Passive | Trophy Skins (R): wear the hide of a boss you have killed. Every boss slain joins your catalog. |
 | Signature verse | Rampage |
-| Starting verses | Rampage, Rage Cleave, Pain Well, Fury Dash, Blood Rush |
+| Starting verses | Rampage, Rage Cleave, Pain Well, Fury Dash, Blood Rush, Carnage, Skullsplitter |
 | Skill aptitudes | Skinning ×2.5 |
 
 #### Corsair
@@ -164,9 +164,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +15% Might, +12% Agility, +12% Fortune, +5% Affinity, Immune to Soak |
 | Drawbacks | -10% Guard |
-| Passive | Sea legs: water never slows the step. |
+| Passive | Grapple Hook (R): hook the spot under your mouse. A foe is yanked to you and stunned, a wall pulls you to it. |
 | Signature verse | Cutlass Flurry |
-| Starting verses | Cutlass Flurry, Low Blow, Plunder, Salt Roll, Boarding Lunge |
+| Starting verses | Cutlass Flurry, Low Blow, Plunder, Salt Roll, Boarding Lunge, Broadside, Riptide Slash |
 | Skill aptitudes | Fishing ×2.5 |
 
 #### Warlord
@@ -179,9 +179,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +12% Vitality, +12% Might, +12% Guard, +6% Haste, +5% Affinity |
 | Drawbacks | -5% Agility |
-| Passive | Rally Cry hastens and sharpens the whole body. |
+| Passive | War Banner (R): plant a banner for 15s. Inside its ring you hit 30% harder and take 25% less. |
 | Signature verse | Rally Cry |
-| Starting verses | Rally Cry, Command Strike, Field Mend, Banner Ward, Line Charge |
+| Starting verses | Rally Cry, Command Strike, Field Mend, Banner Ward, Line Charge, Warpath, Commander's Arc |
 | Skill aptitudes | Physical ×2 |
 
 #### Nightlord
@@ -194,9 +194,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +12% Lifesteal, +18% Arcana, +5% Affinity |
 | Drawbacks | -45% Recovery, -5% Guard |
-| Passive | Feeds on every wound. Rest does little. |
+| Passive | Blood Moon (R): for 8s every hit you land heals you for 40% of it, and bats lash the foes near you. |
 | Signature verse | Crimson Drain |
-| Starting verses | Crimson Drain, Drink, Deep Thirst, Vein Ward, Blood Blink |
+| Starting verses | Crimson Drain, Drink, Deep Thirst, Vein Ward, Blood Blink, Bat Swarm, Hemorrhage |
 | Skill aptitudes | Skinning ×2 |
 
 #### Ronin
@@ -209,9 +209,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +14 crit Precision, +18% Might, +5% Affinity |
 | Drawbacks | -5% Vitality, -10% Guard |
-| Passive | The first cut is the deepest. |
+| Passive | Iaido Dash (R): dash in a line to your mouse and cut every foe on the path with a guaranteed crit. |
 | Signature verse | Iaido Draw |
-| Starting verses | Iaido Draw, Second Draw, Burning Edge, Sheath Dash, Draw Lunge |
+| Starting verses | Iaido Draw, Second Draw, Burning Edge, Sheath Dash, Draw Lunge, Crescent Moon, Eightfold Cut |
 | Skill aptitudes | Hunting ×2 |
 
 ### Mobilitys
@@ -226,9 +226,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Mobility |
 | Buffs | +22 crit Precision, +8% Agility, +5% Affinity |
 | Drawbacks | -15% Vitality, -12% Guard |
-| Passive | Every step is a feint. Armor is for the slow. |
+| Passive | Shadow Cat (R): turn into a black cat with 4x movement speed. The first hit after you leave cat form deals double damage. |
 | Signature verse | Shadow Strike |
-| Starting verses | Shadow Strike, Throat Nick, Opening Cut, Feint, Void Roll |
+| Starting verses | Shadow Strike, Throat Nick, Opening Cut, Feint, Void Roll, Thousand Cuts, Umbral Step |
 | Skill aptitudes | Evasion ×2.5 |
 
 #### Outrider
@@ -241,9 +241,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Mobility |
 | Buffs | +42% Agility, +5% Affinity, Immune to Root |
 | Drawbacks | -15% Vitality, -10% Guard |
-| Passive | Cannot be rooted. Cannot sit still. |
+| Passive | Cyclone Ride (R): become a cyclone for 6s, double speed, shredding foes you pass through. |
 | Signature verse | Cyclone |
-| Starting verses | Cyclone, Tail Strike, Gust Roll, Over the Hill, Slipstream |
+| Starting verses | Cyclone, Tail Strike, Gust Roll, Over the Hill, Slipstream, Gale Blades, Jetstream |
 | Skill aptitudes | Adventuring ×2.5 |
 
 #### Seraph
@@ -256,9 +256,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Mobility |
 | Buffs | +24% Agility, +14% Recovery, +5% Affinity, Immune to Root |
 | Drawbacks | -10% Might, -10% Guard |
-| Passive | Wings: the ground cannot hold it. |
+| Passive | Skyborne (R): take flight for 10s. Fly over walls and water, 60% faster, untouchable by melee. |
 | Signature verse | Wingburst |
-| Starting verses | Wingburst, Feather Cut, Sky Mend, Glide Ward, Ascent |
+| Starting verses | Wingburst, Feather Cut, Sky Mend, Glide Ward, Ascent, Feather Storm, Divebomb |
 | Skill aptitudes | Wayfinding ×2.5 |
 
 #### Moonhopper
@@ -271,9 +271,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Mobility |
 | Buffs | +32% Agility, +8 crit Precision, +6% Haste, +5% Affinity, Immune to Root |
 | Drawbacks | -20% Vitality, -15% Guard |
-| Passive | Too bouncy to pin down. |
+| Passive | Moon Rabbit (R): turn into a rabbit with a moon aura for 15s. Hop toward your mouse and every landing thumps the foes below. |
 | Signature verse | Moon Hop |
-| Starting verses | Moon Hop, Bounce Cut, Moon Kick, Flip, Hop Dash |
+| Starting verses | Moon Hop, Bounce Cut, Moon Kick, Flip, Hop Dash, Lunar Barrage, Crater Crash |
 | Skill aptitudes | Wayfinding ×2 |
 
 #### Bladedancer
@@ -286,9 +286,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Mobility |
 | Buffs | +18% Haste, +18% Agility, +5% Affinity |
 | Drawbacks | -15% Vitality |
-| Passive | Moving fast keeps every verse fresh. |
+| Passive | Blade Waltz (R): three blades orbit you for 8s and cut whatever they touch. |
 | Signature verse | Whirling Veil |
-| Starting verses | Whirling Veil, Step Cut, Tempo, Silk Roll, Spin Lunge |
+| Starting verses | Whirling Veil, Step Cut, Tempo, Silk Roll, Spin Lunge, Veil Storm, Ribbon Lunge |
 | Skill aptitudes | Adventuring ×2 |
 
 ### Casters
@@ -303,9 +303,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Caster |
 | Buffs | +42% Arcana, +5% Affinity |
 | Drawbacks | -15% Vitality, -10% Guard |
-| Passive | Long casts crackle harder; the body is paper. |
+| Passive | Overload (R): for 10s every spell forks into two extra bolts. |
 | Signature verse | Arc Bolt |
-| Starting verses | Arc Bolt, Static Needle, Weaver Lash, Storm Ward, Storm Step |
+| Starting verses | Arc Bolt, Static Needle, Weaver Lash, Storm Ward, Storm Step, Storm Lattice, Thunder Glyph |
 | Skill aptitudes | Magic ×2.5 |
 
 #### Channeler
@@ -318,9 +318,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Caster |
 | Buffs | +25% Arcana, +12% Haste, +5% Affinity, Immune to Burn |
 | Drawbacks | -10% Guard |
-| Passive | Made of flame: burns cannot hurt it. |
+| Passive | Living Pyre (R): become a walking bonfire for 10s that burns everything close. |
 | Signature verse | Inferno |
-| Starting verses | Inferno, Held Flame, Cinder Lane, Kiln Ward, Ash Blink |
+| Starting verses | Inferno, Held Flame, Cinder Lane, Kiln Ward, Ash Blink, Firestorm, Flame Whip |
 | Skill aptitudes | Alchemy ×2.5 |
 
 #### Beacon
@@ -333,9 +333,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Caster |
 | Buffs | +12 crit Precision, +15% Arcana, +5% Affinity, Immune to Gloom |
 | Drawbacks | -8% Vitality |
-| Passive | Too bright for gloom. |
+| Passive | Sun Lance (R): hold a beam from you to your mouse for 6s that burns and exposes all it touches. |
 | Signature verse | Sunburst |
-| Starting verses | Sunburst, Reveal Beam, Noon Lance, Lantern Ward, Dawn Blink |
+| Starting verses | Sunburst, Reveal Beam, Noon Lance, Lantern Ward, Dawn Blink, Prism Ray, Daybreak |
 | Skill aptitudes | Magic ×2 |
 
 #### Phasewalker
@@ -348,9 +348,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Caster |
 | Buffs | +18% Agility, +18% Arcana, +5% Affinity, Immune to Sleep |
 | Drawbacks | -10% Vitality, -15% Recovery |
-| Passive | Never sleeps. Never quite heals. |
+| Passive | Rift Blink: double-click anywhere on the map to teleport there (R also blinks to your mouse). |
 | Signature verse | Abyss Rift |
-| Starting verses | Abyss Rift, The Stare, Rift Ward, Nowhere, Phase Cut |
+| Starting verses | Abyss Rift, The Stare, Rift Ward, Nowhere, Phase Cut, Event Horizon, Mirror Rift |
 | Skill aptitudes | Evasion ×2 |
 
 #### Hexbinder
@@ -363,9 +363,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Caster |
 | Buffs | +22% Arcana, +8% Lifesteal, +5% Affinity |
 | Drawbacks | -15% Vitality, -15% Recovery |
-| Passive | Every hex returns a little life. |
+| Passive | Wraith Veil (R): phase into ghost mode for 20s. You can only hurt enemy ghosts and only enemy ghosts can hurt you. |
 | Signature verse | Blood Pact |
-| Starting verses | Blood Pact, Signed Cut, Debt Ring, Hex Ward, Pact Step |
+| Starting verses | Blood Pact, Signed Cut, Debt Ring, Hex Ward, Pact Step, Hex Chain, Voodoo Doll |
 | Skill aptitudes | Catching ×2.5 |
 
 ### Supports
@@ -380,9 +380,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +20% Recovery, +5% Arcana, +5% Affinity, Immune to Gloom |
 | Drawbacks | -15% Might |
-| Passive | A full choir follows: six spirits out at once, and ghostkeeping comes fast. |
+| Passive | Choir Lead (R): an aura that makes your spirits follow your mouse and pulse the foes they touch. |
 | Signature verse | Soul Mend |
-| Starting verses | Soul Mend, Choir Pull, Sixfold Ring, Grave Ward, Bell Step |
+| Starting verses | Soul Mend, Choir Pull, Sixfold Ring, Grave Ward, Bell Step, Requiem, Soul Weave |
 | Skill aptitudes | Ghostkeeping ×2.6 |
 
 #### Wellspring
@@ -395,9 +395,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +48% Recovery, +5% Arcana, +5% Affinity, Immune to Soak |
 | Drawbacks | -5% Agility |
-| Passive | Flows through water like it is home. |
+| Passive | Tide Pool (R): open a healing pool at your mouse. You mend inside it, foes are soaked. |
 | Signature verse | Maelstrom |
-| Starting verses | Maelstrom, Spring Well, Spring Mend, Brine Ward, Tide Step |
+| Starting verses | Maelstrom, Spring Well, Spring Mend, Brine Ward, Tide Step, Tsunami, Whirlpool |
 | Skill aptitudes | Survival ×2 |
 
 #### Absolver
@@ -410,9 +410,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +35% Recovery, +10% Guard, +5% Affinity, Immune to Silence |
 | Drawbacks | -25% Might |
-| Passive | Prayer cannot be silenced. |
+| Passive | Halo of Mercy (R): for 8s you cannot fall below 1 health and half of every hit heals you instead. |
 | Signature verse | Absolution |
-| Starting verses | Absolution, Forgiven, Full Grace, Mercy Ward, Pilgrim Step |
+| Starting verses | Absolution, Forgiven, Full Grace, Mercy Ward, Pilgrim Step, Sanctuary, Judgment Bell |
 | Skill aptitudes | Social ×2.5 |
 
 #### Vigilant
@@ -425,9 +425,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +20% Guard, +12% Recovery, +5% Affinity, Immune to Sleep |
 | Drawbacks | -5% Agility, -4 crit Precision |
-| Passive | Always awake, always warded. |
+| Passive | Night Watch Lantern (R): set a lantern at your mouse that terrifies and burns foes for 12s. |
 | Signature verse | Vigil Ward |
-| Starting verses | Vigil Ward, Watch Mend, Lantern Ring, Night Watch, Fear Step |
+| Starting verses | Vigil Ward, Watch Mend, Lantern Ring, Night Watch, Fear Step, Warding Circle, Sentinel Shot |
 | Skill aptitudes | Shroom ×2.5 |
 
 #### Coinmaster
@@ -440,9 +440,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +45% Fortune, +5% Affinity |
 | Drawbacks | -10% Might, -5% Vitality |
-| Passive | Kills pay out a heavier purse. |
+| Passive | Coin Rain (R): rain coins on the spot under your mouse. The more kyo you carry, the harder they hit. |
 | Signature verse | Gilded Toss |
-| Starting verses | Gilded Toss, Odds Mark, Interest, Deal Dash, Purse Hook |
+| Starting verses | Gilded Toss, Odds Mark, Interest, Deal Dash, Purse Hook, Jackpot, Gold Rush |
 | Skill aptitudes | Trading ×2.6 |
 
 #### Songweaver
@@ -455,9 +455,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +32% Insight, +8% Haste, +8% Recovery, +5% Affinity, Immune to Silence |
 | Drawbacks | -15% Might, -5% Vitality |
-| Passive | A song is never silenced; learns from every verse. |
+| Passive | Tempo Shift (R): for 8s foes near you stagger in place while your verses come back twice as fast. |
 | Signature verse | Dread Ballad |
-| Starting verses | Dread Ballad, Verse Hook, Rest Note, Chorus, Dance Step |
+| Starting verses | Dread Ballad, Verse Hook, Rest Note, Chorus, Dance Step, Crescendo, Lullaby |
 | Skill aptitudes | Cooking ×2.5 |
 
 #### Sovereign
@@ -470,10 +470,25 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +18% Fortune, +18% Insight, +10% Guard, +8% Vitality, +5% Affinity, Immune to Silence |
 | Drawbacks | -15% Agility, -5% Haste |
-| Passive | None may silence the crown. |
+| Passive | Royal Decree (R): every foe near you kneels (sleeps) and takes 30% more damage for 6s. |
 | Signature verse | Royal Decree |
-| Starting verses | Royal Decree, Edict, Levy, Crown Ward, Court Step |
+| Starting verses | Royal Decree, Edict, Levy, Crown Ward, Court Step, Crownfall, Royal Guard |
 | Skill aptitudes | Looting ×2.5 |
+
+#### Crying Girl
+
+*Every tear is a choice.* Builds her own loadout from every perk in the veil. Grinds Social.
+
+|  |  |
+| --- | --- |
+| Element / race | Water · Tide |
+| Role | Support |
+| Buffs | +10% Arcana, +10% Recovery, +5% Affinity |
+| Drawbacks | — |
+| Passive | Tearstorm (R): a weeping storm follows her for 12s, soaking and cutting foes and mending her for each one it hits. Fully custom: choose her element, role, fight style and stat lean, then pick 4 perks from every new and legacy perk. |
+| Signature verse | Tear Lance |
+| Starting verses | Tear Lance, Sob Wave, Sorrow Mend, Puddle Step, Monsoon, Weeping Blade, Heartbreak |
+| Skill aptitudes | Social ×2 |
 
 ### Marksmans
 
@@ -487,9 +502,9 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Marksman |
 | Buffs | +22% Might, +6 crit Precision, +5% Affinity, Immune to Root |
 | Drawbacks | -10% Guard |
-| Passive | Never pinned: roots slide off a light step. |
+| Passive | Hawk Volley (R): for 8s an arrow flies every half second at the foe nearest your mouse. |
 | Signature verse | Piercing Volley |
-| Starting verses | Piercing Volley, Wind Pin, Marking Flare, Crow Shot, Range Step |
+| Starting verses | Piercing Volley, Wind Pin, Marking Flare, Crow Shot, Range Step, Storm Volley, Hunter's Trap |
 | Skill aptitudes | Hunting ×2.5 |
 
 
