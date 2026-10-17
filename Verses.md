@@ -117,6 +117,9 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Undertow** | Water | Strike | Wave | 46 | Soak | splash 50px at 50% | A wave rolls out and drags at everyone it reaches. |
 | **Thorn Bloom** | Earth | Strike | Bloom | 40 | Root | splash 50px at 40% | A thorn flower opens under them and grabs the ring. |
 | **Prism Bloom** | Light | Strike | Bloom | 38 | Expose | — | Shards of light unfold like petals and open their guard. |
+| **Orbit Strike** | Air | Strike | Vortex | 54 | Expose | — | Circle the enemy in a tight arc. Land the full loop undamaged and the finishing cut always crits. |
+| **Grave Circle** | Spirit | Strike | Vortex | 50 | Gloom | — | Walk a slow ring around them. An unbroken orbit seals the curse and crits. |
+| **Ember Spin** | Fire | Strike | Vortex | 52 | Burn | — | Spin a burning path around the target. Complete the ring and ignite — guaranteed. |
 
 ## All verses
 
@@ -136,6 +139,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Moon Boomerang** | Air | Strike | Ranged (fast) | 32 | 94% | 16% | 2 | — | 208 | 0.75s | A crescent that cuts on the way out and again on the way back. |
 | **Moon Hook** | Air | Strike | Ranged (fast) | 32 | 94% | 18% | 2 | — | 280 | 0.75s | A hooked cut that lifts them. |
 | **Moon Hop** | Air | Blink | Melee | 24 | 98% | 18% | 3 | — | 64 | 0.46s | Moonhopper signature. A huge hop that lands on their head. |
+| **Orbit Strike** | Air | Strike | Melee | 54 | 90% | 40% | 0 | Expose | 64 | 0.92s | Circle the enemy in a tight arc. Land the full loop undamaged and the finishing cut always crits. |
 | **Piercing Volley** | Air | Strike | Ranged (fast) | 46 | 94% | 14% | 1 | Expose | 330 | 0.98s | Pathfinder signature. Arrows that punch through armor. |
 | **Pirouette** | Air | Roll | Melee | 10 | 100% | 10% | 3 | — | 64 | 2.6s | Spin out of the blow with a flick of steel. |
 | **Reed Lunge** | Air | Lunge | Melee | 26 | 90% | 12% | 2 | — | 64 | 0.54s | Dash in, nick, spring back. It can snag. |
@@ -145,6 +149,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Briar Cathedral** | Earth | Heavy | Melee | 54 | 86% | 8% | 0 | Root | 58 | 1.95s | The garden stands up and grabs. |
 | **Briar Roll** | Earth | Roll | Melee | 10 | 100% | 6% | 3 | — | 64 | 2.6s | A thorn nick on the way through. Not a kill. |
 | **Coffin Thorn** | Earth | Strike | Melee | 46 | 90% | 10% | 1 | — | 36 | 0.78s | A thorn from the lid. |
+| **Crash Down** | Earth | Lunge | Melee | 72 | 82% | 10% | 1 | Root | 64 | 1.02s | Sprint at them and land like a stone dropped from height. The ground cracks. |
 | **Crypt Spore** | Earth | Strike | Ranged (fast) | 28 | 95% | 6% | 1 | Sleep | 182 | 0.78s | Dust that makes eyelids heavy. |
 | **Grave Hammer** | Earth | Heavy | Melee | 78 | 78% | 8% | 0 | Root | 64 | 2.41s | A heavy windup. You cannot weave through it. |
 | **Grave Quake** | Earth | Strike | Spell | 50 | 88% | 10% | 0 | Expose | 130 | 1.49s | The floor takes a side. |
@@ -165,6 +170,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Grave Jolt** | Electric | Strike | Ranged (volley) | 36 | 97% | 12% | 3 | Spark | 170 | 0.71s | A precise electrical jab. |
 | **Spark Haste** | Electric | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Lightning in the witch's heels. |
 | **Spark Jab** | Electric | Strike | Melee | 32 | 98% | 14% | 3 | Spark | 40 | 0.53s | A knuckle full of static. |
+| **Storm Cleave** | Electric | Lunge | Melee | 66 | 84% | 14% | 1 | Spark | 64 | 0.96s | Close the gap in a bolt and cleave on arrival. The charge sparks everything near the landing. |
 | **Storm Lattice** | Electric | Strike | Ranged (long) | 48 | 90% | 12% | 2 | Spark | 250 | 0.92s | A cage of lightning. It jumps. |
 | **Storm Wail** | Electric | Strike | Spell | 50 | 86% | 8% | 1 | Spark | 240 | 1.38s | The sky answers back. |
 | **Ash Counter** | Fire | Strike | Ranged (fast) | 28 | 94% | 14% | 2 | Burn | 185 | 0.7s | A cinder flicked back. Small, mean, unreliable. |
@@ -177,6 +183,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Ember Cleave** | Fire | Strike | Melee | 48 | 90% | 14% | 1 | Burn | 56 | 0.8s | A burning arc that licks the foes beside the target. |
 | **Ember Heart** | Fire | Heal | Spell | 18 | 100% | 0% | 2 | Mend | 40 | 3.2s | A warm coal of mending for the witch. |
 | **Ember Ring** | Fire | Strike | Spell | 30 | 100% | 8% | 2 | Burn | 80 | 0.98s | You flare. Every foe close to you catches. |
+| **Ember Spin** | Fire | Strike | Melee | 52 | 88% | 36% | 0 | Burn | 64 | 0.9s | Spin a burning path around the target. Complete the ring and ignite — guaranteed. |
 | **Ember Trail** | Fire | Strike | Spell | 42 | 95% | 12% | 1 | Burn | 200 | 1.26s | Leaves a burning stitch. |
 | **First Wail** | Fire | Strike | Ranged (volley) | 30 | 100% | 6% | 2 | — | 240 | 0.72s | A thin cry that still burns. |
 | **Glass Grin** | Fire | Strike | Melee | 48 | 90% | 28% | 1 | Expose | 64 | 0.8s | A smiling cut that opens guard. |
@@ -190,6 +197,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Starfall** | Fire | Channel | Spell | 64 | 84% | 10% | 0 | Burn | 175 | 2.14s | Pull a burning star down on them. Everything close burns too. |
 | **Backbite** | Ghoul | Blink | Melee | 18 | 96% | 18% | 2 | Leech | 64 | 0.47s | A sip from the spine. Not a feast. |
 | **Bat Swarm** | Ghoul | Blink | Melee | 18 | 96% | 12% | 3 | Leech | 64 | 0.41s | Burst into bats and reform beside them. |
+| **Blood Bound** | Ghoul | Lunge | Melee | 28 | 96% | 12% | 2 | Leech | 64 | 0.56s | The hunger carries you through three targets. Each sip is its own drink. |
 | **Blood Step** | Ghoul | Blink | Melee | 20 | 92% | 14% | 2 | Leech | 64 | 0.49s | Step through them and keep a drop. |
 | **Carrion Rend** | Ghoul | Strike | Melee | 40 | 94% | 20% | 2 | Leech | 48 | 0.67s | Claws that remember the last meal. |
 | **Crimson Drain** | Ghoul | Strike | Spell | 48 | 94% | 10% | 1 | Leech | 170 | 1.35s | Nightlord signature. Pull their blood across the air. |
@@ -259,7 +267,9 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Royal Decree** | Normal | Channel | Spell | 56 | 92% | 10% | 1 | Silence | 290 | 1.86s | Sovereign signature. By order of the crown, be quiet. |
 | **Salt Riposte** | Normal | Strike | Ranged (volley) | 24 | 100% | 16% | 3 | — | 174 | 0.58s | Catch the blade and return a chip. It slips often. |
 | **Salt Roll** | Normal | Roll | Melee | 0 | 100% | 0% | 3 | — | 64 | 2.6s | Distance decides the blow. Spam and you trip. |
+| **Tri Blitz** | Normal | Lunge | Melee | 34 | 96% | 14% | 2 | — | 64 | 0.61s | Shoot into three enemies in a row — one hit apiece, no stopping. |
 | **Blood Pact** | Spirit | Channel | Spell | 60 | 88% | 12% | 0 | Leech | 190 | 2.07s | Hexbinder signature. A signed curse that pays you back. |
+| **Grave Circle** | Spirit | Strike | Melee | 50 | 88% | 38% | 0 | Gloom | 64 | 0.88s | Walk a slow ring around them. An unbroken orbit seals the curse and crits. |
 | **Grave Nova** | Spirit | Strike | Spell | 34 | 100% | 6% | 2 | Gloom | 90 | 1.04s | A ring of grave-chill rolls out and hits every foe around you. |
 | **Grave Waltz** | Spirit | Lunge | Melee | 38 | 94% | 14% | 2 | Leech | 64 | 0.65s | Three steps, one sip. |
 | **Grave Whisper** | Spirit | Strike | Ranged (long) | 30 | 100% | 6% | 3 | Gloom | 304 | 0.64s | A low chill. |
@@ -290,6 +300,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Veil Step** | Void | Blink | Melee | 16 | 100% | 10% | 3 | — | 64 | 0.39s | A short blink and a nick. It slips if you spam it. |
 | **Void Hymn** | Void | Channel | Spell | 72 | 84% | 12% | 0 | Gloom | 135 | 2.29s | The long note. Your hands are busy. |
 | **Void Lantern** | Void | Strike | Ranged (volley) | 33 | 100% | 6% | 2 | Gloom | 169 | 0.76s | A light that eats light. |
+| **Void Prowl** | Void | Blink | Melee | 30 | 94% | 20% | 2 | Gloom | 64 | 0.58s | Blink between three foes and leave dread in each one. Full damage each time. |
 | **Void Rebuke** | Void | Strike | Ranged (fast) | 20 | 100% | 12% | 3 | Gloom | 224 | 0.53s | Turn their note inside out. |
 | **Void Shelter** | Void | Ward | Spell | 0 | 100% | 0% | 2 | Shell | 40 | 5.5s | The dark leans over the witch. |
 | **Widow Fan** | Void | Strike | Ranged (long) | 30 | 100% | 10% | 2 | Gloom | 332 | 0.72s | A fan of black silk. It touches twice in the eye. |
@@ -307,6 +318,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Salt Gash** | Water | Strike | Melee | 42 | 94% | 18% | 1 | Soak | 52 | 0.75s | A salted cut that never quite closes. |
 | **Sip Vein** | Water | Strike | Ranged (volley) | 36 | 95% | 8% | 1 | Leech | 165 | 0.87s | Drinks a little life back. |
 | **Tide Court** | Water | Strike | Ranged (fast) | 46 | 92% | 8% | 1 | Soak | 228 | 0.98s | A court of waves sits on them. |
+| **Tide Crasher** | Water | Lunge | Melee | 68 | 82% | 10% | 1 | Soak | 64 | 0.98s | Ride a wave of water at the target and break over them like a shore. |
 | **Tide Mend** | Water | Heal | Spell | 28 | 100% | 0% | 2 | Mend | 40 | 3.2s | Drink the fight back. |
 | **Tide Rush** | Water | Dash | Melee | 16 | 100% | 6% | 3 | Soak | 40 | 1.6s | Surf forward on a wave. |
 | **Tide Slip** | Water | Lunge | Melee | 12 | 100% | 6% | 3 | Soak | 64 | 0.35s | Slide under the swing. Salt on the way out. |
