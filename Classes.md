@@ -368,6 +368,111 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Starting verses | Blood Pact, Signed Cut, Debt Ring, Hex Ward, Pact Step, Hex Chain, Voodoo Doll |
 | Skill aptitudes | Catching ×2.5 |
 
+#### Embermage
+
+*Lit from the inside out.* Spells that keep burning long after they land. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Fire · Cinder |
+| Role | Caster |
+| Buffs | +44% Arcana, +8% Affinity, +8% Haste, Immune to Burn |
+| Drawbacks | -18% Vitality, -15% Guard, -30% Might |
+| Passive | Immolation Loop (R): for 10s every spell you land wraps the target in a second burn ring that deals 30% of the hit again over 3 seconds. Stacks. |
+| Signature verse | Ember Blast |
+| Starting verses | Ember Blast, Cinder Ward, Scorch Beam, Ash Pulse, Flash Step, Ember Mend, Pyroclasm, Fire Torrent |
+| Skill aptitudes | Magic ×2.8 |
+
+#### Tidewitch
+
+*The sea comes when she calls.* Wide water spells that soak whole groups. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Water · Tide |
+| Role | Caster |
+| Buffs | +40% Arcana, +8% Affinity, +12% Recovery, Immune to Soak |
+| Drawbacks | -12% Vitality, -14% Guard, -30% Might |
+| Passive | Tidal Surge (R): a wave explodes outward from your feet for 10s, knocking back and soaking every foe it crosses. Each crossing deals damage. |
+| Signature verse | Tide Crash |
+| Starting verses | Tide Crash, Brine Ward, Deluge, Tidal Mend, Current Step, Maelstrom Ring, Undertow Surge |
+| Skill aptitudes | Magic ×2.7 |
+
+#### Stonecaller
+
+*The ground obeys.* Root spells and crushing earth magic. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Earth · Thorn |
+| Role | Caster |
+| Buffs | +38% Arcana, +12% Guard, +8% Affinity, Immune to Root |
+| Drawbacks | -10% Vitality, -10% Agility, -30% Might |
+| Passive | Earthen Throne (R): plant yourself and call six pillars of stone in a ring around your mouse. Each pillar roots whatever it hits. |
+| Signature verse | Stone Call |
+| Starting verses | Stone Call, Earth Ward, Rock Spike, Stone Mend, Ground Step, Quake Burst, Landslide |
+| Skill aptitudes | Magic ×2.7 |
+
+#### Stormwitch
+
+*The wind fires when she thinks.* Rapid volley spells that blanket the air. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Air · Rime |
+| Role | Caster |
+| Buffs | +36% Arcana, +18% Haste, +8% Agility, +8% Affinity, Immune to Root |
+| Drawbacks | -16% Vitality, -14% Guard, -30% Might |
+| Passive | Storm Crown (R): for 8s air bolts fire automatically every 0.4s toward the nearest foe while you cast freely from any range. |
+| Signature verse | Storm Volley |
+| Starting verses | Storm Volley, Gale Ward, Wind Lance, Wind Mend, Gust Blink, Storm Fury, Cyclone Burst |
+| Skill aptitudes | Magic ×2.7 |
+
+#### Frostweaver
+
+*Cold has a memory.* Spells that stack freeze — then shatter it for massive damage. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Ice · Rime |
+| Role | Caster |
+| Buffs | +42% Arcana, +8 crit Precision, +8% Affinity, Immune to Soak |
+| Drawbacks | -14% Vitality, -12% Guard, -30% Might |
+| Passive | Shatter (R): instantly freeze every foe near your mouse and shatter them for 3× their frozen-damage total. Crits through shatter deal 5× instead. |
+| Signature verse | Frost Weave |
+| Starting verses | Frost Weave, Ice Ward, Blizzard Needle, Frost Mend, Ice Blink, Blizzard, Glacial Burst |
+| Skill aptitudes | Magic ×2.8 |
+
+#### Radiant
+
+*Everything she touches is illuminated.* High-accuracy light spells — never misses, never blocked. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Light · Vesper |
+| Role | Caster |
+| Buffs | +46% Arcana, +6 crit Precision, +8% Affinity, +6% Haste, Immune to Gloom |
+| Drawbacks | -16% Vitality, -16% Guard, -30% Might |
+| Passive | Luminary (R): for 10s all your spells pierce ward shields and hit twice — once as light, once as the target type's weakness. |
+| Signature verse | Radiant Burst |
+| Starting verses | Radiant Burst, Light Ward, Solar Beam, Light Mend, Dawn Step, Nova Lance, Sunstorm |
+| Skill aptitudes | Magic ×2.9 |
+
+#### Gravemage
+
+*Spells written on the inside of coffin lids.* Curses that devour health over time. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Ghoul · Vesper |
+| Role | Caster |
+| Buffs | +40% Arcana, +10% Lifesteal, +8% Affinity |
+| Drawbacks | -12% Vitality, -30% Recovery, -14% Guard, -30% Might |
+| Passive | Grave Hunger (R): for 10s every active curse on any foe siphons 6% of their max health per second and returns half to you. |
+| Signature verse | Grave Curse |
+| Starting verses | Grave Curse, Grave Ward, Death Pulse, Grave Mend, Shadow Step, Death Storm, Curse Cascade |
+| Skill aptitudes | Magic ×2.8 |
+
 #### Arcanist
 
 *Melee is beneath them.* Every move is a spell. Mana regenerates faster than anyone. Grinds Magic.

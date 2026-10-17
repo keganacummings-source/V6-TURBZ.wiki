@@ -6,11 +6,11 @@ Your race comes from your class's element, and it decides which **armor sets** y
 
 | Race | Element | Classes | Description |
 | --- | --- | --- | --- |
-| **Vesper** | Void | Spirit Caller, Nightblade, Ironpalm, Dreadknight, Beacon, Phasewalker, Absolver, Vigilant, Coinmaster, Hexbinder, Warlord, Nightlord, Oathkeeper, Seraph, Bladedancer, Sovereign, Ruinmage, Veilsinger | Pale chapel blood. Long dark hair, a quiet step, void in the teeth. |
-| **Cinder** | Fire | Bloodrager, Channeler, Ronin | Ash-court daughters. Short flame-cut hair and a hotter basic strike. |
-| **Tide** | Water | Wellspring, Corsair, Crying Girl | Reach-born. Wave hair, fin-tips at the ear, brine on every lash. |
-| **Thorn** | Earth | Bulwark, Earthshaker | Hollow gardeners. Braided briar, wider stance, roots that answer. |
-| **Rime** | Ice | Spellweaver, Pathfinder, Vanguard, Outrider, Songweaver, Moonhopper, Arcanist | March glass. Crystal bob, a cold priority, sleeps that stick. |
+| **Vesper** | Void | Spirit Caller, Nightblade, Ironpalm, Dreadknight, Beacon, Phasewalker, Absolver, Vigilant, Coinmaster, Hexbinder, Warlord, Nightlord, Oathkeeper, Seraph, Bladedancer, Sovereign, Radiant, Gravemage, Ruinmage, Veilsinger | Pale chapel blood. Long dark hair, a quiet step, void in the teeth. |
+| **Cinder** | Fire | Bloodrager, Channeler, Ronin, Embermage | Ash-court daughters. Short flame-cut hair and a hotter basic strike. |
+| **Tide** | Water | Wellspring, Corsair, Tidewitch, Crying Girl | Reach-born. Wave hair, fin-tips at the ear, brine on every lash. |
+| **Thorn** | Earth | Bulwark, Earthshaker, Stonecaller | Hollow gardeners. Braided briar, wider stance, roots that answer. |
+| **Rime** | Ice | Spellweaver, Pathfinder, Vanguard, Outrider, Songweaver, Moonhopper, Stormwitch, Frostweaver, Arcanist | March glass. Crystal bob, a cold priority, sleeps that stick. |
 
 Electric and Air classes count as **Rime**. Light, Spirit, Ghoul, Void and Normal classes count as **Vesper**.
 
