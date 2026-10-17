@@ -4,7 +4,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
-*650 terms.*
+*649 terms.*
 
 ## A
 
@@ -85,7 +85,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - A class's multiplier on experience for a skill. — [Classes › Skill aptitudes](Classes#skill-aptitudes)
 - *Also written:* aptitudes
-- *Mentioned in:* [Classes](Classes) ([Skill aptitudes](Classes#skill-aptitudes), [Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight), [Vanguard](Classes#vanguard), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Ronin](Classes#ronin), [Nightblade](Classes#nightblade), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Bladedancer](Classes#bladedancer), [Spellweaver](Classes#spellweaver), [Channeler](Classes#channeler), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Wellspring](Classes#wellspring), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign), [Namida](Classes#namida), [Pathfinder](Classes#pathfinder)) · [Leveling and Skills](Leveling-and-Skills) ([Skills](Leveling-and-Skills#skills), [Activity skills](Leveling-and-Skills#activity-skills))
+- *Mentioned in:* [Classes](Classes) ([Skill aptitudes](Classes#skill-aptitudes), [Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight), [Vanguard](Classes#vanguard), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Ronin](Classes#ronin), [Nightblade](Classes#nightblade), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Bladedancer](Classes#bladedancer), [Spellweaver](Classes#spellweaver), [Channeler](Classes#channeler), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Wellspring](Classes#wellspring), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign), [Pathfinder](Classes#pathfinder)) · [Leveling and Skills](Leveling-and-Skills) ([Skills](Leveling-and-Skills#skills), [Activity skills](Leveling-and-Skills#activity-skills))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Aptitude%22&type=wikis)
 
 ### Arc Blink
@@ -103,7 +103,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Arc Hook
 
 - Electric verse (strike, melee). Power 46, 90% accuracy, Spark. A hooked blade that arcs to two more foes. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Pathfinder](Classes#pathfinder)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Arc%20Hook%22&type=wikis)
 
 ### Arcane Blood
@@ -142,7 +142,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - NPC: Kiln shrine. — [World and Regions › NPCs](World-and-Regions#npcs)
 - *Also written:* Vesper
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Dreadknight](Classes#dreadknight), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Nightblade](Classes#nightblade), [Seraph](Classes#seraph), [Bladedancer](Classes#bladedancer), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Sovereign](Classes#sovereign), [Namida](Classes#namida)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Dreadknight](Classes#dreadknight), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Nightblade](Classes#nightblade), [Seraph](Classes#seraph), [Bladedancer](Classes#bladedancer), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Sovereign](Classes#sovereign)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *NPC* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ash%20Cantor%20Vesper%22&type=wikis)
 
 ### Ash Counter
@@ -218,7 +218,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Banshee Reel
 
 - Air verse (strike, ranged). Power 40, 96% accuracy, Gloom. A dancing cut that arrives early. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Songweaver](Classes#songweaver)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Outrider](Classes#outrider), [Songweaver](Classes#songweaver)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Banshee%20Reel%22&type=wikis)
 
 ### Bark Psalm
@@ -236,13 +236,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Barrow Maul
 
 - Earth verse (heavy, melee). Power 78, 78% accuracy, Root. A stone mallet that pins them to the barrow. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Earthshaker](Classes#earthshaker)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Barrow%20Maul%22&type=wikis)
 
 ### Bat Swarm
 
 - Ghoul verse (blink, melee). Power 18, 96% accuracy, Leech. Burst into bats and reform beside them. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Dreadknight](Classes#dreadknight), [Nightlord](Classes#nightlord)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Nightlord](Classes#nightlord)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Bat%20Swarm%22&type=wikis)
 
 ### Battle Rush
@@ -320,7 +320,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Bone Brace
 
 - Normal verse (ward, spell). Power 0, 100% accuracy, Shell. Eat the hit on purpose. No slip. No chip. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Bulwark](Classes#bulwark)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Bone%20Brace%22&type=wikis)
 
 ### Bone Broth
@@ -332,7 +332,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Bone Club
 
 - Normal verse (strike, melee). Power 36, 96% accuracy. A thigh bone swung like it is owed money. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Warlord](Classes#warlord), [Coinmaster](Classes#coinmaster)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Warlord](Classes#warlord)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Bone%20Club%22&type=wikis)
 
 ### Bone land
@@ -350,7 +350,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Bone Rattle
 
 - Normal verse (strike, melee). Power 40, 95% accuracy, Spark. Knuckles on a lid. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Coinmaster](Classes#coinmaster)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Bone%20Rattle%22&type=wikis)
 
 ### Bone Shard
@@ -443,7 +443,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Brine Blessing
 
 - Water verse (heal, spell). Power 22, 100% accuracy, Mend. Salt water that closes a cut. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Brine%20Blessing%22&type=wikis)
 
 ### Brine Cloak
@@ -516,7 +516,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - NPC: Tide shrine. — [World and Regions › NPCs](World-and-Regions#npcs)
 - *Also written:* Brine
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Tide sets](Sets#tide-sets)) · [Verses](Verses) ([All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Tide sets](Sets#tide-sets)) · [Verses](Verses) ([All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *NPC* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Cantor%20Brine%22&type=wikis)
 
 ### Captain Vey
@@ -604,7 +604,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Choir Bell
 
 - Light verse (channel, spell). Power 58, 88% accuracy, Expose. A bell that staggers the ring. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Absolver](Classes#absolver)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Absolver](Classes#absolver), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Choir%20Bell%22&type=wikis)
 
 ### Cinder
@@ -622,7 +622,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Cinder Bite
 
 - Fire verse (strike, melee). Power 55, 85% accuracy, Burn. Close, cruel, and hot. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Ronin](Classes#ronin)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Cinder%20Bite%22&type=wikis)
 
 ### Cinder Court
@@ -775,7 +775,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Crow Hop
 
 - Air verse (blink, melee). Power 14, 100% accuracy. A bird-step. The nick is a feather. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Outrider](Classes#outrider), [Pathfinder](Classes#pathfinder)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Outrider](Classes#outrider), [Moonhopper](Classes#moonhopper)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Crow%20Hop%22&type=wikis)
 
 ### Crown land
@@ -898,7 +898,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Drip Hex
 
 - Water verse (strike, ranged). Power 32, 100% accuracy, Soak. Soaks the joints. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Drip%20Hex%22&type=wikis)
 
 ### Drowned Choir
@@ -965,7 +965,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ember Cleave
 
 - Fire verse (strike, melee). Power 48, 90% accuracy, Burn. A burning arc that licks the foes beside the target. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Bloodrager](Classes#bloodrager), [Ronin](Classes#ronin)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Bloodrager](Classes#bloodrager)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ember%20Cleave%22&type=wikis)
 
 ### Ember Heart
@@ -995,7 +995,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ember Trail
 
 - Fire verse (strike, spell). Power 42, 95% accuracy, Burn. Leaves a burning stitch. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Channeler](Classes#channeler)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ember%20Trail%22&type=wikis)
 
 ### Embercap
@@ -1197,13 +1197,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Focus
 
 - Gear enchantment. Spell cooldowns are 12% shorter. Past 35% combined, extra Focus still helps but bends and never reaches 70%. — [Enchantments › All enchantments](Enchantments#all-enchantments)
-- *Mentioned in:* [Classes](Classes) ([Roles](Classes#roles), [Sovereign](Classes#sovereign)) · [Damage and Formulas](Damage-and-Formulas) ([Cooldowns](Damage-and-Formulas#cooldowns)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Reach](Enchantments#reach), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Verses](Verses) ([Reading a verse](Verses#reading-a-verse), [Forms](Verses#forms), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Roles](Classes#roles), [Beacon](Classes#beacon), [Sovereign](Classes#sovereign)) · [Damage and Formulas](Damage-and-Formulas) ([Cooldowns](Damage-and-Formulas#cooldowns)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Reach](Enchantments#reach), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Verses](Verses) ([Reading a verse](Verses#reading-a-verse), [Forms](Verses#forms), [All verses](Verses#all-verses))
 - *Enchantment* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Focus%22&type=wikis)
 
 ### Focus Lance
 
 - Light verse (strike, ranged). Power 36, 100% accuracy, Expose. A fast lance. It can speak before theirs. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Sovereign](Classes#sovereign)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Beacon](Classes#beacon), [Sovereign](Classes#sovereign)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Focus%20Lance%22&type=wikis)
 
 ### Forager
@@ -1271,7 +1271,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Frost Mail
 
 - Ice verse (ward, spell). Power 0, 100% accuracy, Shell. A coat of rime on the witch. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Vanguard](Classes#vanguard)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Frost%20Mail%22&type=wikis)
 
 ### Frost Obelisk
@@ -1322,7 +1322,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Gale Vortex
 
 - Air verse (strike, spell). Power 40, 92% accuracy, Root. A whirlwind that pins everything near the target. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Outrider](Classes#outrider)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Gale%20Vortex%22&type=wikis)
 
 ### Garden Psalm
@@ -1340,7 +1340,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ghost Gust
 
 - Air verse (strike, ranged). Power 38, 96% accuracy. A fast cutting gust. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Outrider](Classes#outrider), [Pathfinder](Classes#pathfinder)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Pathfinder](Classes#pathfinder)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ghost%20Gust%22&type=wikis)
 
 ### Ghost Jar
@@ -1365,13 +1365,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ghost Step
 
 - Air verse (surge, melee). Power 0, 100% accuracy. The witch moves like a haunt for a few seconds. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Vigilant](Classes#vigilant)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ghost%20Step%22&type=wikis)
 
 ### Ghostkeeping
 
 - Account skill. Your ghosts deal +0.4% damage, earn +0.5% XP, and their abilities are +0.1% stronger (caps still hold). 0.4%, 0.5% and 0.1% per level, no cap. — [Leveling and Skills › Skills](Leveling-and-Skills#skills)
-- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller), [Namida](Classes#namida)) · [Leveling and Skills](Leveling-and-Skills) ([Exploration skills](Leveling-and-Skills#exploration-skills))
+- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Leveling and Skills](Leveling-and-Skills) ([Exploration skills](Leveling-and-Skills#exploration-skills))
 - *Skill* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ghostkeeping%22&type=wikis)
 
 ### Ghoul
@@ -1456,7 +1456,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Gloom
 
 - Your damage ×0.8. — [Status Effects › All effects](Status-Effects#all-effects)
-- *Mentioned in:* [Classes](Classes) ([Oathkeeper](Classes#oathkeeper), [Bloodrager](Classes#bloodrager), [Beacon](Classes#beacon), [Spirit Caller](Classes#spirit-caller), [Namida](Classes#namida)) · [Damage and Formulas](Damage-and-Formulas) ([Step 2: multipliers](Damage-and-Formulas#step-2-multipliers)) · [Gear FX](Gear-FX) ([Verse visuals](Gear-FX#verse-visuals)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects)) · [Verses](Verses) ([Move signatures](Verses#move-signatures), [The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Oathkeeper](Classes#oathkeeper), [Bloodrager](Classes#bloodrager), [Beacon](Classes#beacon), [Spirit Caller](Classes#spirit-caller)) · [Damage and Formulas](Damage-and-Formulas) ([Step 2: multipliers](Damage-and-Formulas#step-2-multipliers)) · [Gear FX](Gear-FX) ([Verse visuals](Gear-FX#verse-visuals)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects)) · [Verses](Verses) ([Move signatures](Verses#move-signatures), [The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Gloom%22&type=wikis)
 
 ### Grapple Hook
@@ -1474,7 +1474,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Grave Hammer
 
 - Earth verse (heavy, melee). Power 78, 78% accuracy, Root. A heavy windup. You cannot weave through it. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Earthshaker](Classes#earthshaker)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Grave%20Hammer%22&type=wikis)
 
 ### Grave Jolt
@@ -1504,25 +1504,25 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Grave Quake
 
 - Earth verse (strike, spell). Power 50, 88% accuracy, Expose. The floor takes a side. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Earthshaker](Classes#earthshaker)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Grave%20Quake%22&type=wikis)
 
 ### Grave Root
 
 - Earth verse (strike, ranged). Power 34, 100% accuracy, Root. Pins feet to the barrow. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Earthshaker](Classes#earthshaker)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Grave%20Root%22&type=wikis)
 
 ### Grave Waltz
 
 - Spirit verse (lunge, melee). Power 38, 94% accuracy, Leech. Three steps, one sip. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Bladedancer](Classes#bladedancer), [Namida](Classes#namida)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Bladedancer](Classes#bladedancer)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Grave%20Waltz%22&type=wikis)
 
 ### Grave Whisper
 
 - Spirit verse (strike, ranged). Power 30, 100% accuracy, Gloom. A low chill. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Vigilant](Classes#vigilant), [Namida](Classes#namida)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Vigilant](Classes#vigilant)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Grave%20Whisper%22&type=wikis)
 
 ### Gravedigger's Swing
@@ -1558,13 +1558,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Guard
 
 - Class/trait stat: damage taken reduction, up to 60%. — [Classes › Stats](Classes#stats)
-- *Mentioned in:* [Classes](Classes) ([Stats](Classes#stats), [Roles](Classes#roles), [Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight), [Vanguard](Classes#vanguard), [Oathkeeper](Classes#oathkeeper), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Ronin](Classes#ronin), [Nightblade](Classes#nightblade), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Spellweaver](Classes#spellweaver), [Channeler](Classes#channeler), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Sovereign](Classes#sovereign), [Namida](Classes#namida), [Pathfinder](Classes#pathfinder)) · [Controls and Interface](Controls-and-Interface) ([Combat text](Controls-and-Interface#combat-text)) · [Damage and Formulas](Damage-and-Formulas) ([Melee cuts through defenses](Damage-and-Formulas#melee-cuts-through-defenses), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Defense and Evasion](Defense-and-Evasion) ([Damage reduction, in order](Defense-and-Evasion#damage-reduction-in-order)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Defense](Enchantments#defense), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Gear FX](Gear-FX) ([Ghost FX](Gear-FX#ghost-fx)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Spirits](Spirits) ([Abilities](Spirits#abilities), [Ghost FX](Spirits#ghost-fx)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Classes](Classes) ([Stats](Classes#stats), [Roles](Classes#roles), [Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight), [Vanguard](Classes#vanguard), [Oathkeeper](Classes#oathkeeper), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Ronin](Classes#ronin), [Nightblade](Classes#nightblade), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Spellweaver](Classes#spellweaver), [Channeler](Classes#channeler), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Sovereign](Classes#sovereign), [Pathfinder](Classes#pathfinder)) · [Controls and Interface](Controls-and-Interface) ([Combat text](Controls-and-Interface#combat-text)) · [Damage and Formulas](Damage-and-Formulas) ([Melee cuts through defenses](Damage-and-Formulas#melee-cuts-through-defenses), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Defense and Evasion](Defense-and-Evasion) ([Damage reduction, in order](Defense-and-Evasion#damage-reduction-in-order)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Defense](Enchantments#defense), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Gear FX](Gear-FX) ([Ghost FX](Gear-FX#ghost-fx)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Spirits](Spirits) ([Abilities](Spirits#abilities), [Ghost FX](Spirits#ghost-fx)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Guard%22&type=wikis)
 
 ### Gull Rush
 
 - Air verse (lunge, melee). Power 30, 94% accuracy. Dive in on a screech, clip them, wheel out. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Moonhopper](Classes#moonhopper)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Outrider](Classes#outrider), [Moonhopper](Classes#moonhopper)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Gull%20Rush%22&type=wikis)
 
 ## H
@@ -1584,7 +1584,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Halo Mend
 
 - Light verse (heal, spell). Power 22, 100% accuracy, Mend. Mends the caster. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Seraph](Classes#seraph), [Beacon](Classes#beacon), [Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Seraph](Classes#seraph), [Absolver](Classes#absolver)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Halo%20Mend%22&type=wikis)
 
 ### Harbor Saint
@@ -1651,7 +1651,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Hex Sigil
 
 - Void verse (channel, spell). Power 56, 88% accuracy, Silence. A circle of runes draws itself under them, then goes off. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Phasewalker](Classes#phasewalker)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Hex%20Sigil%22&type=wikis)
 
 ### Hexbinder
@@ -1706,7 +1706,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Hollow Dirge
 
 - Void verse (strike, spell). Power 54, 84% accuracy, Sleep. The long note under the floor. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Hexbinder](Classes#hexbinder)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Hollow%20Dirge%22&type=wikis)
 
 ### Hollow Inn
@@ -1779,7 +1779,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Hymn
 
 - Gear enchantment. +18% spell damage, stacking with Spellweave. — [Enchantments › All enchantments](Enchantments#all-enchantments)
-- *Mentioned in:* [Classes](Classes) ([Phasewalker](Classes#phasewalker)) · [Damage and Formulas](Damage-and-Formulas) ([Step 2: multipliers](Damage-and-Formulas#step-2-multipliers)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Combat](Enchantments#combat)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Damage and Formulas](Damage-and-Formulas) ([Step 2: multipliers](Damage-and-Formulas#step-2-multipliers)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Combat](Enchantments#combat)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Enchantment* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Hymn%22&type=wikis)
 
 ## I
@@ -1816,7 +1816,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ice Shard
 
 - Ice verse (strike, ranged). Power 36, 100% accuracy. A clean frozen needle. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Vanguard](Classes#vanguard)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ice%20Shard%22&type=wikis)
 
 ### Icicle Thrust
@@ -1829,7 +1829,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - After sleep, root or silence ends, the target can't get that effect again for a few seconds. — [Status Effects › Immunity](Status-Effects#immunity)
 - *Also written:* immune, RESIST
-- *Mentioned in:* [Classes](Classes) ([Stats](Classes#stats), [Vanguard](Classes#vanguard), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Channeler](Classes#channeler), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Spirit Caller](Classes#spirit-caller), [Wellspring](Classes#wellspring), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign), [Namida](Classes#namida), [Pathfinder](Classes#pathfinder), [Under the hood](Classes#under-the-hood)) · [Combat Overview](Combat-Overview) ([Where to go next](Combat-Overview#where-to-go-next)) · [Controls and Interface](Controls-and-Interface) ([Combat text](Controls-and-Interface#combat-text)) · [Damage and Formulas](Damage-and-Formulas) ([Step 3: armor, exposure and resistance](Damage-and-Formulas#step-3-armor-exposure-and-resistance), [Step 4: chance rolls](Damage-and-Formulas#step-4-chance-rolls), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Designer Mode](Designer-Mode) ([Enemy Designer](Designer-Mode#enemy-designer)) · [Elements](Elements) ([Elements on defense](Elements#elements-on-defense)) · [Enchantments](Enchantments) ([Defense](Enchantments#defense)) · [Enemies](Enemies) ([Enemy stats](Enemies#enemy-stats), [By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits), [Monsters](Enemies#monsters)) · [Items](Items) ([In short](Items#in-short), [Using items](Items#using-items)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Set auras](Sets#set-auras)) · [Status Effects](Status-Effects) ([In short](Status-Effects#in-short), [All effects](Status-Effects#all-effects), [Immunity](Status-Effects#immunity), [Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood))
+- *Mentioned in:* [Classes](Classes) ([Stats](Classes#stats), [Vanguard](Classes#vanguard), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Channeler](Classes#channeler), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Spirit Caller](Classes#spirit-caller), [Wellspring](Classes#wellspring), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign), [Pathfinder](Classes#pathfinder), [Under the hood](Classes#under-the-hood)) · [Combat Overview](Combat-Overview) ([Where to go next](Combat-Overview#where-to-go-next)) · [Controls and Interface](Controls-and-Interface) ([Combat text](Controls-and-Interface#combat-text)) · [Damage and Formulas](Damage-and-Formulas) ([Step 3: armor, exposure and resistance](Damage-and-Formulas#step-3-armor-exposure-and-resistance), [Step 4: chance rolls](Damage-and-Formulas#step-4-chance-rolls), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Designer Mode](Designer-Mode) ([Enemy Designer](Designer-Mode#enemy-designer)) · [Elements](Elements) ([Elements on defense](Elements#elements-on-defense)) · [Enchantments](Enchantments) ([Defense](Enchantments#defense)) · [Enemies](Enemies) ([Enemy stats](Enemies#enemy-stats), [By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits), [Monsters](Enemies#monsters)) · [Items](Items) ([In short](Items#in-short), [Using items](Items#using-items)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Set auras](Sets#set-auras)) · [Status Effects](Status-Effects) ([In short](Status-Effects#in-short), [All effects](Status-Effects#all-effects), [Immunity](Status-Effects#immunity), [Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Immunity%22&type=wikis)
 
 ### Inferno
@@ -1935,7 +1935,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Kiln Breath
 
 - Fire verse (strike, ranged). Power 50, 88% accuracy, Burn. The kiln exhales. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Channeler](Classes#channeler)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Kiln%20Breath%22&type=wikis)
 
 ### Kiln Regalia
@@ -2003,7 +2003,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Lantern Rain
 
 - Light verse (strike, ranged). Power 36, 100% accuracy, Expose. Votives fall in a line. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Absolver](Classes#absolver)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Beacon](Classes#beacon)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Lantern%20Rain%22&type=wikis)
 
 ### Lantern Vault
@@ -2229,7 +2229,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Might
 
 - Gear enchantment. +24% damage on every attack and spell. — [Enchantments › All enchantments](Enchantments#all-enchantments)
-- *Mentioned in:* [Classes](Classes) ([Stats](Classes#stats), [Roles](Classes#roles), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Ronin](Classes#ronin), [Seraph](Classes#seraph), [Spirit Caller](Classes#spirit-caller), [Absolver](Classes#absolver), [Coinmaster](Classes#coinmaster), [Songweaver](Classes#songweaver), [Namida](Classes#namida), [Pathfinder](Classes#pathfinder)) · [Damage and Formulas](Damage-and-Formulas) ([Step 2: multipliers](Damage-and-Formulas#step-2-multipliers)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Combat](Enchantments#combat)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits))
+- *Mentioned in:* [Classes](Classes) ([Stats](Classes#stats), [Roles](Classes#roles), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Ronin](Classes#ronin), [Seraph](Classes#seraph), [Spirit Caller](Classes#spirit-caller), [Absolver](Classes#absolver), [Coinmaster](Classes#coinmaster), [Songweaver](Classes#songweaver), [Pathfinder](Classes#pathfinder)) · [Damage and Formulas](Damage-and-Formulas) ([Step 2: multipliers](Damage-and-Formulas#step-2-multipliers)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Combat](Enchantments#combat)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits))
 - *Enchantment* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Might%22&type=wikis)
 
 ### Mining
@@ -2253,13 +2253,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Moon Boomerang
 
 - Air verse (strike, ranged). Power 32, 94% accuracy. A crescent that cuts on the way out and again on the way back. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Pathfinder](Classes#pathfinder)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Moon%20Boomerang%22&type=wikis)
 
 ### Moon Hook
 
 - Air verse (strike, ranged). Power 32, 94% accuracy. A hooked cut that lifts them. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Pathfinder](Classes#pathfinder)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Moon%20Hook%22&type=wikis)
 
 ### Moon Hop
@@ -2325,13 +2325,6 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Enemies](Enemies) ([Monsters](Enemies#monsters)) · [World and Regions](World-and-Regions) ([Regions](World-and-Regions#regions))
 - *Monster* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Nami%22&type=wikis)
 
-### Namida
-
-- Spirit Support class. A weeping bride of the veil. Her tears open a blank path. — [Classes › Namida](Classes#namida)
-- NPC: Tearwright. — [World and Regions › NPCs](World-and-Regions#npcs)
-- *Mentioned in:* [Classes](Classes) ([Namida](Classes#namida)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
-- *Class, NPC* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Namida%22&type=wikis)
-
 ### Naraku
 
 - Void monster. The pit grew teeth. — [Enemies › Monsters](Enemies#monsters)
@@ -2396,7 +2389,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Null Cleave
 
 - Void verse (heavy, melee). Power 74, 80% accuracy, Silence. A black cleaver that steals the next word from everyone near. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Nightblade](Classes#nightblade)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Null%20Cleave%22&type=wikis)
 
 ## O
@@ -2442,7 +2435,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Pack Fear
 
 - Spirit verse (strike, ranged). Power 18, 100% accuracy, Gloom. The ring flinches. Little damage, long chill. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller), [Vigilant](Classes#vigilant)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Pack%20Fear%22&type=wikis)
 
 ### Pale Choir
@@ -2504,7 +2497,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Phantom Hands
 
 - Spirit verse (strike, spell). Power 44, 94% accuracy, Leech. The dead reach up through the floor and take a sip. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller), [Namida](Classes#namida)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Phantom%20Hands%22&type=wikis)
 
 ### Phasewalker
@@ -2528,7 +2521,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Pirouette
 
 - Air verse (roll, melee). Power 10, 100% accuracy. Spin out of the blow with a flick of steel. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Moonhopper](Classes#moonhopper), [Bladedancer](Classes#bladedancer), [Songweaver](Classes#songweaver)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Bladedancer](Classes#bladedancer)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Pirouette%22&type=wikis)
 
 ### Pit Rest
@@ -2578,7 +2571,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Prism Bloom
 
 - Light verse (strike, spell). Power 38, 98% accuracy, Expose. Shards of light unfold like petals and open their guard. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Beacon](Classes#beacon)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Prism%20Bloom%22&type=wikis)
 
 ### Prospector
@@ -2843,7 +2836,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Salt Cathedral
 
 - Water verse (heal, spell). Power 18, 100% accuracy, Mend. A chapel of brine knits you. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Vigilant](Classes#vigilant)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Salt%20Cathedral%22&type=wikis)
 
 ### Salt Empress
@@ -2867,13 +2860,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Salt Riposte
 
 - Normal verse (strike, ranged). Power 24, 100% accuracy. Catch the blade and return a chip. It slips often. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Ironpalm](Classes#ironpalm)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Salt%20Riposte%22&type=wikis)
 
 ### Salt Roll
 
 - Normal verse (roll, melee). Power 0, 100% accuracy. Distance decides the blow. Spam and you trip. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Ironpalm](Classes#ironpalm), [Coinmaster](Classes#coinmaster)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Coinmaster](Classes#coinmaster)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Salt%20Roll%22&type=wikis)
 
 ### Salt Run
@@ -2930,7 +2923,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Shadow Creep
 
 - Spirit verse (strike, spell). Power 42, 94% accuracy, Gloom. Arrives before the body does. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Vigilant](Classes#vigilant)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Shadow%20Creep%22&type=wikis)
 
 ### Shadow Dash
@@ -3119,7 +3112,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Soul Mend
 
 - Spirit verse (heal, spell). Power 34, 100% accuracy, Mend. Spirit Caller signature. Borrowed spirits knit your wounds. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller), [Namida](Classes#namida)) · [Spirits](Spirits) ([Abilities](Spirits#abilities)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Spirits](Spirits) ([Abilities](Spirits#abilities)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Soul%20Mend%22&type=wikis)
 
 ### Soul Reap
@@ -3194,7 +3187,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - A foe that stayed with you and fights at your side. — [Spirits](Spirits)
 - Element. Strong against Spirit, Ice; weak against Void. — [Elements › Element list](Elements#element-list)
 - *Also written:* spirits, pet
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([The Tiny Crypt and the Ash Kiln](Bosses-and-Dungeons#the-tiny-crypt-and-the-ash-kiln), [Evil witches](Bosses-and-Dungeons#evil-witches)) · [Bounties](Bounties) ([Taking a bounty](Bounties#taking-a-bounty), [The reward](Bounties#the-reward), [Tips](Bounties#tips)) · [Classes](Classes) ([Bladedancer](Classes#bladedancer), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Vigilant](Classes#vigilant), [Namida](Classes#namida)) · [Combat Overview](Combat-Overview) ([Your side of the fight](Combat-Overview#your-side-of-the-fight), [The enemy's side](Combat-Overview#the-enemys-side), [Leaving a fight](Combat-Overview#leaving-a-fight)) · [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse), [Windows](Controls-and-Interface#windows)) · [Death and Account](Death-and-Account) ([Real death](Death-and-Account#real-death), [What stays with your account](Death-and-Account#what-stays-with-your-account)) · [Economy](Economy) ([Shops](Economy#shops), [The Black Market](Economy#the-black-market)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Spirits](Enchantments#spirits)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Monsters](Enemies#monsters), [Respawns and spawns](Enemies#respawns-and-spawns)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Gear FX](Gear-FX) ([Slot signatures](Gear-FX#slot-signatures), [Wings — what changed](Gear-FX#wings--what-changed), [Pet](Gear-FX#pet), [Ghost FX](Gear-FX#ghost-fx)) · [Gear](Gear) ([In short](Gear#in-short)) · [Getting Started](Getting-Started) ([6. Things to try next](Getting-Started#6-things-to-try-next), [Beginner tips](Getting-Started#beginner-tips)) · [Hardcore Survival](Hardcore-Survival) ([Campfires](Hardcore-Survival#campfires), [Camp building](Hardcore-Survival#camp-building)) · [Home](Home) ([Topics](Home#topics)) · [Items](Items) ([In short](Items#in-short), [All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Skill points and verse ranks](Leveling-and-Skills#skill-points-and-verse-ranks), [Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total), [Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([V6.2 — UI Remake](Patch-Notes#v62--ui-remake), [V6 — World, Overmax & Camps](Patch-Notes#v6--world-overmax--camps)) · [Quests](Quests) ([Story quests](Quests#story-quests), [Contract types](Quests#contract-types), [Difficulty tiers](Quests#difficulty-tiers)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Spirits](Spirits) ([In short](Spirits#in-short), [Your spirits](Spirits#your-spirits), [What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities), [Ghost FX](Spirits#ghost-fx), [Tiny followers](Spirits#tiny-followers), [Managing spirits](Spirits#managing-spirits), [The Ghost Box](Spirits#the-ghost-box), [Ghost floats](Spirits#ghost-floats), [Spirit power](Spirits#spirit-power)) · [Status Effects](Status-Effects) ([Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([Auras](Verses#auras), [The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([The Tiny Crypt and the Ash Kiln](Bosses-and-Dungeons#the-tiny-crypt-and-the-ash-kiln), [Evil witches](Bosses-and-Dungeons#evil-witches)) · [Bounties](Bounties) ([Taking a bounty](Bounties#taking-a-bounty), [The reward](Bounties#the-reward), [Tips](Bounties#tips)) · [Classes](Classes) ([Bladedancer](Classes#bladedancer), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Vigilant](Classes#vigilant)) · [Combat Overview](Combat-Overview) ([Your side of the fight](Combat-Overview#your-side-of-the-fight), [The enemy's side](Combat-Overview#the-enemys-side), [Leaving a fight](Combat-Overview#leaving-a-fight)) · [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse), [Windows](Controls-and-Interface#windows)) · [Death and Account](Death-and-Account) ([Real death](Death-and-Account#real-death), [What stays with your account](Death-and-Account#what-stays-with-your-account)) · [Economy](Economy) ([Shops](Economy#shops), [The Black Market](Economy#the-black-market)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Spirits](Enchantments#spirits)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Monsters](Enemies#monsters), [Respawns and spawns](Enemies#respawns-and-spawns)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Gear FX](Gear-FX) ([Slot signatures](Gear-FX#slot-signatures), [Wings — what changed](Gear-FX#wings--what-changed), [Pet](Gear-FX#pet), [Ghost FX](Gear-FX#ghost-fx)) · [Gear](Gear) ([In short](Gear#in-short)) · [Getting Started](Getting-Started) ([6. Things to try next](Getting-Started#6-things-to-try-next), [Beginner tips](Getting-Started#beginner-tips)) · [Hardcore Survival](Hardcore-Survival) ([Campfires](Hardcore-Survival#campfires), [Camp building](Hardcore-Survival#camp-building)) · [Home](Home) ([Topics](Home#topics)) · [Items](Items) ([In short](Items#in-short), [All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Skill points and verse ranks](Leveling-and-Skills#skill-points-and-verse-ranks), [Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total), [Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([V6.2 — UI Remake](Patch-Notes#v62--ui-remake), [V6 — World, Overmax & Camps](Patch-Notes#v6--world-overmax--camps)) · [Quests](Quests) ([Story quests](Quests#story-quests), [Contract types](Quests#contract-types), [Difficulty tiers](Quests#difficulty-tiers)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Spirits](Spirits) ([In short](Spirits#in-short), [Your spirits](Spirits#your-spirits), [What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities), [Ghost FX](Spirits#ghost-fx), [Tiny followers](Spirits#tiny-followers), [Managing spirits](Spirits#managing-spirits), [The Ghost Box](Spirits#the-ghost-box), [Ghost floats](Spirits#ghost-floats), [Spirit power](Spirits#spirit-power)) · [Status Effects](Status-Effects) ([Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([Auras](Verses#auras), [The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Mechanic, Element* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Spirit%22&type=wikis)
 
 ### Spirit Ash
@@ -3224,7 +3217,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Spirit Glide
 
 - Spirit verse (surge, melee). Power 0, 100% accuracy. Drift like a ghost. Faster for four seconds. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller), [Vigilant](Classes#vigilant), [Namida](Classes#namida)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Spirit%20Glide%22&type=wikis)
 
 ### Spirit Lamp
@@ -3241,7 +3234,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Spirit Mend
 
 - Spirit verse (heal, spell). Power 36, 100% accuracy, Mend. Knit the witch's wounds from the veil. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Vigilant](Classes#vigilant)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Spirit%20Mend%22&type=wikis)
 
 ### Spirit Resonance
@@ -3310,13 +3303,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Storm Lattice
 
 - Electric verse (strike, ranged). Power 48, 90% accuracy, Spark. A cage of lightning. It jumps. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Spellweaver](Classes#spellweaver)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Storm%20Lattice%22&type=wikis)
 
 ### Storm Wail
 
 - Electric verse (strike, spell). Power 50, 86% accuracy, Spark. The sky answers back. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Spellweaver](Classes#spellweaver)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Storm%20Wail%22&type=wikis)
 
 ### Stormfoam
@@ -3335,7 +3328,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Summon Bell
 
 - Void verse (channel, spell). Power 12, 100% accuracy. A bell for things that should stay buried. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Hexbinder](Classes#hexbinder), [Sovereign](Classes#sovereign)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Sovereign](Classes#sovereign)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Summon%20Bell%22&type=wikis)
 
 ### Sun Pillar
@@ -3418,7 +3411,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Thorn Answer
 
 - Earth verse (strike, ranged). Power 26, 96% accuracy, Root. Roots bite the striker if you do not slip. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Bulwark](Classes#bulwark)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Thorn%20Answer%22&type=wikis)
 
 ### Thorn Bloom
@@ -3449,7 +3442,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Three-Ward
 
 - Light verse (ward, spell). Power 0, 100% accuracy, Shell. No incoming harm for three seconds. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Bulwark](Classes#bulwark), [Oathkeeper](Classes#oathkeeper), [Absolver](Classes#absolver), [Sovereign](Classes#sovereign)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Oathkeeper](Classes#oathkeeper), [Absolver](Classes#absolver)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Three-Ward%22&type=wikis)
 
 ### Tide
@@ -3609,7 +3602,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Undertow
 
 - Water verse (strike, spell). Power 46, 92% accuracy, Soak. A wave rolls out and drags at everyone it reaches. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Undertow%22&type=wikis)
 
 ### Unhex
@@ -3717,13 +3710,13 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - Any attack, spell, heal or movement skill. You equip up to 9. — [Verses](Verses)
 - *Also written:* Verses, move, spell
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Evil witches](Bosses-and-Dungeons#evil-witches)) · [Bounties](Bounties) ([Taking a bounty](Bounties#taking-a-bounty)) · [Classes](Classes) ([Stats](Classes#stats), [Roles](Classes#roles), [Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight), [Vanguard](Classes#vanguard), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Ronin](Classes#ronin), [Nightblade](Classes#nightblade), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Bladedancer](Classes#bladedancer), [Spellweaver](Classes#spellweaver), [Channeler](Classes#channeler), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Wellspring](Classes#wellspring), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign), [Namida](Classes#namida), [Pathfinder](Classes#pathfinder)) · [Combat Overview](Combat-Overview) ([In short](Combat-Overview#in-short), [Your side of the fight](Combat-Overview#your-side-of-the-fight), [The enemy's side](Combat-Overview#the-enemys-side), [Where to go next](Combat-Overview#where-to-go-next)) · [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse), [The HUD](Controls-and-Interface#the-hud), [Verse bar](Controls-and-Interface#verse-bar), [Windows](Controls-and-Interface#windows), [Nameplates and hover cards](Controls-and-Interface#nameplates-and-hover-cards), [Combat text](Controls-and-Interface#combat-text)) · [Damage and Formulas](Damage-and-Formulas) ([Step 1: base damage](Damage-and-Formulas#step-1-base-damage), [Step 2: multipliers](Damage-and-Formulas#step-2-multipliers), [Step 3: armor, exposure and resistance](Damage-and-Formulas#step-3-armor-exposure-and-resistance), [Step 4: chance rolls](Damage-and-Formulas#step-4-chance-rolls), [Step 5: after the hit](Damage-and-Formulas#step-5-after-the-hit), [Worked example](Damage-and-Formulas#worked-example), [Cooldowns](Damage-and-Formulas#cooldowns), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Death and Account](Death-and-Account) ([What stays with your account](Death-and-Account#what-stays-with-your-account)) · [Defense and Evasion](Defense-and-Evasion) ([In short](Defense-and-Evasion#in-short), [Defensive verses](Defense-and-Evasion#defensive-verses), [Slips and fatigue](Defense-and-Evasion#slips-and-fatigue)) · [Designer Mode](Designer-Mode) ([Enemy Designer](Designer-Mode#enemy-designer)) · [Economy](Economy) ([Shops](Economy#shops)) · [Elements](Elements) ([In short](Elements#in-short), [Hides: magic or physical](Elements#hides-magic-or-physical), [Elements in your gear](Elements#elements-in-your-gear)) · [Enchantments](Enchantments) ([Combat](Enchantments#combat), [Reach](Enchantments#reach), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Enemies](Enemies) ([In short](Enemies#in-short), [Enemy stats](Enemies#enemy-stats), [By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits), [Enemy kits](Enemies#enemy-kits), [Enemy nameplates](Enemies#enemy-nameplates), [Monsters](Enemies#monsters), [Under the hood](Enemies#under-the-hood)) · [Gear FX](Gear-FX) ([Slot signatures](Gear-FX#slot-signatures), [Ghost FX](Gear-FX#ghost-fx), [Verse visuals](Gear-FX#verse-visuals)) · [Gear](Gear) ([In short](Gear#in-short), [Slots and stats](Gear#slots-and-stats)) · [Getting Started](Getting-Started) ([1. Make a witch](Getting-Started#1-make-a-witch), [2. Learn to move and fight](Getting-Started#2-learn-to-move-and-fight), [5. Spend your points](Getting-Started#5-spend-your-points), [Beginner tips](Getting-Started#beginner-tips)) · [Hardcore Survival](Hardcore-Survival) ([In short](Hardcore-Survival#in-short), [Survival bars](Hardcore-Survival#survival-bars), [Resource nodes](Hardcore-Survival#resource-nodes)) · [Home](Home) ([Topics](Home#topics), [The game at a glance](Home#the-game-at-a-glance)) · [Items](Items) ([In short](Items#in-short), [All items](Items#all-items), [Using items](Items#using-items), [The Space bar](Items#the-space-bar)) · [Leveling and Skills](Leveling-and-Skills) ([Character level](Leveling-and-Skills#character-level), [Skill points and verse ranks](Leveling-and-Skills#skill-points-and-verse-ranks), [Combat skills](Leveling-and-Skills#combat-skills), [Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total), [Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Close Quarters Update — melee vs ranged](Patch-Notes#close-quarters-update--melee-vs-ranged), [Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor), [V6.2 — UI Remake](Patch-Notes#v62--ui-remake), [V6 — World, Overmax & Camps](Patch-Notes#v6--world-overmax--camps)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets), [Tide sets](Sets#tide-sets)) · [Spirits](Spirits) ([In short](Spirits#in-short), [Lingering ghosts](Spirits#lingering-ghosts), [Your spirits](Spirits#your-spirits), [What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities), [Ghost FX](Spirits#ghost-fx), [Managing spirits](Spirits#managing-spirits), [The Ghost Box](Spirits#the-ghost-box), [Witch and bounty ghosts](Spirits#witch-and-bounty-ghosts)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects), [Immunity](Status-Effects#immunity), [Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([In short](Verses#in-short), [Reading a verse](Verses#reading-a-verse), [Forms](Verses#forms), [Move shapes and reach bands](Verses#move-shapes-and-reach-bands), [Move signatures](Verses#move-signatures), [Auras](Verses#auras), [The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses), [Verse ranks](Verses#verse-ranks), [Under the hood](Verses#under-the-hood))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Evil witches](Bosses-and-Dungeons#evil-witches)) · [Bounties](Bounties) ([Taking a bounty](Bounties#taking-a-bounty)) · [Classes](Classes) ([Stats](Classes#stats), [Roles](Classes#roles), [Bulwark](Classes#bulwark), [Dreadknight](Classes#dreadknight), [Vanguard](Classes#vanguard), [Earthshaker](Classes#earthshaker), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Bloodrager](Classes#bloodrager), [Corsair](Classes#corsair), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Ronin](Classes#ronin), [Nightblade](Classes#nightblade), [Outrider](Classes#outrider), [Seraph](Classes#seraph), [Moonhopper](Classes#moonhopper), [Bladedancer](Classes#bladedancer), [Spellweaver](Classes#spellweaver), [Channeler](Classes#channeler), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Wellspring](Classes#wellspring), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Songweaver](Classes#songweaver), [Sovereign](Classes#sovereign), [Pathfinder](Classes#pathfinder)) · [Combat Overview](Combat-Overview) ([In short](Combat-Overview#in-short), [Your side of the fight](Combat-Overview#your-side-of-the-fight), [The enemy's side](Combat-Overview#the-enemys-side), [Where to go next](Combat-Overview#where-to-go-next)) · [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse), [The HUD](Controls-and-Interface#the-hud), [Verse bar](Controls-and-Interface#verse-bar), [Windows](Controls-and-Interface#windows), [Nameplates and hover cards](Controls-and-Interface#nameplates-and-hover-cards), [Combat text](Controls-and-Interface#combat-text)) · [Damage and Formulas](Damage-and-Formulas) ([Step 1: base damage](Damage-and-Formulas#step-1-base-damage), [Step 2: multipliers](Damage-and-Formulas#step-2-multipliers), [Step 3: armor, exposure and resistance](Damage-and-Formulas#step-3-armor-exposure-and-resistance), [Step 4: chance rolls](Damage-and-Formulas#step-4-chance-rolls), [Step 5: after the hit](Damage-and-Formulas#step-5-after-the-hit), [Worked example](Damage-and-Formulas#worked-example), [Cooldowns](Damage-and-Formulas#cooldowns), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Death and Account](Death-and-Account) ([What stays with your account](Death-and-Account#what-stays-with-your-account)) · [Defense and Evasion](Defense-and-Evasion) ([In short](Defense-and-Evasion#in-short), [Defensive verses](Defense-and-Evasion#defensive-verses), [Slips and fatigue](Defense-and-Evasion#slips-and-fatigue)) · [Designer Mode](Designer-Mode) ([Enemy Designer](Designer-Mode#enemy-designer)) · [Economy](Economy) ([Shops](Economy#shops)) · [Elements](Elements) ([In short](Elements#in-short), [Hides: magic or physical](Elements#hides-magic-or-physical), [Elements in your gear](Elements#elements-in-your-gear)) · [Enchantments](Enchantments) ([Combat](Enchantments#combat), [Reach](Enchantments#reach), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Enemies](Enemies) ([In short](Enemies#in-short), [Enemy stats](Enemies#enemy-stats), [By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits), [Enemy kits](Enemies#enemy-kits), [Enemy nameplates](Enemies#enemy-nameplates), [Monsters](Enemies#monsters), [Under the hood](Enemies#under-the-hood)) · [Gear FX](Gear-FX) ([Slot signatures](Gear-FX#slot-signatures), [Ghost FX](Gear-FX#ghost-fx), [Verse visuals](Gear-FX#verse-visuals)) · [Gear](Gear) ([In short](Gear#in-short), [Slots and stats](Gear#slots-and-stats)) · [Getting Started](Getting-Started) ([1. Make a witch](Getting-Started#1-make-a-witch), [2. Learn to move and fight](Getting-Started#2-learn-to-move-and-fight), [5. Spend your points](Getting-Started#5-spend-your-points), [Beginner tips](Getting-Started#beginner-tips)) · [Hardcore Survival](Hardcore-Survival) ([In short](Hardcore-Survival#in-short), [Survival bars](Hardcore-Survival#survival-bars), [Resource nodes](Hardcore-Survival#resource-nodes)) · [Home](Home) ([Topics](Home#topics), [The game at a glance](Home#the-game-at-a-glance)) · [Items](Items) ([In short](Items#in-short), [All items](Items#all-items), [Using items](Items#using-items), [The Space bar](Items#the-space-bar)) · [Leveling and Skills](Leveling-and-Skills) ([Character level](Leveling-and-Skills#character-level), [Skill points and verse ranks](Leveling-and-Skills#skill-points-and-verse-ranks), [Combat skills](Leveling-and-Skills#combat-skills), [Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total), [Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Close Quarters Update — melee vs ranged](Patch-Notes#close-quarters-update--melee-vs-ranged), [Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor), [V6.2 — UI Remake](Patch-Notes#v62--ui-remake), [V6 — World, Overmax & Camps](Patch-Notes#v6--world-overmax--camps)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets), [Tide sets](Sets#tide-sets)) · [Spirits](Spirits) ([In short](Spirits#in-short), [Lingering ghosts](Spirits#lingering-ghosts), [Your spirits](Spirits#your-spirits), [What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities), [Ghost FX](Spirits#ghost-fx), [Managing spirits](Spirits#managing-spirits), [The Ghost Box](Spirits#the-ghost-box), [Witch and bounty ghosts](Spirits#witch-and-bounty-ghosts)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects), [Immunity](Status-Effects#immunity), [Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([In short](Verses#in-short), [Reading a verse](Verses#reading-a-verse), [Forms](Verses#forms), [Move shapes and reach bands](Verses#move-shapes-and-reach-bands), [Move signatures](Verses#move-signatures), [Auras](Verses#auras), [The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses), [Verse ranks](Verses#verse-ranks), [Under the hood](Verses#under-the-hood))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Verse%22&type=wikis)
 
 ### Vesper
 
 - Void race. Pale chapel blood. Long dark hair, a quiet step, void in the teeth. — [Races and Traits › Races](Races-and-Traits#races)
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Dreadknight](Classes#dreadknight), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Nightblade](Classes#nightblade), [Seraph](Classes#seraph), [Bladedancer](Classes#bladedancer), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Sovereign](Classes#sovereign), [Namida](Classes#namida)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Dreadknight](Classes#dreadknight), [Oathkeeper](Classes#oathkeeper), [Ironpalm](Classes#ironpalm), [Warlord](Classes#warlord), [Nightlord](Classes#nightlord), [Nightblade](Classes#nightblade), [Seraph](Classes#seraph), [Bladedancer](Classes#bladedancer), [Beacon](Classes#beacon), [Phasewalker](Classes#phasewalker), [Hexbinder](Classes#hexbinder), [Spirit Caller](Classes#spirit-caller), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Coinmaster](Classes#coinmaster), [Sovereign](Classes#sovereign)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *Race* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Vesper%22&type=wikis)
 
 ### Vigil Ward
@@ -3771,7 +3764,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Void Hymn
 
 - Void verse (channel, spell). Power 72, 84% accuracy, Gloom. The long note. Your hands are busy. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Phasewalker](Classes#phasewalker)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%20Hymn%22&type=wikis)
 
 ### Void land
@@ -3794,7 +3787,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Void Rebuke
 
 - Void verse (strike, ranged). Power 20, 100% accuracy, Gloom. Turn their note inside out. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Phasewalker](Classes#phasewalker)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%20Rebuke%22&type=wikis)
 
 ### Void Shelter
@@ -3814,14 +3807,14 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ward
 
 - Gear enchantment. Damage taken is reduced by Ward÷160. This piece is 24, which is 15.0% less damage on its own. The reduction from all Ward cannot rise above 45%. — [Enchantments › All enchantments](Enchantments#all-enchantments)
-- *Mentioned in:* [Bounties](Bounties) ([In short](Bounties#in-short), [Taking a bounty](Bounties#taking-a-bounty), [Death Mark](Bounties#death-mark)) · [Classes](Classes) ([Bulwark](Classes#bulwark), [Oathkeeper](Classes#oathkeeper), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Sovereign](Classes#sovereign)) · [Combat Overview](Combat-Overview) ([Your side of the fight](Combat-Overview#your-side-of-the-fight)) · [Damage and Formulas](Damage-and-Formulas) ([Melee cuts through defenses](Damage-and-Formulas#melee-cuts-through-defenses), [Cooldowns](Damage-and-Formulas#cooldowns), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Defense and Evasion](Defense-and-Evasion) ([In short](Defense-and-Evasion#in-short), [Defensive verses](Defense-and-Evasion#defensive-verses), [Damage reduction, in order](Defense-and-Evasion#damage-reduction-in-order)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Defense](Enchantments#defense), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits)) · [Game Modes](Game-Modes) ([Last Man Standing](Game-Modes#last-man-standing)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets)) · [Spirits](Spirits) ([What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects)) · [Verses](Verses) ([Tactics](Verses#tactics), [All verses](Verses#all-verses), [Verse ranks](Verses#verse-ranks), [Under the hood](Verses#under-the-hood))
+- *Mentioned in:* [Bounties](Bounties) ([In short](Bounties#in-short), [Taking a bounty](Bounties#taking-a-bounty), [Death Mark](Bounties#death-mark)) · [Classes](Classes) ([Oathkeeper](Classes#oathkeeper), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant)) · [Combat Overview](Combat-Overview) ([Your side of the fight](Combat-Overview#your-side-of-the-fight)) · [Damage and Formulas](Damage-and-Formulas) ([Melee cuts through defenses](Damage-and-Formulas#melee-cuts-through-defenses), [Cooldowns](Damage-and-Formulas#cooldowns), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Defense and Evasion](Defense-and-Evasion) ([In short](Defense-and-Evasion#in-short), [Defensive verses](Defense-and-Evasion#defensive-verses), [Damage reduction, in order](Defense-and-Evasion#damage-reduction-in-order)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Defense](Enchantments#defense), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits)) · [Game Modes](Game-Modes) ([Last Man Standing](Game-Modes#last-man-standing)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets)) · [Spirits](Spirits) ([What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects)) · [Verses](Verses) ([Tactics](Verses#tactics), [All verses](Verses#all-verses), [Verse ranks](Verses#verse-ranks), [Under the hood](Verses#under-the-hood))
 - *Enchantment* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ward%22&type=wikis)
 
 ### Warded
 
 - Enemy trait (WARD). Takes 15% less damage from everything. — [Enemies › Enemy traits](Enemies#enemy-traits)
 - *Also written:* WARD
-- *Mentioned in:* [Bounties](Bounties) ([In short](Bounties#in-short), [Taking a bounty](Bounties#taking-a-bounty), [Death Mark](Bounties#death-mark)) · [Classes](Classes) ([Bulwark](Classes#bulwark), [Oathkeeper](Classes#oathkeeper), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant), [Sovereign](Classes#sovereign)) · [Combat Overview](Combat-Overview) ([Your side of the fight](Combat-Overview#your-side-of-the-fight)) · [Damage and Formulas](Damage-and-Formulas) ([Melee cuts through defenses](Damage-and-Formulas#melee-cuts-through-defenses), [Step 3: armor, exposure and resistance](Damage-and-Formulas#step-3-armor-exposure-and-resistance), [Cooldowns](Damage-and-Formulas#cooldowns), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Defense and Evasion](Defense-and-Evasion) ([In short](Defense-and-Evasion#in-short), [Defensive verses](Defense-and-Evasion#defensive-verses), [Damage reduction, in order](Defense-and-Evasion#damage-reduction-in-order)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Defense](Enchantments#defense), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits), [Monsters](Enemies#monsters)) · [Game Modes](Game-Modes) ([Last Man Standing](Game-Modes#last-man-standing)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Gear](Gear) ([In short](Gear#in-short)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor), [V6 — World, Overmax & Camps](Patch-Notes#v6--world-overmax--camps)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets)) · [Spirits](Spirits) ([What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects)) · [Verses](Verses) ([Tactics](Verses#tactics), [All verses](Verses#all-verses), [Verse ranks](Verses#verse-ranks), [Under the hood](Verses#under-the-hood))
+- *Mentioned in:* [Bounties](Bounties) ([In short](Bounties#in-short), [Taking a bounty](Bounties#taking-a-bounty), [Death Mark](Bounties#death-mark)) · [Classes](Classes) ([Oathkeeper](Classes#oathkeeper), [Absolver](Classes#absolver), [Vigilant](Classes#vigilant)) · [Combat Overview](Combat-Overview) ([Your side of the fight](Combat-Overview#your-side-of-the-fight)) · [Damage and Formulas](Damage-and-Formulas) ([Melee cuts through defenses](Damage-and-Formulas#melee-cuts-through-defenses), [Step 3: armor, exposure and resistance](Damage-and-Formulas#step-3-armor-exposure-and-resistance), [Cooldowns](Damage-and-Formulas#cooldowns), [Enemy hits](Damage-and-Formulas#enemy-hits)) · [Defense and Evasion](Defense-and-Evasion) ([In short](Defense-and-Evasion#in-short), [Defensive verses](Defense-and-Evasion#defensive-verses), [Damage reduction, in order](Defense-and-Evasion#damage-reduction-in-order)) · [Enchantments](Enchantments) ([In short](Enchantments#in-short), [Defense](Enchantments#defense), [Caps on combined totals](Enchantments#caps-on-combined-totals)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy traits](Enemies#enemy-traits), [Monsters](Enemies#monsters)) · [Game Modes](Game-Modes) ([Last Man Standing](Game-Modes#last-man-standing)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Gear](Gear) ([In short](Gear#in-short)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Perks](Leveling-and-Skills#perks)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor), [V6 — World, Overmax & Camps](Patch-Notes#v6--world-overmax--camps)) · [Sets](Sets) ([Vesper sets](Sets#vesper-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets)) · [Spirits](Spirits) ([What spirits do in a fight](Spirits#what-spirits-do-in-a-fight), [Abilities](Spirits#abilities)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects)) · [Verses](Verses) ([Tactics](Verses#tactics), [All verses](Verses#all-verses), [Verse ranks](Verses#verse-ranks), [Under the hood](Verses#under-the-hood))
 - *Enemy trait* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Warded%22&type=wikis)
 
 ### Warden Brask
@@ -3924,7 +3917,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Widow Fan
 
 - Void verse (strike, ranged). Power 30, 100% accuracy, Gloom. A fan of black silk. It touches twice in the eye. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Nightblade](Classes#nightblade)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Widow%20Fan%22&type=wikis)
 
 ### Widow Orchard

@@ -59,7 +59,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -10% Agility, -5% Haste |
 | Passive | Stands firm: heavy hits are blunted by a raised shield. |
 | Signature verse | Shield Bash |
-| Starting verses | Shield Bash, Stone Knuckle, Three-Ward, Bone Brace, Quickstep |
+| Starting verses | Shield Bash, Stone Knuckle, Bone Brace, Thorn Answer, Quickstep |
 | Skill aptitudes | Mining ×2.5 |
 
 #### Dreadknight
@@ -74,7 +74,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -8% Agility, -30% Recovery |
 | Passive | Heals by taking, not by resting. |
 | Signature verse | Soul Reap |
-| Starting verses | Soul Reap, Ghoul Maw, Carrion Rend, Backbite, Bat Swarm |
+| Starting verses | Soul Reap, Ghoul Maw, Carrion Rend, Bone Brace, Backbite |
 | Skill aptitudes | Bounty Hunting ×2.5 |
 
 #### Vanguard
@@ -89,7 +89,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -5% Agility, -10% Arcana |
 | Passive | Cold plate: water never weighs it down. |
 | Signature verse | Glacier Charge |
-| Starting verses | Glacier Charge, Rime Edge, Ice Crown, Ice Shard, Frost Glide |
+| Starting verses | Glacier Charge, Rime Edge, Ice Crown, Frost Mail, Frost Glide |
 | Skill aptitudes | Survival ×2.5 |
 
 #### Earthshaker
@@ -104,7 +104,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -20% Agility, -8% Haste |
 | Passive | Unmovable stone. Slow to start, slower to fall. |
 | Signature verse | Tectonic Slam |
-| Starting verses | Tectonic Slam, Grave Quake, Barrow Maul, Briar Cathedral, Briar Roll |
+| Starting verses | Tectonic Slam, Briar Cathedral, Grave Hammer, Grave Root, Briar Roll |
 | Skill aptitudes | Woodcutting ×2.5 |
 
 #### Oathkeeper
@@ -136,7 +136,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -20% Arcana |
 | Passive | Discipline: never dozes, always breathing. |
 | Signature verse | Hundred Palm |
-| Starting verses | Hundred Palm, Coffin Nail, Rib Rush, Salt Roll, Flowing Step |
+| Starting verses | Hundred Palm, Coffin Nail, Rib Rush, Salt Riposte, Flowing Step |
 | Skill aptitudes | Physical ×2.5 |
 
 #### Bloodrager
@@ -151,7 +151,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -25% Guard |
 | Passive | Fear never takes; every cut feeds the rage. |
 | Signature verse | Rampage |
-| Starting verses | Rampage, Ember Cleave, Ash Maul, Battle Rush, Coal Rush |
+| Starting verses | Rampage, Ember Cleave, Ash Maul, Coal Rush, Battle Rush |
 | Skill aptitudes | Skinning ×2.5 |
 
 #### Corsair
@@ -166,7 +166,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -10% Guard |
 | Passive | Sea legs: water never slows the step. |
 | Signature verse | Cutlass Flurry |
-| Starting verses | Cutlass Flurry, Salt Gash, Tidebreaker, Tide Slip, Grapple Hook |
+| Starting verses | Cutlass Flurry, Salt Gash, Tidebreaker, Grapple Hook, Tide Slip |
 | Skill aptitudes | Fishing ×2.5 |
 
 #### Warlord
@@ -181,7 +181,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -5% Agility |
 | Passive | Rally Cry hastens and sharpens the whole body. |
 | Signature verse | Rally Cry |
-| Starting verses | Rally Cry, Bone Club, Gravedigger's Swing, Rib Rush, Battle Rush |
+| Starting verses | Rally Cry, Gravedigger's Swing, Bone Club, Rib Rush, Battle Rush |
 | Skill aptitudes | Physical ×2 |
 
 #### Nightlord
@@ -196,7 +196,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -45% Recovery, -5% Guard |
 | Passive | Feeds on every wound. Rest does little. |
 | Signature verse | Crimson Drain |
-| Starting verses | Crimson Drain, Carrion Rend, Blood Step, Marrow Comet, Bat Swarm |
+| Starting verses | Crimson Drain, Marrow Comet, Blood Step, Carrion Rend, Bat Swarm |
 | Skill aptitudes | Skinning ×2 |
 
 #### Ronin
@@ -211,7 +211,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -5% Vitality, -10% Guard |
 | Passive | The first cut is the deepest. |
 | Signature verse | Iaido Draw |
-| Starting verses | Iaido Draw, Ember Cleave, Glass Grin, Ash Step, Quickstep |
+| Starting verses | Iaido Draw, Glass Grin, Cinder Bite, Ash Step, Quickstep |
 | Skill aptitudes | Hunting ×2 |
 
 ### Mobilitys
@@ -228,7 +228,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Vitality, -12% Guard |
 | Passive | Every step is a feint. Armor is for the slow. |
 | Signature verse | Shadow Strike |
-| Starting verses | Shadow Strike, Hollow Cut, Umbra Lunge, Widow Fan, Widow Tumble |
+| Starting verses | Shadow Strike, Hollow Cut, Umbra Lunge, Null Cleave, Widow Tumble |
 | Skill aptitudes | Evasion ×2.5 |
 
 #### Outrider
@@ -243,7 +243,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Vitality, -10% Guard |
 | Passive | Cannot be rooted. Cannot sit still. |
 | Signature verse | Cyclone |
-| Starting verses | Cyclone, Ghost Gust, Gale Vortex, Gale Dash, Crow Hop |
+| Starting verses | Cyclone, Gale Dash, Gull Rush, Banshee Reel, Crow Hop |
 | Skill aptitudes | Adventuring ×2.5 |
 
 #### Seraph
@@ -273,7 +273,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -20% Vitality, -15% Guard |
 | Passive | Too bouncy to pin down. |
 | Signature verse | Moon Hop |
-| Starting verses | Moon Hop, Reed Slash, Gull Rush, Pirouette, Gale Dash |
+| Starting verses | Moon Hop, Reed Slash, Gull Rush, Crow Hop, Gale Dash |
 | Skill aptitudes | Wayfinding ×2 |
 
 #### Bladedancer
@@ -305,7 +305,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Vitality, -10% Guard |
 | Passive | Long casts crackle harder; the body is paper. |
 | Signature verse | Arc Bolt |
-| Starting verses | Arc Bolt, Chain Bolt, Storm Wail, Veil Interrupt, Arc Blink |
+| Starting verses | Arc Bolt, Chain Bolt, Storm Lattice, Veil Interrupt, Arc Blink |
 | Skill aptitudes | Magic ×2.5 |
 
 #### Channeler
@@ -320,7 +320,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -10% Guard |
 | Passive | Made of flame: burns cannot hurt it. |
 | Signature verse | Inferno |
-| Starting verses | Inferno, Ember Trail, Starfall, Ash Step, Cinder Tumble |
+| Starting verses | Inferno, Starfall, Kiln Breath, Ash Step, Cinder Tumble |
 | Skill aptitudes | Alchemy ×2.5 |
 
 #### Beacon
@@ -335,7 +335,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -8% Vitality |
 | Passive | Too bright for gloom. |
 | Signature verse | Sunburst |
-| Starting verses | Sunburst, Holy Flash, Prism Bloom, Halo Mend, Hallowed Step |
+| Starting verses | Sunburst, Holy Flash, Lantern Rain, Focus Lance, Hallowed Step |
 | Skill aptitudes | Magic ×2 |
 
 #### Phasewalker
@@ -350,7 +350,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -10% Vitality, -15% Recovery |
 | Passive | Never sleeps. Never quite heals. |
 | Signature verse | Abyss Rift |
-| Starting verses | Abyss Rift, Hex Sigil, Void Hymn, Veil Step, Shadow Dash |
+| Starting verses | Abyss Rift, Veil Step, Hex Sigil, Void Rebuke, Shadow Dash |
 | Skill aptitudes | Evasion ×2 |
 
 #### Hexbinder
@@ -365,7 +365,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Vitality, -15% Recovery |
 | Passive | Every hex returns a little life. |
 | Signature verse | Blood Pact |
-| Starting verses | Blood Pact, Chain Hex, Hex Sigil, Summon Bell, Widow Tumble |
+| Starting verses | Blood Pact, Chain Hex, Hollow Dirge, Summon Bell, Widow Tumble |
 | Skill aptitudes | Catching ×2.5 |
 
 ### Supports
@@ -382,7 +382,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Might |
 | Passive | A full choir follows: six spirits out at once, and ghostkeeping comes fast. |
 | Signature verse | Soul Mend |
-| Starting verses | Soul Mend, Phantom Hands, Halo Mend, Pack Fear, Spirit Glide |
+| Starting verses | Soul Mend, Phantom Hands, Summon Bell, Pack Fear, Spirit Glide |
 | Skill aptitudes | Ghostkeeping ×2.6 |
 
 #### Wellspring
@@ -397,7 +397,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -5% Agility |
 | Passive | Flows through water like it is home. |
 | Signature verse | Maelstrom |
-| Starting verses | Maelstrom, Drip Hex, Undertow, Tide Mend, Tide Rush |
+| Starting verses | Maelstrom, Tide Mend, Salt Cathedral, Brine Blessing, Tide Rush |
 | Skill aptitudes | Survival ×2 |
 
 #### Absolver
@@ -412,7 +412,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -25% Might |
 | Passive | Prayer cannot be silenced. |
 | Signature verse | Absolution |
-| Starting verses | Absolution, Lantern Rain, Choir Bell, Three-Ward, Hallowed Step |
+| Starting verses | Absolution, Halo Mend, Choir Bell, Three-Ward, Hallowed Step |
 | Skill aptitudes | Social ×2.5 |
 
 #### Vigilant
@@ -427,7 +427,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -5% Agility, -4 crit Precision |
 | Passive | Always awake, always warded. |
 | Signature verse | Vigil Ward |
-| Starting verses | Vigil Ward, Grave Whisper, Shadow Creep, Salt Cathedral, Spirit Glide |
+| Starting verses | Vigil Ward, Grave Whisper, Pack Fear, Spirit Mend, Ghost Step |
 | Skill aptitudes | Shroom ×2.5 |
 
 #### Coinmaster
@@ -442,7 +442,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -10% Might, -5% Vitality |
 | Passive | Kills pay out a heavier purse. |
 | Signature verse | Gilded Toss |
-| Starting verses | Gilded Toss, Bone Club, Bone Boomerang, Salt Roll, Grapple Hook |
+| Starting verses | Gilded Toss, Bone Boomerang, Bone Rattle, Salt Roll, Grapple Hook |
 | Skill aptitudes | Trading ×2.6 |
 
 #### Songweaver
@@ -457,7 +457,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Might, -5% Vitality |
 | Passive | A song is never silenced; learns from every verse. |
 | Signature verse | Dread Ballad |
-| Starting verses | Dread Ballad, Banshee Howl, Banshee Reel, Pirouette, Fleetfoot |
+| Starting verses | Dread Ballad, Banshee Howl, Banshee Reel, Choir Bell, Fleetfoot |
 | Skill aptitudes | Cooking ×2.5 |
 
 #### Sovereign
@@ -472,23 +472,8 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -15% Agility, -5% Haste |
 | Passive | None may silence the crown. |
 | Signature verse | Royal Decree |
-| Starting verses | Royal Decree, Focus Lance, Three-Ward, Summon Bell, Royal Procession |
+| Starting verses | Royal Decree, Focus Lance, Choir Bell, Summon Bell, Royal Procession |
 | Skill aptitudes | Looting ×2.5 |
-
-#### Namida
-
-*A weeping bride of the veil. Her tears open a blank path.* Forge your own class through her rite. Grinds Ghostkeeping.
-
-|  |  |
-| --- | --- |
-| Element / race | Spirit · Vesper |
-| Role | Support |
-| Buffs | +22% Recovery, +16% Arcana, +8% Insight, +5% Affinity, Immune to Gloom |
-| Drawbacks | -12% Might, -6% Guard |
-| Passive | Speak her name and she weaves a class that did not exist. |
-| Signature verse | Soul Mend |
-| Starting verses | Soul Mend, Grave Whisper, Phantom Hands, Grave Waltz, Spirit Glide |
-| Skill aptitudes | Ghostkeeping ×2.5 |
 
 ### Marksmans
 
@@ -504,7 +489,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -10% Guard |
 | Passive | Never pinned: roots slide off a light step. |
 | Signature verse | Piercing Volley |
-| Starting verses | Piercing Volley, Ghost Gust, Moon Hook, Crow Hop, Fleetfoot |
+| Starting verses | Piercing Volley, Arc Hook, Moon Boomerang, Ghost Gust, Fleetfoot |
 | Skill aptitudes | Hunting ×2.5 |
 
 
