@@ -165,6 +165,12 @@ Spend perks in **Skills** (**K**, Account perks tab). Perks are permanent copies
 | **Showstopper** | +1% damage from your class gimmick | 20 |
 | **Shapeshifter** | +1% damage and 0.5% less damage taken while transformed | 16 |
 | **Afterimage** | +1% class gimmick duration | 15 |
+| **Elementalist** | +1% damage per element you carry | 14 |
+| **Bloodlust** | +2% of your damage scaled by missing health | 30 |
+| **Overflow** | +1% damage while above 80% health | 18 |
+| **Set Seeker** | +2% chance a gear drop belongs to a set | 30 |
+| **Giant Slayer** | +1% damage to witches, bounties and hunters | 16 |
+| **Ironblood** | +1% max health and 0.5% recovery | 16 |
 
 ### Under the hood
 
