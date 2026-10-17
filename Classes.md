@@ -70,8 +70,8 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Ghoul · Vesper |
 | Role | Tank |
-| Buffs | +18% Lifesteal, +10% Vitality, +5% Guard, +5% Affinity |
-| Drawbacks | -8% Agility, -30% Recovery |
+| Buffs | +18% Lifesteal, +10% Vitality, +8% Guard, +5% Affinity |
+| Drawbacks | -8% Agility, -18% Recovery |
 | Passive | Grave Tether (R): chain up to four foes and drink their health for 8s. |
 | Signature verse | Soul Reap |
 | Starting verses | Soul Reap, Plate Bite, Bone Ward, Grave Surge, Hunger Step, Death Knell, Marrow Cleave |
@@ -132,7 +132,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Normal · Vesper |
 | Role | Bruiser |
-| Buffs | +28% Haste, +5% Might, +10% Recovery, +5% Affinity, Immune to Sleep |
+| Buffs | +22% Haste, +5% Might, +10% Recovery, +5% Affinity, Immune to Sleep |
 | Drawbacks | -20% Arcana |
 | Passive | Hundred Fists (R): plant your feet and strike everything around you ten times a second. |
 | Signature verse | Hundred Palm |
@@ -177,7 +177,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Normal · Vesper |
 | Role | Bruiser |
-| Buffs | +12% Vitality, +12% Might, +12% Guard, +6% Haste, +5% Affinity |
+| Buffs | +12% Vitality, +10% Might, +10% Guard, +4% Haste, +5% Affinity |
 | Drawbacks | -5% Agility |
 | Passive | War Banner (R): plant a banner for 15s. Inside its ring you hit 30% harder and take 25% less. |
 | Signature verse | Rally Cry |
@@ -192,8 +192,8 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Ghoul · Vesper |
 | Role | Bruiser |
-| Buffs | +12% Lifesteal, +18% Arcana, +5% Affinity |
-| Drawbacks | -45% Recovery, -5% Guard |
+| Buffs | +14% Lifesteal, +20% Arcana, +5% Affinity |
+| Drawbacks | -25% Recovery, -5% Guard |
 | Passive | Blood Moon (R): for 8s every hit you land heals you for 40% of it, and bats lash the foes near you. |
 | Signature verse | Crimson Drain |
 | Starting verses | Crimson Drain, Drink, Deep Thirst, Vein Ward, Blood Blink, Bat Swarm, Hemorrhage |
@@ -376,7 +376,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Fire · Cinder |
 | Role | Caster |
-| Buffs | +44% Arcana, +8% Affinity, +8% Haste, Immune to Burn |
+| Buffs | +40% Arcana, +8% Affinity, +8% Haste, Immune to Burn |
 | Drawbacks | -18% Vitality, -15% Guard, -30% Might |
 | Passive | Immolation Loop (R): for 10s every spell you land wraps the target in a second burn ring that deals 30% of the hit again over 3 seconds. Stacks. |
 | Signature verse | Ember Blast |
@@ -406,7 +406,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Earth · Thorn |
 | Role | Caster |
-| Buffs | +38% Arcana, +12% Guard, +8% Affinity, Immune to Root |
+| Buffs | +36% Arcana, +6% Guard, +8% Affinity, Immune to Root |
 | Drawbacks | -10% Vitality, -10% Agility, -30% Might |
 | Passive | Earthen Throne (R): plant yourself and call six pillars of stone in a ring around your mouse. Each pillar roots whatever it hits. |
 | Signature verse | Stone Call |
@@ -421,7 +421,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Air · Rime |
 | Role | Caster |
-| Buffs | +36% Arcana, +18% Haste, +8% Agility, +8% Affinity, Immune to Root |
+| Buffs | +36% Arcana, +12% Haste, +4% Agility, +8% Affinity, Immune to Root |
 | Drawbacks | -16% Vitality, -14% Guard, -30% Might |
 | Passive | Storm Crown (R): for 8s air bolts fire automatically every 0.4s toward the nearest foe while you cast freely from any range. |
 | Signature verse | Storm Volley |
@@ -436,7 +436,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Ice · Rime |
 | Role | Caster |
-| Buffs | +42% Arcana, +8 crit Precision, +8% Affinity, Immune to Soak |
+| Buffs | +38% Arcana, +8 crit Precision, +8% Affinity, Immune to Soak |
 | Drawbacks | -14% Vitality, -12% Guard, -30% Might |
 | Passive | Shatter (R): instantly freeze every foe near your mouse and shatter them for 3× their frozen-damage total. Crits through shatter deal 5× instead. |
 | Signature verse | Frost Weave |
@@ -451,7 +451,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Light · Vesper |
 | Role | Caster |
-| Buffs | +46% Arcana, +6 crit Precision, +8% Affinity, +6% Haste, Immune to Gloom |
+| Buffs | +40% Arcana, +6 crit Precision, +8% Affinity, +6% Haste, Immune to Gloom |
 | Drawbacks | -16% Vitality, -16% Guard, -30% Might |
 | Passive | Luminary (R): for 10s all your spells pierce ward shields and hit twice — once as light, once as the target type's weakness. |
 | Signature verse | Radiant Burst |
@@ -481,7 +481,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Electric · Rime |
 | Role | Caster |
-| Buffs | +50% Arcana, +10% Haste, +8% Affinity |
+| Buffs | +42% Arcana, +8% Haste, +8% Affinity |
 | Drawbacks | -20% Vitality, -18% Guard, -30% Might |
 | Passive | Arcane Font (R): for 12s all spell cooldowns drain to zero and mana costs drop by half. Landing a spell restores 15 mana. |
 | Signature verse | Arc Prism |
@@ -497,7 +497,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Element / race | Void · Vesper |
 | Role | Caster |
 | Buffs | +38% Arcana, +10 crit Precision, +8% Affinity, Immune to Sleep |
-| Drawbacks | -25% Vitality, -20% Guard, -12% Agility, -30% Might |
+| Drawbacks | -20% Vitality, -16% Guard, -8% Agility, -30% Might |
 | Passive | Cataclysm (R): load every ounce of mana into one point under your mouse. The bigger the mana pool spent, the wider the blast. |
 | Signature verse | Ruin Strike |
 | Starting verses | Ruin Strike, Dark Ward, Void Crack, Abyss Drain, Rift Slip, Annihilate, Curse Drain |
@@ -511,7 +511,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | --- | --- |
 | Element / race | Spirit · Vesper |
 | Role | Caster |
-| Buffs | +30% Arcana, +24% Haste, +8% Affinity, +10% Recovery, Immune to Silence |
+| Buffs | +30% Arcana, +16% Haste, +8% Affinity, +10% Recovery, Immune to Silence |
 | Drawbacks | -12% Vitality, -14% Guard, -30% Might |
 | Passive | Resonant Verse (R): for 10s landing any spell immediately readies your two longest-cooldown spells and amplifies their next hit by 40%. |
 | Signature verse | Veil Song |
