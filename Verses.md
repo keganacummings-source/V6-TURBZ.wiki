@@ -144,6 +144,15 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Sob Wave** | Water | Strike | Wave | 30 | Soak | hits every foe within 90px of you (85%) | One sob, and a wave rolls out around her. |
 | **Monsoon** | Water | Channel | Barrage | 22 | Soak | splash 70px at 50% | The sky cries with her: five falling waves. |
 | **Heartbreak** | Water | Heavy | Bloom | 66 | Gloom | hits every foe within 80px of you (85%); returns for a 50% second cut | Everything she held in, all at once. |
+| **Arc Prism** | Electric | Strike | Fork | 52 | Spark | chains to 2 more within 140px, 80% per jump | Arcanist signature. A prism that splits and forks across three paths. |
+| **Spell Pulse** | Electric | Strike | Bloom | 34 | Spark | hits every foe within 88px of you (85%) | Arcanist starter. A radial burst of arcane force — pushes nearby foes back. |
+| **Overcharge** | Electric | Heavy | Meteor | 58 | Spark | returns for a 90% second cut | Arcanist bonus. Build up charge and release it — the delayed hit lands twice as hard. |
+| **Mana Flood** | Electric | Channel | Barrage | 24 | Spark | — | Arcanist bonus. Spend mana freely: a rapid torrent of bolts for 2 seconds. |
+| **Ruin Strike** | Void | Heavy | Meteor | 72 | Expose | splash 80px at 70% | Ruinmage signature. A single massive void detonation. Reload is slow. |
+| **Annihilate** | Void | Heavy | Meteor | 88 | Expose | splash 110px at 60% | Ruinmage bonus. The biggest spell in any book. Needs a long wind-up. |
+| **Veil Song** | Spirit | Strike | Orbit | 46 | Expose | chains to 3 more within 130px, 78% per jump | Veilsinger signature. A resonant note that bounces between nearby foes. |
+| **Crescendo** | Spirit | Heavy | Wave | 64 | Expose | hits every foe within 160px of you (85%); returns for a 45% second cut | Veilsinger bonus. The final note — a wave that slams every foe on screen. |
+| **Echo Pulse** | Spirit | Strike | Bloom | 26 | Expose | returns for a 70% second cut | Veilsinger bonus. An echo of the last spell you cast, rebounding back. |
 
 ## All verses
 
@@ -224,12 +233,19 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Wall Drop** | Earth | Heavy | Melee | 70 | 80% | 8% | 0 | Root | 60 | 2.26s | Bulwark starter. Drop the shield like a falling gate. |
 | **Widow Vine** | Earth | Strike | Spell | 50 | 88% | 12% | 0 | Root | 166 | 1.49s | Binds, then tightens. |
 | **Arc Blink** | Electric | Blink | Melee | 18 | 100% | 10% | 3 | Spark | 64 | 0.41s | Ride a lightning arc to their side. |
+| **Arc Blink** | Electric | Blink | Spell | 12 | 100% | 6% | 3 | Spark | 141 | 0.6s | Arcanist starter. Step through an arc to reposition behind the last cast target. |
 | **Arc Bolt** | Electric | Channel | Spell | 64 | 90% | 12% | 0 | Spark | 210 | 2.14s | Spellweaver signature. A long-charged bolt that chains sparks. |
 | **Arc Hook** | Electric | Strike | Melee | 46 | 90% | 12% | 1 | Spark | 56 | 0.78s | A hooked blade that arcs to two more foes. |
+| **Arc Prism** | Electric | Strike | Spell | 52 | 96% | 14% | 1 | Spark | 205 | 1.41s | Arcanist signature. A prism that splits and forks across three paths. |
 | **Chain Bolt** | Electric | Strike | Spell | 38 | 95% | 10% | 2 | Spark | 203 | 1.1s | A bolt that leaps to three more foes, weaker each jump. |
 | **Grave Jolt** | Electric | Strike | Ranged (volley) | 36 | 97% | 12% | 3 | Spark | 170 | 0.71s | A precise electrical jab. |
+| **Ley Beam** | Electric | Channel | Spell | 44 | 92% | 10% | 1 | Spark | 201 | 1.63s | Arcanist starter. A sustained electric beam. Each moment it holds, the damage climbs. |
+| **Mana Flood** | Electric | Channel | Spell | 24 | 98% | 6% | 1 | Spark | 191 | 1.25s | Arcanist bonus. Spend mana freely: a rapid torrent of bolts for 2 seconds. |
+| **Mana Veil** | Electric | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Arcanist starter. Wraps a shell of condensed mana around the body. |
+| **Overcharge** | Electric | Heavy | Spell | 58 | 88% | 18% | 0 | Spark | 171 | 2.03s | Arcanist bonus. Build up charge and release it — the delayed hit lands twice as hard. |
 | **Spark Haste** | Electric | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Lightning in the witch's heels. |
 | **Spark Jab** | Electric | Strike | Melee | 32 | 98% | 14% | 3 | Spark | 40 | 0.53s | A knuckle full of static. |
+| **Spell Pulse** | Electric | Strike | Spell | 34 | 100% | 8% | 2 | Spark | 88 | 1.04s | Arcanist starter. A radial burst of arcane force — pushes nearby foes back. |
 | **Static Needle** | Electric | Strike | Spell | 28 | 100% | 12% | 3 | Spark | 288 | 0.84s | Spellweaver starter. A fast needle of lightning. |
 | **Storm Cleave** | Electric | Lunge | Melee | 66 | 84% | 14% | 1 | Spark | 165 | 0.96s | Close the gap in a bolt and cleave on arrival. The charge sparks everything near the landing. |
 | **Storm Lattice** | Electric | Strike | Ranged (long) | 48 | 90% | 12% | 2 | Spark | 250 | 0.92s | A cage of lightning. It jumps. |
@@ -421,13 +437,17 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Bell Step** | Spirit | Blink | Spell | 12 | 100% | 8% | 3 | — | 239 | 0.6s | Spirit Caller starter. A bell, and you are somewhere else. |
 | **Blood Pact** | Spirit | Channel | Spell | 60 | 88% | 12% | 0 | Leech | 190 | 2.07s | Hexbinder signature. A signed curse that pays you back. |
 | **Choir Pull** | Spirit | Strike | Spell | 36 | 94% | 8% | 1 | Leech | 241 | 1.17s | Spirit Caller starter. The choir takes a sip and hands it back. |
+| **Crescendo** | Spirit | Heavy | Spell | 64 | 86% | 18% | 0 | Expose | 160 | 2.14s | Veilsinger bonus. The final note — a wave that slams every foe on screen. |
 | **Debt Ring** | Spirit | Strike | Spell | 26 | 100% | 8% | 1 | Gloom | 247 | 1.02s | Hexbinder starter. Everyone near you owes a little life. |
+| **Echo Pulse** | Spirit | Strike | Spell | 26 | 98% | 8% | 1 | Expose | 222 | 1.02s | Veilsinger bonus. An echo of the last spell you cast, rebounding back. |
 | **Fear Step** | Spirit | Blink | Spell | 14 | 100% | 8% | 3 | Gloom | 193 | 0.63s | Vigilant starter. Step out of sight and leave them afraid. |
+| **Ghost Step** | Spirit | Blink | Spell | 10 | 100% | 6% | 3 | Expose | 248 | 0.57s | Veilsinger starter. Step along a veil-thread to a new spot. |
 | **Grave Circle** | Spirit | Strike | Melee | 50 | 88% | 38% | 0 | Gloom | 64 | 0.88s | Walk a slow ring around them. An unbroken orbit seals the curse and crits. |
 | **Grave Nova** | Spirit | Strike | Spell | 34 | 100% | 6% | 2 | Gloom | 90 | 1.04s | A ring of grave-chill rolls out and hits every foe around you. |
 | **Grave Waltz** | Spirit | Lunge | Melee | 38 | 94% | 14% | 2 | Leech | 64 | 0.65s | Three steps, one sip. |
 | **Grave Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Spirit Caller starter. The dead stand between you and the blow. |
 | **Grave Whisper** | Spirit | Strike | Ranged (long) | 30 | 100% | 6% | 3 | Gloom | 304 | 0.64s | A low chill. |
+| **Harmony Strike** | Spirit | Strike | Spell | 36 | 96% | 10% | 1 | Expose | 174 | 1.17s | Veilsinger starter. Three ascending notes, each one louder than the last. |
 | **Hex Chain** | Spirit | Strike | Spell | 36 | 94% | 10% | 1 | Leech | 168 | 1.17s | A cursed chain that binds four foes together. |
 | **Hex Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Hexbinder starter. The hex sits on the next blow instead. |
 | **Keen Whisper** | Spirit | Surge | Melee | 0 | 100% | 0% | 2 | Expose | 40 | 8s | Sharpen the witch's next cuts. |
@@ -449,18 +469,25 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Spin Lunge** | Spirit | Lunge | Melee | 32 | 92% | 18% | 2 | Gloom | 64 | 0.6s | Bladedancer starter. Spin in and keep spinning. |
 | **Spirit Glide** | Spirit | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Drift like a ghost. Faster for four seconds. |
 | **Spirit Mend** | Spirit | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Knit the witch's wounds from the veil. |
+| **Spirit Mend** | Spirit | Heal | Spell | 32 | 100% | 0% | 2 | Mend | 40 | 3.2s | Veilsinger starter. A soft spirit hymn that mends in time with the song. |
 | **Step Cut** | Spirit | Strike | Melee | 34 | 98% | 16% | 3 | — | 52 | 0.55s | Bladedancer starter. The cut is the step. |
 | **Tempo** | Spirit | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Bladedancer starter. The tempo lifts. Verses come back hungry. |
 | **Veil Rend** | Spirit | Strike | Melee | 52 | 88% | 22% | 1 | Gloom | 56 | 0.84s | Tears the veil, and whoever stands behind it. |
+| **Veil Song** | Spirit | Strike | Spell | 46 | 94% | 12% | 1 | Expose | 284 | 1.32s | Veilsinger signature. A resonant note that bounces between nearby foes. |
 | **Veil Storm** | Spirit | Strike | Melee | 26 | 98% | 16% | 2 | Gloom | 50 | 0.54s | A spinning storm of silk and steel, six cuts around you. |
+| **Veil Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Veilsinger starter. A ward woven from the edge of the veil. |
 | **Vigil Ward** | Spirit | Ward | Spell | 10 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vigilant signature. Spirits stand guard for three seconds. |
 | **Voodoo Doll** | Spirit | Strike | Spell | 24 | 100% | 8% | 1 | Gloom | 233 | 0.99s | Pins in the doll, one at a time. |
 | **Warding Circle** | Spirit | Strike | Spell | 30 | 100% | 6% | 1 | Gloom | 290 | 1.08s | A circle of lanterns that frightens and then flares. |
 | **Watch Mend** | Spirit | Heal | Spell | 30 | 100% | 0% | 2 | Mend | 40 | 3.2s | Vigilant starter. The watch mends its own. |
 | **Whirling Veil** | Spirit | Strike | Melee | 46 | 94% | 16% | 2 | Gloom | 64 | 0.72s | Bladedancer signature. A spinning dance of silk and steel. |
 | **Wraith Claw** | Spirit | Strike | Melee | 44 | 94% | 16% | 2 | Gloom | 52 | 0.7s | Cold fingers that arrive before the hand. |
+| **Abyss Drain** | Void | Heal | Spell | 30 | 100% | 0% | 2 | Mend | 40 | 3.2s | Ruinmage starter. Drain the void into the body. Heals a chunk of health. |
 | **Abyss Rift** | Void | Channel | Spell | 74 | 86% | 14% | 0 | Gloom | 230 | 2.33s | Phasewalker signature. Tear a hole and let it stare. |
+| **Annihilate** | Void | Heavy | Spell | 88 | 78% | 22% | 0 | Expose | 153 | 2.6s | Ruinmage bonus. The biggest spell in any book. Needs a long wind-up. |
 | **Chain Hex** | Void | Strike | Spell | 40 | 92% | 16% | 1 | Spark | 210 | 1.23s | Hexes leap once. |
+| **Curse Drain** | Void | Channel | Spell | 20 | 96% | 8% | 1 | Gloom | 113 | 1.18s | Ruinmage bonus. A stream of cursed mana that gloom-stacks everything it touches. |
+| **Dark Ward** | Void | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Ruinmage starter. A ward woven from the dark between stars. |
 | **Event Horizon** | Void | Channel | Spell | 44 | 90% | 12% | 0 | Gloom | 117 | 1.77s | A small black hole that chews everything near it. |
 | **Feint** | Void | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Nightblade starter. Sell the feint. Feet and crits sharpen. |
 | **Hex Carousel** | Void | Strike | Ranged (long) | 42 | 90% | 16% | 1 | Spark | 275 | 0.94s | Hexes ride a wheel and hop once. |
@@ -472,7 +499,9 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Null Cleave** | Void | Heavy | Melee | 74 | 80% | 12% | 0 | Silence | 64 | 2.33s | A black cleaver that steals the next word from everyone near. |
 | **Opening Cut** | Void | Strike | Melee | 44 | 94% | 18% | 2 | Expose | 52 | 0.7s | Nightblade starter. The first honest cut after the feint. |
 | **Phase Cut** | Void | Blink | Spell | 22 | 96% | 16% | 3 | Gloom | 238 | 0.75s | Phasewalker starter. Arrive already cutting. |
+| **Rift Slip** | Void | Blink | Spell | 14 | 100% | 8% | 3 | Expose | 218 | 0.63s | Ruinmage starter. Slip through a micro-rift to safety. |
 | **Rift Ward** | Void | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Phasewalker starter. The hole swallows one hit. |
+| **Ruin Strike** | Void | Heavy | Spell | 72 | 82% | 16% | 0 | Expose | 255 | 2.29s | Ruinmage signature. A single massive void detonation. Reload is slow. |
 | **Shadow Dash** | Void | Dash | Melee | 12 | 100% | 12% | 3 | Gloom | 40 | 1.6s | Slip through the dark and leave dread behind. |
 | **Shadow Strike** | Void | Blink | Melee | 34 | 96% | 30% | 3 | Expose | 64 | 0.55s | Nightblade signature. Blink behind them and open the guard. |
 | **Summon Bell** | Void | Channel | Spell | 12 | 100% | 4% | 1 | — | 203 | 1.03s | A bell for things that should stay buried. |
@@ -483,6 +512,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Umbral Step** | Void | Blink | Melee | 30 | 96% | 26% | 3 | Gloom | 64 | 0.51s | Step through their shadow and stab twice on arrival. |
 | **Veil Interrupt** | Void | Strike | Ranged (volley) | 22 | 100% | 8% | 4 | Silence | 168 | 0.47s | Cut their verse. Yours is small on purpose. |
 | **Veil Step** | Void | Blink | Melee | 16 | 100% | 10% | 3 | — | 64 | 0.39s | A short blink and a nick. It slips if you spam it. |
+| **Void Crack** | Void | Strike | Spell | 42 | 90% | 12% | 1 | Expose | 235 | 1.26s | Ruinmage starter. A crack in the veil that exposes every foe it touches. |
 | **Void Hymn** | Void | Channel | Spell | 72 | 84% | 12% | 0 | Gloom | 135 | 2.29s | The long note. Your hands are busy. |
 | **Void Lantern** | Void | Strike | Ranged (volley) | 33 | 100% | 6% | 2 | Gloom | 169 | 0.76s | A light that eats light. |
 | **Void Prowl** | Void | Blink | Melee | 30 | 94% | 20% | 2 | Gloom | 130 | 0.58s | Blink between three foes and leave dread in each one. Full damage each time. |

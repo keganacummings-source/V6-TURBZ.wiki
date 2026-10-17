@@ -368,6 +368,51 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Starting verses | Blood Pact, Signed Cut, Debt Ring, Hex Ward, Pact Step, Hex Chain, Voodoo Doll |
 | Skill aptitudes | Catching ×2.5 |
 
+#### Arcanist
+
+*Melee is beneath them.* Every move is a spell. Mana regenerates faster than anyone. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Electric · Rime |
+| Role | Caster |
+| Buffs | +50% Arcana, +10% Haste, +8% Affinity |
+| Drawbacks | -20% Vitality, -18% Guard, -30% Might |
+| Passive | Arcane Font (R): for 12s all spell cooldowns drain to zero and mana costs drop by half. Landing a spell restores 15 mana. |
+| Signature verse | Arc Prism |
+| Starting verses | Arc Prism, Mana Veil, Ley Beam, Spell Pulse, Arc Blink, Overcharge, Mana Flood |
+| Skill aptitudes | Magic ×3 |
+
+#### Ruinmage
+
+*Casts things that should not be cast.* The single heaviest spell hits in the veil. One massive ruin every fight. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Void · Vesper |
+| Role | Caster |
+| Buffs | +38% Arcana, +10 crit Precision, +8% Affinity, Immune to Sleep |
+| Drawbacks | -25% Vitality, -20% Guard, -12% Agility, -30% Might |
+| Passive | Cataclysm (R): load every ounce of mana into one point under your mouse. The bigger the mana pool spent, the wider the blast. |
+| Signature verse | Ruin Strike |
+| Starting verses | Ruin Strike, Dark Ward, Void Crack, Abyss Drain, Rift Slip, Annihilate, Curse Drain |
+| Skill aptitudes | Magic ×2.8 |
+
+#### Veilsinger
+
+*One spell calls the next.* Each spell cast reduces the cooldown of the next. Grinds Magic.
+
+|  |  |
+| --- | --- |
+| Element / race | Spirit · Vesper |
+| Role | Caster |
+| Buffs | +30% Arcana, +24% Haste, +8% Affinity, +10% Recovery, Immune to Silence |
+| Drawbacks | -12% Vitality, -14% Guard, -30% Might |
+| Passive | Resonant Verse (R): for 10s landing any spell immediately readies your two longest-cooldown spells and amplifies their next hit by 40%. |
+| Signature verse | Veil Song |
+| Starting verses | Veil Song, Spirit Mend, Veil Ward, Harmony Strike, Ghost Step, Crescendo, Echo Pulse |
+| Skill aptitudes | Magic ×2.6 |
+
 ### Supports
 
 #### Spirit Caller
