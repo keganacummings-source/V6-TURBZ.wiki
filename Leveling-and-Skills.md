@@ -155,6 +155,11 @@ Spend perks in **Skills** (**K**, Account perks tab). Perks are permanent copies
 | **Ghost Mentor** | +2% XP for your ghosts (out with you, tagged, or hunting alone) | 40 |
 | **Spirit Resonance** | +1% strength for every ghost ability (each ability's cap still holds) | 20 |
 | **Wide Arc** | +1% damage from splash, nova, chain and boomerang hits | 20 |
+| **Mana Well** | +1% maximum mana | 24 |
+| **Stamina Well** | +1% maximum stamina | 24 |
+| **Mana Flow** | 1% faster mana recovery | 20 |
+| **Stamina Flow** | +1% faster stamina recovery | 20 |
+| **Body Tide** | +1% health, which also lifts mana and stamina | 16 |
 
 ### Under the hood
 

@@ -130,10 +130,16 @@ Bonuses from many ghosts **stack up to each ability's cap**. A timed ability sev
 | **Thorn Veil** | Passive | 4.2 | 30 | — | +X Thorns: foes that hit you take some back. |
 | **Kindred Bond** | Passive | 6.4 | 50 | — | +X% damage from every ghost fighting beside you. |
 | **Ember Touch** | Passive | 3.2 | 20 | — | X% chance your hits set the foe burning. |
+| **Mana Font** | Passive | 6.4 | 40 | — | +X% maximum mana. |
+| **Steady Breath** | Passive | 6.4 | 40 | — | +X% maximum stamina. |
+| **Font Tide** | Passive | 5.3 | 35 | — | Mana recovers +X% faster. |
+| **Second Lung** | Passive | 5.3 | 35 | — | Stamina recovers +X% faster. |
+| **Shared Body** | Passive | 4.2 | 24 | — | +X% health. Mana and stamina rise with it. |
 | **Spirit Guard** | Timed | 1 hit | 1 | 60s | Blocks one hit completely, once every Ns. |
 | **Soul Bomb** | Timed | 22 dmg (+3.5/level) | 2× best | 16s | In a fight, throws a soul bomb every Ns: X damage to every foe in the blast. |
 | **Soul Mend** | Timed | 2.7% health | 12 | 12s | Heals you for X% of your health every Ns. |
 | **Second Wind** | Timed | 19.1% health | 50 | 150s | When a hit drops you under 25% health, heals X% of your health. Once every Ns. |
+| **Well Gift** | Timed | 19.1% health | 40 | 22s | Refills X% of your mana and {v}% of your stamina every Ns. |
 | **Shiny Charm** ✦ | Passive | 15.9 | 100 | — | +X% shiny odds on every ghost you find. |
 | **Radiant Surge** ✦ | Timed | 29 dmg (+4.5/level) | 2× best | 40s | In a fight, bursts with light every Ns: X damage to every foe near you and a small heal. |
 
