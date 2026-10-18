@@ -635,7 +635,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Support |
 | Buffs | +10% Arcana, +10% Recovery, +5% Affinity |
 | Drawbacks | — |
-| Passive | Tearstorm (R): a weeping storm follows her for 12s, soaking and cutting foes and mending her for each one it hits. Fully custom: choose her element, role, fight style and stat lean, then pick 4 perks from every new and legacy perk. |
+| Passive | Tearstorm (R): a weeping storm follows her for 12s, soaking and cutting foes and mending her for each one it hits. Fully custom: choose her element, role, fight style and stat lean, then pick any 4 perks from the full pool. |
 | Signature verse | Tear Lance |
 | Starting verses | Tear Lance, Sob Wave, Sorrow Mend, Puddle Step, Monsoon, Weeping Blade, Heartbreak |
 | Skill aptitudes | Social ×2 |
