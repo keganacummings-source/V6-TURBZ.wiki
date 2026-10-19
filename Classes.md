@@ -396,7 +396,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -12% Vitality, -14% Guard, -30% Might |
 | Passive | Tidal Surge (R): a wave explodes outward from your feet for 10s, knocking back and soaking every foe it crosses. Each crossing deals damage. |
 | Signature verse | Tide Crash |
-| Starting verses | Tide Crash, Brine Ward, Deluge, Tidal Mend, Current Step, Maelstrom Ring, Undertow Surge |
+| Starting verses | Tide Crash, Salt Ward, Deluge, Tidal Mend, Current Step, Maelstrom Ring, Undertow Surge |
 | Skill aptitudes | Magic ×2.7 |
 
 #### Stonecaller
@@ -471,7 +471,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -12% Vitality, -30% Recovery, -14% Guard, -30% Might |
 | Passive | Grave Hunger (R): for 10s every active curse on any foe siphons 6% of their max health per second and returns half to you. |
 | Signature verse | Grave Curse |
-| Starting verses | Grave Curse, Grave Ward, Death Pulse, Grave Mend, Shadow Step, Death Storm, Curse Cascade |
+| Starting verses | Grave Curse, Crypt Ward, Death Pulse, Grave Mend, Shadow Step, Death Storm, Curse Cascade |
 | Skill aptitudes | Magic ×2.8 |
 
 #### Arcanist
@@ -516,7 +516,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Drawbacks | -12% Vitality, -14% Guard, -30% Might |
 | Passive | Resonant Verse (R): for 10s landing any spell immediately readies your two longest-cooldown spells and amplifies their next hit by 40%. |
 | Signature verse | Veil Song |
-| Starting verses | Veil Song, Spirit Mend, Veil Ward, Harmony Strike, Ghost Step, Crescendo, Echo Pulse |
+| Starting verses | Veil Song, Spirit Mend, Veil Ward, Harmony Strike, Ghost Step, Final Crescendo, Echo Pulse |
 | Skill aptitudes | Magic ×2.6 |
 
 ### Supports

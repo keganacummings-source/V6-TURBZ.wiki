@@ -4,7 +4,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
-*929 terms.*
+*932 terms.*
 
 ## A
 
@@ -619,8 +619,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Brine Ward
 
 - Water verse (ward, spell). Power 0, 100% accuracy, Shell. Wellspring starter. Salt on the skin. The next blow is smaller. — [Verses › All verses](Verses#all-verses)
-- Water verse (ward, spell). Power 0, 100% accuracy, Shell. Tidewitch starter. A ward of salt water that hardens the body. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Tidewitch](Classes#tidewitch), [Wellspring](Classes#wellspring)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Brine%20Ward%22&type=wikis)
 
 ### Brine Widow
@@ -699,7 +698,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - NPC: Tide shrine. — [World and Regions › NPCs](World-and-Regions#npcs)
 - *Also written:* Brine
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Tidewitch](Classes#tidewitch), [Wellspring](Classes#wellspring)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Tide sets](Sets#tide-sets)) · [Verses](Verses) ([All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Wellspring](Classes#wellspring)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Tide sets](Sets#tide-sets)) · [Verses](Verses) ([All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *NPC* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Cantor%20Brine%22&type=wikis)
 
 ### Captain Vey
@@ -999,7 +998,6 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Crescendo
 
 - Air verse (strike, spell). Power 26, 100% accuracy, Gloom. Each note louder than the last, four in all. — [Verses › All verses](Verses#all-verses)
-- Spirit verse (heavy, spell). Power 64, 86% accuracy, Expose. Veilsinger bonus. The final note — a wave that slams every foe on screen. — [Verses › All verses](Verses#all-verses)
 - *Mentioned in:* [Classes](Classes) ([Veilsinger](Classes#veilsinger), [Songweaver](Classes#songweaver)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Crescendo%22&type=wikis)
 
@@ -1087,6 +1085,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Earth verse (strike, ranged). Power 28, 95% accuracy, Sleep. Dust that makes eyelids heavy. — [Verses › All verses](Verses#all-verses)
 - *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Crypt%20Spore%22&type=wikis)
+
+### Crypt Ward
+
+- Ghoul verse (ward, spell). Power 0, 100% accuracy, Shell. Gravemage starter. A shield woven from the boundary between living and dead. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Classes](Classes) ([Gravemage](Classes#gravemage)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Crypt%20Ward%22&type=wikis)
 
 ### Crystal March
 
@@ -1610,6 +1614,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Vesper armor set (Solar Nova aura). One chapel sun. It fears itself. — [Sets › Vesper sets](Sets#vesper-sets)
 - *Mentioned in:* [Sets](Sets) ([Vesper sets](Sets#vesper-sets))
 - *Set* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Final%20Bell%22&type=wikis)
+
+### Final Crescendo
+
+- Spirit verse (heavy, spell). Power 64, 86% accuracy, Expose. Veilsinger bonus. The final note — a wave that slams every foe on screen. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Classes](Classes) ([Veilsinger](Classes#veilsinger)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Final%20Crescendo%22&type=wikis)
 
 ### Fine
 
@@ -2157,8 +2167,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Grave Ward
 
 - Spirit verse (ward, spell). Power 0, 100% accuracy, Shell. Spirit Caller starter. The dead stand between you and the blow. — [Verses › All verses](Verses#all-verses)
-- Ghoul verse (ward, spell). Power 0, 100% accuracy, Shell. Gravemage starter. A shield woven from the boundary between living and dead. — [Verses › All verses](Verses#all-verses)
-- *Mentioned in:* [Classes](Classes) ([Gravemage](Classes#gravemage), [Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Grave%20Ward%22&type=wikis)
 
 ### Grave Whisper
@@ -4063,6 +4072,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Story quest from Holt. Bring 2 Cleanse Salt to Quartermaster Holt (Turn in salt). — [Quests › Story quests](Quests#story-quests)
 - *Mentioned in:* [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Quests](Quests) ([Story quests](Quests#story-quests)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *Quest* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Salt%20Run%22&type=wikis)
+
+### Salt Ward
+
+- Water verse (ward, spell). Power 0, 100% accuracy, Shell. Tidewitch starter. A ward of salt water that hardens the body. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Classes](Classes) ([Tidewitch](Classes#tidewitch)) · [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Salt%20Ward%22&type=wikis)
 
 ### Sanctuary
 

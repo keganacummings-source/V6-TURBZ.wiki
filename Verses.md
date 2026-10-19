@@ -151,7 +151,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Ruin Strike** | Void | Heavy | Meteor | 72 | Expose | splash 80px at 70% | Ruinmage signature. A single massive void detonation. Reload is slow. |
 | **Annihilate** | Void | Heavy | Meteor | 88 | Expose | splash 110px at 60% | Ruinmage bonus. The biggest spell in any book. Needs a long wind-up. |
 | **Veil Song** | Spirit | Strike | Orbit | 46 | Expose | chains to 3 more within 130px, 78% per jump | Veilsinger signature. A resonant note that bounces between nearby foes. |
-| **Crescendo** | Spirit | Heavy | Wave | 64 | Expose | hits every foe within 160px of you (85%); returns for a 45% second cut | Veilsinger bonus. The final note — a wave that slams every foe on screen. |
+| **Final Crescendo** | Spirit | Heavy | Wave | 64 | Expose | hits every foe within 160px of you (85%); returns for a 45% second cut | Veilsinger bonus. The final note — a wave that slams every foe on screen. |
 | **Echo Pulse** | Spirit | Strike | Bloom | 26 | Expose | returns for a 70% second cut | Veilsinger bonus. An echo of the last spell you cast, rebounding back. |
 | **Ember Blast** | Fire | Strike | Meteor | 54 | Burn | splash 64px at 60% | Embermage signature. A concentrated fireball that ignites on impact and lingers. |
 | **Ash Pulse** | Fire | Strike | Bloom | 28 | Burn | hits every foe within 84px of you (85%) | Embermage starter. A ring of hot ash pulses outward. |
@@ -344,6 +344,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Bone Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Dreadknight starter. Ribs lock across the next hit. |
 | **Carrion Rend** | Ghoul | Strike | Melee | 40 | 94% | 20% | 2 | Leech | 48 | 0.67s | Claws that remember the last meal. |
 | **Crimson Drain** | Ghoul | Strike | Spell | 48 | 94% | 10% | 1 | Leech | 170 | 1.35s | Nightlord signature. Pull their blood across the air. |
+| **Crypt Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Gravemage starter. A shield woven from the boundary between living and dead. |
 | **Curse Cascade** | Ghoul | Channel | Spell | 22 | 96% | 8% | 1 | Gloom | 155 | 1.21s | Gravemage bonus. Curses cascade — each hit jumps to a new target. |
 | **Death Knell** | Ghoul | Strike | Melee | 50 | 90% | 10% | 1 | Leech | 58 | 0.82s | The greatsword rings twice and the dead answer. |
 | **Death Pulse** | Ghoul | Strike | Spell | 36 | 92% | 10% | 1 | Gloom | 88 | 1.17s | Gravemage starter. A pulse of death energy radiates outward. |
@@ -358,7 +359,6 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Grave Mend** | Ghoul | Heal | Spell | 32 | 100% | 0% | 2 | Mend | 40 | 3.2s | Gravemage starter. Drain a little life from the dark between worlds. |
 | **Grave Pounce** | Ghoul | Lunge | Melee | 22 | 88% | 16% | 2 | Leech | 64 | 0.51s | In, bite, out. The bite is a sip. |
 | **Grave Surge** | Ghoul | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Dreadknight starter. The hunger hurries the body. |
-| **Grave Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Gravemage starter. A shield woven from the boundary between living and dead. |
 | **Hemorrhage** | Ghoul | Channel | Spell | 58 | 88% | 10% | 0 | Leech | 88 | 2.03s | Open every vein close by. |
 | **Hunger Step** | Ghoul | Lunge | Melee | 28 | 92% | 14% | 2 | Leech | 64 | 0.56s | Dreadknight starter. Step in and take a mouthful. |
 | **Marrow Cleave** | Ghoul | Heavy | Melee | 72 | 84% | 12% | 0 | Leech | 62 | 2.29s | A slow cleave that drinks from everyone it touches. |
@@ -498,10 +498,10 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Bell Step** | Spirit | Blink | Spell | 12 | 100% | 8% | 3 | — | 239 | 0.6s | Spirit Caller starter. A bell, and you are somewhere else. |
 | **Blood Pact** | Spirit | Channel | Spell | 60 | 88% | 12% | 0 | Leech | 190 | 2.07s | Hexbinder signature. A signed curse that pays you back. |
 | **Choir Pull** | Spirit | Strike | Spell | 36 | 94% | 8% | 1 | Leech | 241 | 1.17s | Spirit Caller starter. The choir takes a sip and hands it back. |
-| **Crescendo** | Spirit | Heavy | Spell | 64 | 86% | 18% | 0 | Expose | 160 | 2.14s | Veilsinger bonus. The final note — a wave that slams every foe on screen. |
 | **Debt Ring** | Spirit | Strike | Spell | 26 | 100% | 8% | 1 | Gloom | 247 | 1.02s | Hexbinder starter. Everyone near you owes a little life. |
 | **Echo Pulse** | Spirit | Strike | Spell | 26 | 98% | 8% | 1 | Expose | 222 | 1.02s | Veilsinger bonus. An echo of the last spell you cast, rebounding back. |
 | **Fear Step** | Spirit | Blink | Spell | 14 | 100% | 8% | 3 | Gloom | 193 | 0.63s | Vigilant starter. Step out of sight and leave them afraid. |
+| **Final Crescendo** | Spirit | Heavy | Spell | 64 | 86% | 18% | 0 | Expose | 160 | 2.14s | Veilsinger bonus. The final note — a wave that slams every foe on screen. |
 | **Ghost Step** | Spirit | Blink | Spell | 10 | 100% | 6% | 3 | Expose | 248 | 0.57s | Veilsinger starter. Step along a veil-thread to a new spot. |
 | **Grave Circle** | Spirit | Strike | Melee | 50 | 88% | 38% | 0 | Gloom | 64 | 0.88s | Walk a slow ring around them. An unbroken orbit seals the curse and crits. |
 | **Grave Nova** | Spirit | Strike | Spell | 34 | 100% | 6% | 2 | Gloom | 90 | 1.04s | A ring of grave-chill rolls out and hits every foe around you. |
@@ -588,7 +588,6 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Brine Cloak** | Water | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Salt on the shoulders. The next blow is smaller. |
 | **Brine Lash** | Water | Strike | Melee | 52 | 86% | 14% | 0 | Soak | 58 | 0.9s | Salt that bites twice in memory. |
 | **Brine Ward** | Water | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Wellspring starter. Salt on the skin. The next blow is smaller. |
-| **Brine Ward** | Water | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Tidewitch starter. A ward of salt water that hardens the body. |
 | **Broadside** | Water | Strike | Ranged (long) | 40 | 88% | 12% | 0 | Soak | 273 | 0.99s | A pistol volley and a cutlass slash in one motion. |
 | **Current Step** | Water | Blink | Spell | 12 | 100% | 6% | 3 | Soak | 196 | 0.6s | Tidewitch starter. Ride a current to a new position. |
 | **Cutlass Flurry** | Water | Strike | Melee | 50 | 94% | 16% | 2 | Soak | 48 | 0.76s | Corsair signature. Three salted cuts. |
@@ -607,6 +606,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Salt Cathedral** | Water | Heal | Spell | 18 | 100% | 0% | 2 | Mend | 40 | 3.2s | A chapel of brine knits you. |
 | **Salt Gash** | Water | Strike | Melee | 42 | 94% | 18% | 1 | Soak | 52 | 0.75s | A salted cut that never quite closes. |
 | **Salt Roll** | Water | Roll | Melee | 10 | 100% | 10% | 3 | Soak | 64 | 2.6s | Corsair starter. Roll under the swing, soaking as you go. |
+| **Salt Ward** | Water | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Tidewitch starter. A ward of salt water that hardens the body. |
 | **Sip Vein** | Water | Strike | Ranged (volley) | 36 | 95% | 8% | 1 | Leech | 165 | 0.87s | Drinks a little life back. |
 | **Sob Wave** | Water | Strike | Spell | 30 | 100% | 6% | 1 | Soak | 90 | 1.08s | One sob, and a wave rolls out around her. |
 | **Sorrow Mend** | Water | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Crying it out. It helps. |
