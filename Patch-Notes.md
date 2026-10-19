@@ -1,5 +1,43 @@
 # Patch Notes
 
+## Menus: Camp, Build, Gear and Character sheet
+
+- **Camp menu (H)** now has tabs:
+  - **Needs:** meters, eat, drink, sleep, gathering and your materials.
+  - **Camp:** campfire, Pack up camp, build mode, followers, the Storage Chest, and a count of every wall, floor, door, bed, Ghost Box and chest in your camp.
+  - **Build:** every piece, grouped, with its cost and hotkey.
+  - **Cooking:** search, filters for Can make and Missing items, sorting, how many you can make, and **Make ×N**.
+  - A status bar shows night, camp, safe zone and warnings.
+- **Build mode (F)** has a toolbar along the bottom: pieces in Walls, Floors, Doors and Furniture with hotkeys **1–8**, a **Remove** tool (**X**), and a line that says what clicking the tile under your cursor will do, or why it can't.
+- **Gear (I):**
+  - **Upgrades only** filter and **Wear all upgrades**, with ▲ on any worn slot that has an upgrade in your bag.
+  - **Group by** slot, quality, set, element or use, and a **List** view.
+  - A **compare table** against what you wear, stat by stat and enchant by enchant.
+  - Worn totals (score, damage, armor, average level, enchants) and **Clear filters**.
+- **Character sheet (C):**
+  - Your numbers are grouped into Offense, Defense and Utility. Click one to see where it comes from.
+  - Real numbers has search and Expand or Collapse all.
+  - Bonuses, Skills and Verses can be searched and sorted, including verses by damage per second.
+  - Gear is coloured by quality, with a button to open the Gear menu.
+- Each menu remembers the tab and view you last used.
+- **Fix:** the Publish Wiki job failed on every update. The wiki builds again.
+
+## V.3 UGONCRY — TURBZ is the main game, persistent camps, board reset
+
+- **TURBZ is the main game.** It is the big tile at the top of the menu, marked **MAIN GAME**. The menu is now titled **V.3 UGONCRY**.
+- **Leaderboards reset.** Season 3: every board (Hunt, Hardcore and TURBZ) starts empty for V.3.
+- **Your TURBZ camp is permanent.** You keep one camp, and only out on the wild. Dying, or the new **Pack up camp** button in the Camp menu (H), folds the campfire and every wall, floor, door, bed, the Ghost Box and the Storage Chest into one bundle. Lighting a campfire anywhere drops it back with the exact same layout. Chest items and boxed ghosts stay inside.
+- **Fixes:** dying again before you relit a fire used to delete your packed camp. A camp with only a chest or Ghost Box never came back. A camp still standing when you started a new run (without dying) was lost. All three now keep the camp.
+- **No more click-to-pick-up campfires.** Clicking the fire in build mode no longer lifts it (it only lays a floor under it). Use **Pack up camp** (TURBZ) or **Pick up campfire** (Hardcore) instead.
+
+## Dungeon layouts and TURBZ witches
+
+- **Four dungeon layouts.** Rifts, the Tiny Crypt and the Ash Kiln now roll a layout each day: classic **Halls**, **Isles** (islands in water or lava joined by causeways, each isle with its own tribe of foes), a two-storey **Manor** (rooms, doors, stairs) and a **Portal maze** (sealed chambers linked only by portal pads, each a different plane). See [Bosses and Dungeons](Bosses-and-Dungeons).
+- **Way home.** Isles, manors and portal mazes put an EXIT sigil in the guardian's room. Pads glow and are labelled; autoplay and click-to-walk path through them.
+- **TURBZ witches bring their own ghosts.** One ghost, a second from level 20, a third from 40 (Crying Ladies bring one more, up to three). Ghosts follow their witch, flank you from the other side, heal and ward her, fight whatever she is fighting, and fade when she falls. She calls a fresh one about 40 s after one is destroyed.
+- **TURBZ witches fight smarter.** They re-read the fight five times a second, circle and weave instead of walking straight at you, back off when a caster is crowded, **dash sideways** when you wind up a heavy cast or lunge (a real dodge: hits during the dash miss), roll a dodge chance against incoming hits, **lead their shots** to where you are running (one in four is fired straight), and chain spells about twice as fast.
+- **Fix:** the overgrown-brick wall art pointed at files that were never shipped, so Sunken dungeons and some town houses drew blank walls.
+
 ## V7 — Cleanup, original Crying Girl sprite, visible set bonuses
 
 - **No more "legacy" content.** Every V6 update is now base behaviour. The old `legacy_*` perks are promoted into the main perk pool as "`<ClassName>'s Signature`" and listed alongside new perks (no separate tab). Old saves that stored `legacy_<classId>` are remapped automatically.
