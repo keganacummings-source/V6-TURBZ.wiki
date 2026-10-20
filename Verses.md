@@ -5,7 +5,7 @@
 ## In short
 
 - You start with your class's verses. Each level gives **3 skill points**: open **Verses** (**V**) to unlock more or rank up the ones you have.
-- **Ranks** start at 1. Ranks 1–5 each add **+15%** to damage, heals and shields (rank 5 = ×1.6). Ranks past 5 keep stacking at **+8%** each. There is no rank cap.
+- **Ranks** start at 1. Ranks 1–5 each add **+15%** to damage, heals and shields (rank 5 = ×1.6). Past rank 5 each rank adds less, bending toward **×3** at the top rank, **60** (rank 10 ≈ ×1.9, rank 20 ≈ ×2.3, rank 40 ≈ ×2.75). Points spent past rank 60 on an older save are refunded.
 - Equip up to **9** verses. Only equipped verses are used, by you and by auto-battle.
 - Every verse has an **element**, a **tactic** (how it plays), a **form** (melee, ranged or spell), a **reach** and a **base cooldown**.
 - Tapping an equipped verse on the bar opens **Upgrade**, **Move**, **Unequip** and **Cancel**. Drag slots to reorder them; Move + tap another slot swaps the two.
@@ -200,6 +200,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Gust Blink** | Air | Blink | Spell | 14 | 100% | 8% | 3 | — | 125 | 0.63s | Stormwitch starter. A burst of wind propels her to a new spot. |
 | **Gust Roll** | Air | Roll | Melee | 8 | 100% | 10% | 3 | — | 64 | 2.6s | Outrider starter. The wind rolls you out of the blow. |
 | **Hop Dash** | Air | Dash | Melee | 10 | 100% | 14% | 3 | — | 40 | 1.6s | Moonhopper starter. Another hop. They still haven't pinned you. |
+| **Hunter's Mark** | Air | Strike | Ranged (fast) | 0 | 100% | 0% | 2 | — | 179 | 0.39s | Marks every foe around the witch: Exposed for six seconds. |
 | **Hunter's Trap** | Air | Strike | Ranged (fast) | 36 | 96% | 10% | 1 | Root | 175 | 0.87s | A snare arrow that pins the target and everyone beside it. |
 | **Jetstream** | Air | Dash | Melee | 26 | 100% | 12% | 3 | — | 40 | 1.6s | Ride the jetstream and cut a line through the pack. |
 | **Lullaby** | Air | Strike | Spell | 20 | 96% | 0% | 1 | Sleep | 96 | 0.93s | A soft tune that puts a whole ring to sleep. |
@@ -286,6 +287,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Storm Wail** | Electric | Strike | Spell | 50 | 86% | 8% | 1 | Spark | 240 | 1.38s | The sky answers back. |
 | **Storm Ward** | Electric | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Spellweaver starter. A cage of sparks around you. |
 | **Thunder Glyph** | Electric | Channel | Spell | 62 | 86% | 10% | 0 | Spark | 174 | 2.11s | Draw a glyph and let it strike four times. |
+| **Time Wisp** | Electric | Strike | Ranged (volley) | 0 | 100% | 0% | 3 | — | 175 | 0.31s | Winds the witch's verses forward: every cooldown 1.5 s shorter. |
 | **Weaver Lash** | Electric | Strike | Spell | 46 | 92% | 14% | 1 | Spark | 279 | 1.32s | Spellweaver starter. A lash that jumps to one more foe. |
 | **Ash Blink** | Fire | Blink | Spell | 14 | 100% | 8% | 3 | Burn | 185 | 0.63s | Channeler starter. Leave as ash and arrive as fire. |
 | **Ash Counter** | Fire | Strike | Ranged (fast) | 28 | 94% | 14% | 2 | Burn | 185 | 0.7s | A cinder flicked back. Small, mean, unreliable. |
@@ -335,6 +337,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Skullsplitter** | Fire | Heavy | Melee | 88 | 78% | 18% | 0 | Expose | 60 | 2.6s | Raise the axe high and bring it down through the guard. |
 | **Solar Guillotine** | Fire | Heavy | Melee | 70 | 76% | 18% | 0 | Burn | 52 | 2.26s | One bright cut. The windup is honest. |
 | **Starfall** | Fire | Channel | Spell | 64 | 84% | 10% | 0 | Burn | 175 | 2.14s | Pull a burning star down on them. Everything close burns too. |
+| **War Chant** | Fire | Strike | Ranged (fast) | 0 | 100% | 0% | 2 | — | 190 | 0.39s | A battle hymn: 15% more damage and sharper crits for six seconds. |
 | **Backbite** | Ghoul | Blink | Melee | 18 | 96% | 18% | 2 | Leech | 64 | 0.47s | A sip from the spine. Not a feast. |
 | **Bat Swarm** | Ghoul | Blink | Melee | 18 | 96% | 12% | 3 | Leech | 64 | 0.41s | Burst into bats and reform beside them. |
 | **Bat Swarm** | Ghoul | Strike | Spell | 22 | 100% | 8% | 1 | Leech | 290 | 0.96s | A swarm that bites five times and returns the blood. |
@@ -352,6 +355,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Deep Thirst** | Ghoul | Channel | Spell | 62 | 84% | 10% | 0 | Leech | 114 | 2.11s | Nightlord starter. Hold the thirst until it is a river. |
 | **Double Rake** | Ghoul | Strike | Melee | 36 | 98% | 12% | 2 | Leech | 44 | 0.63s | Two drags of the claws. The second follows a heartbeat later. |
 | **Drink** | Ghoul | Strike | Spell | 42 | 92% | 12% | 1 | Leech | 181 | 1.26s | Nightlord starter. A short drink across the air. |
+| **Ghost Pact** | Ghoul | Strike | Ranged (fast) | 0 | 100% | 0% | 2 | — | 196 | 0.39s | For six seconds the witch's hits drink a tenth of what they deal. |
 | **Ghoul Gift** | Ghoul | Heal | Spell | 16 | 100% | 0% | 1 | Mend | 40 | 3.2s | A sip of stolen life, offered back. |
 | **Ghoul Maw** | Ghoul | Strike | Melee | 48 | 90% | 16% | 1 | Leech | 44 | 0.8s | Teeth first, manners never. |
 | **Grave Curse** | Ghoul | Strike | Spell | 48 | 90% | 12% | 1 | Gloom | 264 | 1.35s | Gravemage signature. A death curse that eats health over ten seconds. |
@@ -380,6 +384,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Glacial Burst** | Ice | Heavy | Spell | 72 | 82% | 20% | 0 | — | 167 | 2.29s | Frostweaver bonus. A glacial spike erupts, shattering into shards on impact. |
 | **Glacier Charge** | Ice | Lunge | Melee | 40 | 92% | 14% | 1 | Root | 64 | 0.73s | Vanguard signature. Charge in and freeze their feet. |
 | **Glass Parry** | Ice | Strike | Ranged (fast) | 22 | 100% | 20% | 3 | Expose | 173 | 0.55s | A cold answer. Fail and the glass is yours. |
+| **Grave Chill** | Ice | Strike | Ranged (fast) | 0 | 100% | 0% | 2 | — | 179 | 0.39s | A cold that clings: every foe around the witch is Soaked for four seconds. |
 | **Hail Barrage** | Ice | Strike | Ranged (fast) | 40 | 90% | 8% | 1 | Sleep | 203 | 0.91s | Hail pours onto them and everything beside them. |
 | **Ice Blink** | Ice | Blink | Spell | 12 | 100% | 8% | 3 | — | 213 | 0.6s | Frostweaver starter. Crystallise and reform at a new point. |
 | **Ice Breath** | Ice | Heal | Spell | 24 | 100% | 0% | 2 | Mend | 40 | 3.2s | Vanguard starter. Cold air knits what the line broke. |
@@ -431,6 +436,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Lantern Rain** | Light | Strike | Ranged (volley) | 36 | 100% | 8% | 1 | Expose | 153 | 0.87s | Votives fall in a line. |
 | **Lantern Vault** | Light | Blink | Melee | 14 | 100% | 8% | 3 | — | 64 | 0.37s | Leap the blow and tap them with the lantern. |
 | **Lantern Ward** | Light | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Beacon starter. The lantern takes the blow. |
+| **Last Light** | Light | Strike | Ranged (volley) | 0 | 100% | 0% | 3 | — | 135 | 0.31s | For twenty seconds, a killing blow leaves the witch standing at a quarter health instead. Once. |
 | **Levy** | Light | Strike | Spell | 44 | 90% | 10% | 1 | Expose | 166 | 1.29s | Sovereign starter. The crown collects, in light. |
 | **Light Mend** | Light | Heal | Spell | 36 | 100% | 0% | 2 | Mend | 40 | 3.2s | Radiant starter. The light heals cleanly. No side effects. |
 | **Light Ward** | Light | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Radiant starter. A ward of pure light that blinds the next attacker. |
@@ -533,6 +539,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Spirit Mend** | Spirit | Heal | Spell | 32 | 100% | 0% | 2 | Mend | 40 | 3.2s | Veilsinger starter. A soft spirit hymn that mends in time with the song. |
 | **Step Cut** | Spirit | Strike | Melee | 34 | 98% | 16% | 3 | — | 52 | 0.55s | Bladedancer starter. The cut is the step. |
 | **Tempo** | Spirit | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Bladedancer starter. The tempo lifts. Verses come back hungry. |
+| **Veil Bulwark** | Spirit | Strike | Ranged (fast) | 0 | 100% | 0% | 3 | — | 222 | 0.31s | The veil thickens: the witch takes a quarter less damage for six seconds. |
 | **Veil Rend** | Spirit | Strike | Melee | 52 | 88% | 22% | 1 | Gloom | 56 | 0.84s | Tears the veil, and whoever stands behind it. |
 | **Veil Song** | Spirit | Strike | Spell | 46 | 94% | 12% | 1 | Expose | 284 | 1.32s | Veilsinger signature. A resonant note that bounces between nearby foes. |
 | **Veil Storm** | Spirit | Strike | Melee | 26 | 98% | 16% | 2 | Gloom | 50 | 0.54s | A spinning storm of silk and steel, six cuts around you. |
@@ -542,6 +549,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Warding Circle** | Spirit | Strike | Spell | 30 | 100% | 6% | 1 | Gloom | 290 | 1.08s | A circle of lanterns that frightens and then flares. |
 | **Watch Mend** | Spirit | Heal | Spell | 30 | 100% | 0% | 2 | Mend | 40 | 3.2s | Vigilant starter. The watch mends its own. |
 | **Whirling Veil** | Spirit | Strike | Melee | 46 | 94% | 16% | 2 | Gloom | 64 | 0.72s | Bladedancer signature. A spinning dance of silk and steel. |
+| **Wisp Bloom** | Spirit | Strike | Ranged (fast) | 0 | 100% | 0% | 2 | — | 225 | 0.39s | Little lights settle on the witch and mend her over five seconds. |
 | **Wraith Claw** | Spirit | Strike | Melee | 44 | 94% | 16% | 2 | Gloom | 52 | 0.7s | Cold fingers that arrive before the hand. |
 | **Abyss Drain** | Void | Heal | Spell | 30 | 100% | 0% | 2 | Mend | 40 | 3.2s | Ruinmage starter. Drain the void into the body. Heals a chunk of health. |
 | **Abyss Rift** | Void | Channel | Spell | 74 | 86% | 14% | 0 | Gloom | 230 | 2.33s | Phasewalker signature. Tear a hole and let it stare. |
@@ -565,6 +573,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Ruin Strike** | Void | Heavy | Spell | 72 | 82% | 16% | 0 | Expose | 255 | 2.29s | Ruinmage signature. A single massive void detonation. Reload is slow. |
 | **Shadow Dash** | Void | Dash | Melee | 12 | 100% | 12% | 3 | Gloom | 40 | 1.6s | Slip through the dark and leave dread behind. |
 | **Shadow Strike** | Void | Blink | Melee | 34 | 96% | 30% | 3 | Expose | 64 | 0.55s | Nightblade signature. Blink behind them and open the guard. |
+| **Soul Tether** | Void | Strike | Ranged (long) | 0 | 100% | 0% | 3 | — | 290 | 0.31s | The ghost shoulders a third of every blow the witch takes for six seconds. |
 | **Summon Bell** | Void | Channel | Spell | 12 | 100% | 4% | 1 | — | 203 | 1.03s | A bell for things that should stay buried. |
 | **The Stare** | Void | Strike | Spell | 44 | 90% | 12% | 1 | Gloom | 209 | 1.29s | Phasewalker starter. Let the rift look at them. |
 | **Thousand Cuts** | Void | Strike | Melee | 22 | 98% | 30% | 2 | Expose | 44 | 0.51s | Five cuts so fast they land as one. |
@@ -627,6 +636,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 | **Undertow Surge** | Water | Heavy | Spell | 62 | 86% | 16% | 0 | Soak | 258 | 2.11s | Tidewitch bonus. A massive undertow pulls all nearby foes into the blast. |
 | **Urn Shell** | Water | Ward | Spell | 18 | 100% | 0% | 2 | Shell | 40 | 5.5s | A wet ward. |
 | **Weeping Blade** | Water | Strike | Melee | 26 | 98% | 16% | 2 | Soak | 52 | 0.54s | A blade of tears: three quick cuts, then she weeps again. |
+| **Wellspring** | Water | Strike | Ranged (volley) | 0 | 100% | 0% | 2 | — | 156 | 0.39s | Pours mana and breath back into the witch. |
 | **Whirlpool** | Water | Strike | Spell | 28 | 100% | 6% | 1 | Soak | 70 | 1.05s | A whirlpool that keeps pulling, hit after hit. |
 
 ## Verse ranks
@@ -634,7 +644,7 @@ The verse's card in the Loadout shows the exact area numbers. Ghosts that know t
 The Loadout and Library show each verse's live power (or heal/ward amount) at its current rank, the rank multiplier, and what the next rank gives. Ranking up shows the new value.
 
 - Ranks 1–5: ×1.15 per rank (rank 5 = ×1.6 total).
-- Ranks past 5: +8% each, no cap.
+- Ranks past 5: diminishing, toward ×3 at rank 60 (the top rank).
 
 ## Under the hood
 
