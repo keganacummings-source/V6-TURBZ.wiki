@@ -152,7 +152,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Arcanist
 
 - Electric Caster class. Melee is beneath them. — [Classes › Arcanist](Classes#arcanist)
-- *Mentioned in:* [Classes](Classes) ([Arcanist](Classes#arcanist)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Arcanist](Classes#arcanist)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Arcanist%22&type=wikis)
 
 ### Area
@@ -670,7 +670,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - You lose 5% of max health per second for 15 s. — [Status Effects › All effects](Status-Effects#all-effects)
 - *Also written:* burning
-- *Mentioned in:* [Classes](Classes) ([Ronin](Classes#ronin), [Channeler](Classes#channeler), [Embermage](Classes#embermage)) · [Combat Overview](Combat-Overview) ([Where to go next](Combat-Overview#where-to-go-next)) · [Death and Account](Death-and-Account) ([Second Chance](Death-and-Account#second-chance)) · [Defense and Evasion](Defense-and-Evasion) ([Last-ditch saves](Defense-and-Evasion#last-ditch-saves)) · [Enchantments](Enchantments) ([Defense](Enchantments#defense)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes), [V6.1 — Balance Patch](Patch-Notes#v61--balance-patch)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets)) · [Spirits](Spirits) ([Abilities](Spirits#abilities)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects), [Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Ronin](Classes#ronin), [Channeler](Classes#channeler), [Embermage](Classes#embermage)) · [Combat Overview](Combat-Overview) ([Where to go next](Combat-Overview#where-to-go-next)) · [Death and Account](Death-and-Account) ([Second Chance](Death-and-Account#second-chance)) · [Defense and Evasion](Defense-and-Evasion) ([Last-ditch saves](Defense-and-Evasion#last-ditch-saves)) · [Enchantments](Enchantments) ([Defense](Enchantments#defense)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes), [V6.1 — Balance Patch](Patch-Notes#v61--balance-patch)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets)) · [Spirits](Spirits) ([Abilities](Spirits#abilities)) · [Status Effects](Status-Effects) ([All effects](Status-Effects#all-effects), [Counters](Status-Effects#counters), [Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Burn%22&type=wikis)
 
 ### Burning Edge
@@ -1458,7 +1458,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Embermage
 
 - Fire Caster class. Lit from the inside out. — [Classes › Embermage](Classes#embermage)
-- *Mentioned in:* [Classes](Classes) ([Embermage](Classes#embermage)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Embermage](Classes#embermage)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Embermage%22&type=wikis)
 
 ### Enchantment
@@ -1611,7 +1611,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Fire
 
 - Element. Strong against Ice, Void; weak against Water, Earth. — [Elements › Element list](Elements#element-list)
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses), [The Tiny Crypt and the Ash Kiln](Bosses-and-Dungeons#the-tiny-crypt-and-the-ash-kiln), [Dungeon layouts](Bosses-and-Dungeons#dungeon-layouts), [Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Bloodrager](Classes#bloodrager), [Ronin](Classes#ronin), [Channeler](Classes#channeler), [Embermage](Classes#embermage), [Stormwitch](Classes#stormwitch)) · [Damage and Formulas](Damage-and-Formulas) ([Step 4: chance rolls](Damage-and-Formulas#step-4-chance-rolls)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([In short](Enemies#in-short), [By element](Enemies#by-element), [Monsters](Enemies#monsters)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([V.3 UGONCRY — TURBZ is the main game, persistent camps, board reset](Patch-Notes#v3-ugoncry--turbz-is-the-main-game-persistent-camps-board-reset)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races), [Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses), [The Tiny Crypt and the Ash Kiln](Bosses-and-Dungeons#the-tiny-crypt-and-the-ash-kiln), [Dungeon layouts](Bosses-and-Dungeons#dungeon-layouts), [Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Bloodrager](Classes#bloodrager), [Ronin](Classes#ronin), [Channeler](Classes#channeler), [Embermage](Classes#embermage), [Stormwitch](Classes#stormwitch)) · [Damage and Formulas](Damage-and-Formulas) ([Step 4: chance rolls](Damage-and-Formulas#step-4-chance-rolls)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([In short](Enemies#in-short), [By element](Enemies#by-element), [Monsters](Enemies#monsters)) · [Gathering and Crafting](Gathering-and-Crafting) ([Alchemy](Gathering-and-Crafting#alchemy)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [V.3 UGONCRY — TURBZ is the main game, persistent camps, board reset](Patch-Notes#v3-ugoncry--turbz-is-the-main-game-persistent-camps-board-reset)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races), [Traits](Races-and-Traits#traits)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *Element* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Fire%22&type=wikis)
 
 ### Fire Mastery
@@ -1836,7 +1836,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Frostweaver
 
 - Ice Caster class. Cold has a memory. — [Classes › Frostweaver](Classes#frostweaver)
-- *Mentioned in:* [Classes](Classes) ([Frostweaver](Classes#frostweaver)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Frostweaver](Classes#frostweaver)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Frostweaver%22&type=wikis)
 
 ### Full Grace
@@ -2160,7 +2160,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Gravemage
 
 - Ghoul Caster class. Spells written on the inside of coffin lids. — [Classes › Gravemage](Classes#gravemage)
-- *Mentioned in:* [Classes](Classes) ([Gravemage](Classes#gravemage)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Gravemage](Classes#gravemage)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Gravemage%22&type=wikis)
 
 ### Green Cave
@@ -2503,7 +2503,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ice
 
 - Element. Strong against Air, Earth; weak against Fire, Light. — [Elements › Element list](Elements#element-list)
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Vanguard](Classes#vanguard), [Frostweaver](Classes#frostweaver)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Monsters](Enemies#monsters)) · [Items](Items) ([All items](Items#all-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets), [Rime sets](Sets#rime-sets)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs), [Veilreach](World-and-Regions#veilreach))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Shrines](Bosses-and-Dungeons#shrines)) · [Classes](Classes) ([Vanguard](Classes#vanguard), [Frostweaver](Classes#frostweaver)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Monsters](Enemies#monsters)) · [Items](Items) ([All items](Items#all-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets), [Rime sets](Sets#rime-sets)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs), [Veilreach](World-and-Regions#veilreach))
 - *Element* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ice%22&type=wikis)
 
 ### Ice Abbess
@@ -3697,7 +3697,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Radiant
 
 - Light Caster class. Everything she touches is illuminated. — [Classes › Radiant](Classes#radiant)
-- *Mentioned in:* [Classes](Classes) ([In short](Classes#in-short), [Radiant](Classes#radiant)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Spirits](Spirits) ([Abilities](Spirits#abilities)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([In short](Classes#in-short), [Radiant](Classes#radiant)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Spirits](Spirits) ([Abilities](Spirits#abilities)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Radiant%22&type=wikis)
 
 ### Radiant Burst
@@ -3989,7 +3989,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Ruinmage
 
 - Void Caster class. Casts things that should not be cast. — [Classes › Ruinmage](Classes#ruinmage)
-- *Mentioned in:* [Classes](Classes) ([Ruinmage](Classes#ruinmage)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Ruinmage](Classes#ruinmage)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Ruinmage%22&type=wikis)
 
 ## S
@@ -4059,7 +4059,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Scholar
 
 - Character trait. Learns from every fight. — [Races and Traits › Traits](Races-and-Traits#traits)
-- *Mentioned in:* [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits))
+- *Mentioned in:* [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters)) · [Races and Traits](Races-and-Traits) ([Traits](Races-and-Traits#traits))
 - *Trait* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Scholar%22&type=wikis)
 
 ### Scorch Beam
@@ -4676,7 +4676,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Stonecaller
 
 - Earth Caster class. The ground obeys. — [Classes › Stonecaller](Classes#stonecaller)
-- *Mentioned in:* [Classes](Classes) ([Stonecaller](Classes#stonecaller)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Stonecaller](Classes#stonecaller)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Stonecaller%22&type=wikis)
 
 ### Storm Cleave
@@ -4732,7 +4732,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Stormwitch
 
 - Air Caster class. The wind fires when she thinks. — [Classes › Stormwitch](Classes#stormwitch)
-- *Mentioned in:* [Classes](Classes) ([Stormwitch](Classes#stormwitch)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Stormwitch](Classes#stormwitch)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Stormwitch%22&type=wikis)
 
 ### Summon Bell
@@ -5008,7 +5008,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Tidewitch
 
 - Water Caster class. The sea comes when she calls. — [Classes › Tidewitch](Classes#tidewitch)
-- *Mentioned in:* [Classes](Classes) ([Tidewitch](Classes#tidewitch)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Tidewitch](Classes#tidewitch)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Tidewitch%22&type=wikis)
 
 ### Tier
@@ -5245,7 +5245,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Veilsinger
 
 - Spirit Caster class. One spell calls the next. — [Classes › Veilsinger](Classes#veilsinger)
-- *Mentioned in:* [Classes](Classes) ([Veilsinger](Classes#veilsinger)) · [Patch Notes](Patch-Notes) ([Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
+- *Mentioned in:* [Classes](Classes) ([Veilsinger](Classes#veilsinger)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Veilsinger%22&type=wikis)
 
 ### Vein Ore
@@ -5318,7 +5318,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Void
 
 - Element. Strong against Spirit, Normal; weak against Light. — [Elements › Element list](Elements#element-list)
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses)) · [Classes](Classes) ([Nightblade](Classes#nightblade), [Phasewalker](Classes#phasewalker), [Ruinmage](Classes#ruinmage)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy kits](Enemies#enemy-kits), [Monsters](Enemies#monsters), [Animals](Enemies#animals)) · [Gear FX](Gear-FX) ([In short](Gear-FX#in-short), [What the gene decides](Gear-FX#what-the-gene-decides), [Slot signatures](Gear-FX#slot-signatures), [Wings — what changed](Gear-FX#wings--what-changed)) · [Getting Started](Getting-Started) ([Beginner tips](Getting-Started#beginner-tips)) · [Items](Items) ([All items](Items#all-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Set auras](Sets#set-auras), [Vesper sets](Sets#vesper-sets), [Cinder sets](Sets#cinder-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets), [Rime sets](Sets#rime-sets)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([Regions](World-and-Regions#regions), [Taverns](World-and-Regions#taverns), [Landmarks](World-and-Regions#landmarks), [Veilreach](World-and-Regions#veilreach))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses)) · [Classes](Classes) ([Nightblade](Classes#nightblade), [Phasewalker](Classes#phasewalker), [Ruinmage](Classes#ruinmage)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy kits](Enemies#enemy-kits), [Monsters](Enemies#monsters), [Animals](Enemies#animals)) · [Gear FX](Gear-FX) ([In short](Gear-FX#in-short), [What the gene decides](Gear-FX#what-the-gene-decides), [Slot signatures](Gear-FX#slot-signatures), [Wings — what changed](Gear-FX#wings--what-changed)) · [Getting Started](Getting-Started) ([Beginner tips](Getting-Started#beginner-tips)) · [Items](Items) ([All items](Items#all-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Set auras](Sets#set-auras), [Vesper sets](Sets#vesper-sets), [Cinder sets](Sets#cinder-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets), [Rime sets](Sets#rime-sets)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([Regions](World-and-Regions#regions), [Taverns](World-and-Regions#taverns), [Landmarks](World-and-Regions#landmarks), [Veilreach](World-and-Regions#veilreach))
 - *Element* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%22&type=wikis)
 
 ### Void Cantor
