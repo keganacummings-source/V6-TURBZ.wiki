@@ -1,70 +1,55 @@
 # Quests
 
-There are three kinds of quests: the **story**, the **Contract Board**, and **map quests** on designer maps. Open **Quests** (**Q**) to see all three.
+All quests come from the **Quest Board**. Open **Quests** (**Q**). Story quests and quest givers on the map were retired: townsfolk still talk, but every quest is a board contract.
 
-## Story quests
+## How the board works
 
-Seven chapters that walk you around the world. Talk to the giver (they offer **Quest** on their hover card).
+- **Ten contracts** are posted at a time. The whole board **refreshes every 30 minutes**, and your accepted contracts stay.
+- **Take up to three contracts at once.** They show in the HUD with each objective's progress.
+- **Each contract has one to three objectives.** All of them count at the same time; the contract is done when every objective is full.
+- **Finished contracts are replaced right away** by a fresh one.
+- **Drop** a contract at any time (its progress is lost).
+- **New board** rewrites the unaccepted contracts for about eight kills' worth of kyo at your level.
 
-| Chapter | Quest | Giver | Goal | Reward |
-| --- | --- | --- | --- | --- |
-| I · The Hearth | **First Steps** | Miret | Win 3 fights anywhere. | 40 kyo, 2× Potion, 2× Ghost Jar |
-| II · Two Flames | **Keeper's Lanterns** | Keel | Catch a Light spirit and a Fire spirit. | 70 kyo, 2× Blue Lantern, 1× Big Potion |
-| III · Salt Road | **Marsh Walk** | Bram | Walk into Tide land (coast and marsh), then catch a Water spirit. | 60 kyo, 3× Ghost Jar |
-| IV · Cinder Yard | **Ember Hunt** | Vey | Catch two Fire spirits while standing in Ashen land (scorched ground and lava). | 80 kyo, 3× Potion, 2× Embercap |
-| V · The Tithe | **Salt Run** | Holt | Bring 2 Cleanse Salt to Quartermaster Holt (Turn in salt). | 90 kyo, 1× Big Potion |
-| VI · The Door | **Bone Patrol** | Wren | Lay down 2 skeletons inside the Tiny Crypt. | 100 kyo, 2× Spirit Candy |
-| VII · The Lid | **The Bone King** | Keel | Enter the Tiny Crypt and break the Bone King in its last room. | 180 kyo, 2× Big Potion, 2× Ghost Jar |
+## Objectives
 
-Story rewards are boosted by your **Social** skill (+0.15% per level). Each gives 24 Adventuring and 12 Social experience.
+| Objective | Goal | How common | From level | Base count | Worth (kills each) |
+| --- | --- | --- | --- | --- | --- |
+| **Kills** | Defeat any foes | 9% | 1 | 12 | 1 |
+| **Kill type** | Defeat foes of one element | 15% | 1 | 8 | 1.4 |
+| **Kill species** | Defeat one named monster | 13% | 1 | 6 | 1.8 |
+| **Elite** | Defeat rare-or-better foes | 9% | 4 | 4 | 4 |
+| **Boss** | Defeat bosses | 6% | 5 | 1 | 35 |
+| **Dungeon** | Clear a dungeon (defeat its guardian) | 5% | 8 | 1 | 45 |
+| **Witch** | Defeat rival witches | 4% | 10 | 1 | 30 |
+| **Ore** | Mine ore | 8% | 1 | 8 | 1.3 |
+| **Tree** | Fell trees | 8% | 1 | 10 | 1 |
+| **Shroom** | Pick mushroom patches | 7% | 1 | 6 | 1.6 |
+| **Fish** | Land fish | 7% | 1 | 6 | 1.5 |
+| **Catch** | Befriend spirits | 5% | 1 | 2 | 12 |
+| **Craft** | Craft at a campfire | 5% | 1 | 4 | 2.5 |
 
-## Contract Board
+The count rises with your level (1.2% per level, up to level 150). On Hard and above, kill objectives can carry a **condition**:
 
-Ten random contracts, **refreshed every 30 minutes**. Open the **Contract Board** tab in Quests.
+- **At night:** only kills after dusk count (pays ×1.35).
+- **Inside a dungeon:** only kills in a dungeon count (pays ×1.5).
 
-- **Accept one** at a time. Progress shows in the HUD and messages.
-- **Drop** your contract at any time.
-- **Reroll** the whole board early for **25 + 3 × your level** kyo.
-- Your accepted contract survives a refresh.
+## Tiers and rewards
 
-### Contract types
+| Tier | How common | Objectives | Count × | Pay × | XP (share of a level) | Gear | Enchants |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Easy** | 26% | 1–1 | ×0.6 | ×1.6 | 8% | — | — |
+| **Normal** | 34% | 1–2 | ×1 | ×2 | 15% | Fine (50%) | — |
+| **Hard** | 24% | 2–2 | ×1.4 | ×2.6 | 28% | Rare+ | — |
+| **Elite** | 12% | 2–3 | ×1.9 | ×3.3 | 45% | Epic+ | 1 |
+| **Legend** | 4% | 3–3 | ×2.6 | ×4.5 | 75% | Legendary | 2 |
 
-| Contract | Goal | How common | Base count | Kyo per unit (level 1) |
-| --- | --- | --- | --- | --- |
-| **Kills** | Defeat any foes | 13% | 4 | 9 |
-| **Kill type** | Defeat foes of one element | 15% | 3 | 11 |
-| **Kill species** | Defeat one named monster | 16% | 3 | 12 |
-| **Boss** | Defeat bosses (level 5+) | 5% | 1 | 140 |
-| **Ore** | Mine ore | 11% | 4 | 8 |
-| **Tree** | Fell trees | 11% | 5 | 6 |
-| **Shroom** | Pick mushroom patches | 8% | 3 | 10 |
-| **Fish** | Land fish | 9% | 4 | 7 |
-| **Catch** | Have spirits stay with you | 7% | 1 | 60 |
-| **Craft** | Craft at a campfire | 5% | 2 | 14 |
+- **Kyo** is paid in "kills' worth" at your level: the objectives' worth × the tier's pay, +15% for each extra objective. Pay varies ±10%. **Social** adds up to +50% (0.15% per level).
+- **XP** is a share of what your current level needs, so contracts keep pace at every level.
+- **Gear** is rolled at your level with a boss-grade bonus: **Hard** pays a Rare+ piece, **Elite** an Epic+ piece and an enchantment, **Legend** (level 15+) a Legendary piece and two enchantments. Normal contracts have a 50% chance of a Fine+ piece.
+- **Supplies:** Big Potions from Normal up, Ghost Jars on Elite and Legend, and field rations on Hard and up in Hardcore.
+- Every contract also gives Adventuring and 8 Social skill experience.
 
-The count needed and the pay both rise with your level, up to level 60: the count by 3% per level, the pay per unit by 4% per level. Pay also varies ±10%.
+## Old maps
 
-### Difficulty tiers
-
-| Tier | How common | Count multiplier | Pay multiplier | Adventuring XP |
-| --- | --- | --- | --- | --- |
-| **Easy** | 35% | ×0.6 | ×0.9 | 12 |
-| **Normal** | 40% | ×1 | ×1 | 18 |
-| **Hard** | 20% | ×1.6 | ×1.25 | 28 |
-| **Elite** | 5% | ×2.5 | ×1.6 | 45 |
-
-Boss contracts always need 1 boss (2 on Elite), and catch contracts at most 3 spirits. Pay is also boosted by **Social** (+0.15% per level). Each finished contract gives 8 Social experience.
-
-## Map quests
-
-Maps made in the [Map Builder](Designer-Mode) can have their own NPCs, story and quests: talk, reach places, gather, defeat foes. They show under **This map** in Quests. The **Green Cave** (Hardcore) has one that starts over each time you enter.
-
-[Veilreach](World-and-Regions#veilreach) has the biggest set:
-
-- **The Sundered Crown**, a chained main story. Chapter I starts with the elder in Hearthmere's capital. Each later chapter takes you by ferry to another continent's capital, has you talk to people in its sister towns, gather, fight, and visit a landmark, and ends with a shard. The finale is on Crownfall Isle.
-- **Three side quests in every town**:
-  - clear the roads (defeat foes);
-  - a supply run (gather and bring back);
-  - a letter to deliver to an NPC in another town.
-
-Travel steps name the place ("Travel to Ulbrook Ruins"), and the gold ring on the map shows where your next step is.
+Designer maps made before this change keep their quest data, but nothing hands those quests out any more, and the Map Builder no longer has a Quests tab.
