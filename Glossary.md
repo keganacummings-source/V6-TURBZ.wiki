@@ -4,7 +4,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
-*933 terms.*
+*936 terms.*
 
 ## A
 
@@ -1232,6 +1232,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Sets](Sets) ([Vesper sets](Sets#vesper-sets))
 - *Set* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dirge%20Plate%22&type=wikis)
 
+### Dirt Ore
+
+- Item. Mined from dirt and sandstone blocks. For now it can only be collected and sold. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dirt%20Ore%22&type=wikis)
+
 ### Divebomb
 
 - Light verse (lunge, melee). Power 50, 90% accuracy, Expose. Climb, then dive wings-first into the crowd. — [Verses › All verses](Verses#all-verses)
@@ -2322,6 +2328,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Classes](Classes) ([Channeler](Classes#channeler)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Held%20Flame%22&type=wikis)
 
+### Hell Ore
+
+- Item. Mined from stone blocks in hell biomes (25% chance). For now it can only be collected and sold. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Hell%20Ore%22&type=wikis)
+
 ### Hemorrhage
 
 - Ghoul verse (channel, spell). Power 58, 88% accuracy, Leech. Open every vein close by. — [Verses › All verses](Verses#all-verses)
@@ -2949,7 +2961,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Logs
 
 - Item. Chopped timber. Three build a campfire; one fuels a meal or water purification. — [Items › All items](Items#all-items)
-- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Resource nodes](Gathering-and-Crafting#resource-nodes), [Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore), [Selling materials](Gathering-and-Crafting#selling-materials)) · [Hardcore Survival](Hardcore-Survival) ([Campfires](Hardcore-Survival#campfires), [Building](Hardcore-Survival#building), [Camp building](Hardcore-Survival#camp-building)) · [Items](Items) ([All items](Items#all-items), [The Space bar](Items#the-space-bar)) · [Spirits](Spirits) ([The Ghost Box](Spirits#the-ghost-box))
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Resource nodes](Gathering-and-Crafting#resource-nodes), [Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode), [Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore), [Selling materials](Gathering-and-Crafting#selling-materials)) · [Hardcore Survival](Hardcore-Survival) ([Campfires](Hardcore-Survival#campfires), [Building](Hardcore-Survival#building), [Camp building](Hardcore-Survival#camp-building)) · [Items](Items) ([All items](Items#all-items), [The Space bar](Items#the-space-bar)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode)) · [Spirits](Spirits) ([The Ghost Box](Spirits#the-ghost-box))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Logs%22&type=wikis)
 
 ### Long Reach
@@ -3143,7 +3155,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Mining
 
 - Account skill. +0.3% materials from each node. 0.3% per level, no cap. — [Leveling and Skills › Skills](Leveling-and-Skills#skills)
-- *Mentioned in:* [Classes](Classes) ([Skill aptitudes](Classes#skill-aptitudes), [Bulwark](Classes#bulwark)) · [Gathering and Crafting](Gathering-and-Crafting) ([Resource nodes](Gathering-and-Crafting#resource-nodes)) · [Leveling and Skills](Leveling-and-Skills) ([Skills](Leveling-and-Skills#skills), [Gathering skills](Leveling-and-Skills#gathering-skills))
+- *Mentioned in:* [Classes](Classes) ([Skill aptitudes](Classes#skill-aptitudes), [Bulwark](Classes#bulwark)) · [Gathering and Crafting](Gathering-and-Crafting) ([Resource nodes](Gathering-and-Crafting#resource-nodes), [Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Leveling and Skills](Leveling-and-Skills) ([Skills](Leveling-and-Skills#skills), [Gathering skills](Leveling-and-Skills#gathering-skills)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
 - *Skill* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Mining%22&type=wikis)
 
 ### Mirror Rift
@@ -3936,6 +3948,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Water verse (strike, spell). Power 44, 92% accuracy. The hymn of the reach. — [Verses › All verses](Verses#all-verses)
 - *Mentioned in:* [Sets](Sets) ([Tide sets](Sets#tide-sets)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Rising%20Dirge%22&type=wikis)
+
+### Rock Ore
+
+- Item. Mined from stone blocks outside hell biomes (25% chance). For now it can only be collected and sold. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Rock%20Ore%22&type=wikis)
 
 ### Rock Spike
 
@@ -5514,7 +5532,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Water
 
 - Element. Strong against Fire, Earth; weak against Electric, Ice. — [Elements › Element list](Elements#element-list)
-- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses), [Dungeon layouts](Bosses-and-Dungeons#dungeon-layouts), [Shrines](Bosses-and-Dungeons#shrines)) · [Bounties](Bounties) ([The reward](Bounties#the-reward)) · [Classes](Classes) ([Corsair](Classes#corsair), [Seraph](Classes#seraph), [Tidewitch](Classes#tidewitch), [Wellspring](Classes#wellspring), [Crying Girl](Classes#crying-girl)) · [Controls and Interface](Controls-and-Interface) ([Nameplates and hover cards](Controls-and-Interface#nameplates-and-hover-cards)) · [Designer Mode](Designer-Mode) ([Tools](Designer-Mode#tools), [Areas](Designer-Mode#areas)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Monsters](Enemies#monsters)) · [Gathering and Crafting](Gathering-and-Crafting) ([Fishing](Gathering-and-Crafting#fishing), [Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Hardcore Survival](Hardcore-Survival) ([Food and water](Hardcore-Survival#food-and-water), [Campfires](Hardcore-Survival#campfires)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items), [Where items come from](Items#where-items-come-from)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([Economy rebalance, Quest Board revamp, Black Market and Bag](Patch-Notes#economy-rebalance-quest-board-revamp-black-market-and-bag), [TURBZ: any class, full XP, eat and sleep; menus touched up](Patch-Notes#turbz-any-class-full-xp-eat-and-sleep-menus-touched-up), [Dungeon layouts and TURBZ witches](Patch-Notes#dungeon-layouts-and-turbz-witches)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
+- *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses), [Dungeon layouts](Bosses-and-Dungeons#dungeon-layouts), [Shrines](Bosses-and-Dungeons#shrines)) · [Bounties](Bounties) ([The reward](Bounties#the-reward)) · [Classes](Classes) ([Corsair](Classes#corsair), [Seraph](Classes#seraph), [Tidewitch](Classes#tidewitch), [Wellspring](Classes#wellspring), [Crying Girl](Classes#crying-girl)) · [Controls and Interface](Controls-and-Interface) ([Nameplates and hover cards](Controls-and-Interface#nameplates-and-hover-cards)) · [Designer Mode](Designer-Mode) ([Tools](Designer-Mode#tools), [Areas](Designer-Mode#areas)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Monsters](Enemies#monsters)) · [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode), [Fishing](Gathering-and-Crafting#fishing), [Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Hardcore Survival](Hardcore-Survival) ([Food and water](Hardcore-Survival#food-and-water), [Campfires](Hardcore-Survival#campfires)) · [Items](Items) ([All items](Items#all-items), [Using items](Items#using-items), [Where items come from](Items#where-items-come-from)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([Economy rebalance, Quest Board revamp, Black Market and Bag](Patch-Notes#economy-rebalance-quest-board-revamp-black-market-and-bag), [TURBZ: any class, full XP, eat and sleep; menus touched up](Patch-Notes#turbz-any-class-full-xp-eat-and-sleep-menus-touched-up), [Dungeon layouts and TURBZ witches](Patch-Notes#dungeon-layouts-and-turbz-witches)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Cinder sets](Sets#cinder-sets)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([NPCs](World-and-Regions#npcs))
 - *Element* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Water%22&type=wikis)
 
 ### Water Mastery
