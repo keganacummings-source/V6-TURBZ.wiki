@@ -4,7 +4,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
-*936 terms.*
+*939 terms.*
 
 ## A
 
@@ -639,7 +639,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - Hardcore: place and pick up log walls (F). — [Hardcore Survival › Building](Hardcore-Survival#building)
 - *Also written:* log wall
-- *Mentioned in:* [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse)) · [Hardcore Survival](Hardcore-Survival) ([Building](Hardcore-Survival#building)) · [Patch Notes](Patch-Notes) ([Menus: Camp, Build, Gear and Character sheet](Patch-Notes#menus-camp-build-gear-and-character-sheet), [V.3 UGONCRY — TURBZ is the main game, persistent camps, board reset](Patch-Notes#v3-ugoncry--turbz-is-the-main-game-persistent-camps-board-reset))
+- *Mentioned in:* [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse)) · [Hardcore Survival](Hardcore-Survival) ([Building](Hardcore-Survival#building)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Menus: Camp, Build, Gear and Character sheet](Patch-Notes#menus-camp-build-gear-and-character-sheet), [V.3 UGONCRY — TURBZ is the main game, persistent camps, board reset](Patch-Notes#v3-ugoncry--turbz-is-the-main-game-persistent-camps-board-reset))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Build%20mode%22&type=wikis)
 
 ### Building
@@ -1232,9 +1232,15 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Sets](Sets) ([Vesper sets](Sets#vesper-sets))
 - *Set* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dirge%20Plate%22&type=wikis)
 
+### Dirt
+
+- Item. Dug from dirt ground (the tile becomes grass). Two Dirt and two Sand build a Battery. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dirt%22&type=wikis)
+
 ### Dirt Ore
 
-- Item. Mined from dirt and sandstone blocks. For now it can only be collected and sold. — [Items › All items](Items#all-items)
+- Item. Old mining scrap. Dirt blocks now drop Dirt, and sandstone drops Sand. — [Items › All items](Items#all-items)
 - *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dirt%20Ore%22&type=wikis)
 
@@ -2330,7 +2336,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 ### Hell Ore
 
-- Item. Mined from stone blocks in hell biomes (25% chance). Feed it to a HellStone Power Generator (TURBZ + New Textures) to produce Power. — [Items › All items](Items#all-items)
+- Item. Mined from stone in hell (25%). Fuel for a HellStone Power Generator, and 4 of them plus 4 logs build one. — [Items › All items](Items#all-items)
 - *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Hell%20Ore%22&type=wikis)
 
@@ -3155,7 +3161,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Mining
 
 - Account skill. +0.3% materials from each node. 0.3% per level, no cap. — [Leveling and Skills › Skills](Leveling-and-Skills#skills)
-- *Mentioned in:* [Classes](Classes) ([Skill aptitudes](Classes#skill-aptitudes), [Bulwark](Classes#bulwark)) · [Gathering and Crafting](Gathering-and-Crafting) ([Resource nodes](Gathering-and-Crafting#resource-nodes), [Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Leveling and Skills](Leveling-and-Skills) ([Skills](Leveling-and-Skills#skills), [Gathering skills](Leveling-and-Skills#gathering-skills)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
+- *Mentioned in:* [Classes](Classes) ([Skill aptitudes](Classes#skill-aptitudes), [Bulwark](Classes#bulwark)) · [Gathering and Crafting](Gathering-and-Crafting) ([Resource nodes](Gathering-and-Crafting#resource-nodes), [Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Leveling and Skills](Leveling-and-Skills) ([Skills](Leveling-and-Skills#skills), [Gathering skills](Leveling-and-Skills#gathering-skills)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
 - *Skill* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Mining%22&type=wikis)
 
 ### Mirror Rift
@@ -3951,8 +3957,8 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 ### Rock Ore
 
-- Item. Mined from stone blocks outside hell biomes (25% chance). For now it can only be collected and sold. — [Items › All items](Items#all-items)
-- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
+- Item. Mined from stone outside hell (25%). One twists into a Wire at a campfire. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode), [Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Mining update (TURBZ, New Texture Mode)](Patch-Notes#mining-update-turbz-new-texture-mode))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Rock%20Ore%22&type=wikis)
 
 ### Rock Spike
@@ -4090,6 +4096,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Light verse (heal, spell). Power 44, 100% accuracy, Mend. A long mend that keeps knitting after the prayer. — [Verses › All verses](Verses#all-verses)
 - *Mentioned in:* [Classes](Classes) ([Absolver](Classes#absolver)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Sanctuary%22&type=wikis)
+
+### Sand
+
+- Item. Broken from sandstone and sand blocks. Two Sand and two Dirt build a Battery. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Sand%22&type=wikis)
 
 ### Scaling
 
@@ -5697,6 +5709,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Rime armor set (Blood Moon aura). Freeze-leech. Stillness drinks. — [Sets › Rime sets](Sets#rime-sets)
 - *Mentioned in:* [Sets](Sets) ([Rime sets](Sets#rime-sets))
 - *Set* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Winter%20Nun%22&type=wikis)
+
+### Wire
+
+- Item. Carries Power. Craft one from a Rock Ore at a campfire, then place it in build mode to link a Generator, Batteries, and machines. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Items](Items) ([All items](Items#all-items))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Wire%22&type=wikis)
 
 ### Wisp Bloom
 

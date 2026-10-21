@@ -89,6 +89,7 @@ Build a campfire (3 logs), then cook at it:
 | **Field Rations** | 1× Cooked Meat, 1× Shroom | 2× Trail Ration |
 | **Bone Broth** | 1× Bone Shard, 1× Shroom, 1× Raw Water, 1× Logs | 1× Bone Broth |
 | **Resin Jerky** | 1× Raw Meat, 1× Heartroot Resin, 1× Logs | 1× Resin Jerky |
+| **Twist Wire** | 1× Rock Ore | 1× Wire |
 
 See [Hardcore Survival](Hardcore-Survival).
 

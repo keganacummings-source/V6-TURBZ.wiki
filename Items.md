@@ -34,9 +34,12 @@ Everything that goes in the **Bag** that isn't gear. Use an item from the Bag.
 | **Fish Meal** | — | Cooked fish (at a campfire, or ask Fisher Bram). Restores 40 hunger in Hardcore and heals 18% of your health. Heals 55 (or 18.3% of max HP, whichever is more) in TurboHunt. |
 | **Vein Ore** | 10 kyo | Mined from ore veins. Four ore and four logs build a Ghost Box. Sell spare ore from the Bag or at the Black Market (T). |
 | **Logs** | 8 kyo | Chopped timber. Three build a campfire; one fuels a meal or water purification. |
-| **Hell Ore** | 18 kyo | Mined from stone blocks in hell biomes (25% chance). Feed it to a HellStone Power Generator (TURBZ + New Textures) to produce Power. |
-| **Rock Ore** | 10 kyo | Mined from stone blocks outside hell biomes (25% chance). For now it can only be collected and sold. |
-| **Dirt Ore** | 4 kyo | Mined from dirt and sandstone blocks. For now it can only be collected and sold. |
+| **Hell Ore** | 18 kyo | Mined from stone in hell (25%). Fuel for a HellStone Power Generator, and 4 of them plus 4 logs build one. |
+| **Rock Ore** | 10 kyo | Mined from stone outside hell (25%). One twists into a Wire at a campfire. |
+| **Dirt Ore** | 4 kyo | Old mining scrap. Dirt blocks now drop Dirt, and sandstone drops Sand. |
+| **Dirt** | 3 kyo | Dug from dirt ground (the tile becomes grass). Two Dirt and two Sand build a Battery. |
+| **Sand** | 3 kyo | Broken from sandstone and sand blocks. Two Sand and two Dirt build a Battery. |
+| **Wire** | 12 kyo | Carries Power. Craft one from a Rock Ore at a campfire, then place it in build mode to link a Generator, Batteries, and machines. |
 | **Raw Meat** | 9 kyo | From hunted animals. Cook on a campfire before eating in Hardcore. Heals 22 (or 7.3% of max HP, whichever is more) in TurboHunt. |
 | **Hide Leather** | 14 kyo | From hunted animals. Ten hides and ten mushrooms stitch a random gear piece at your level (Bag → Stitch gear). Three hides and two logs build a bed. |
 | **Shroom** | 11 kyo | From mushroom patches. Used in potions, stews and gear stitching; in Hardcore you can eat one raw for 8 hunger. |
