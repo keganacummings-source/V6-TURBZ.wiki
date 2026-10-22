@@ -40,6 +40,7 @@ Everything that goes in the **Bag** that isn't gear. Use an item from the Bag.
 | **Dirt** | 3 kyo | Dug from dirt ground (the tile becomes grass). Two Dirt and two Sand build a Battery. |
 | **Sand** | 3 kyo | Broken from sandstone and sand blocks. Two Sand and two Dirt build a Battery. |
 | **Wire** | 12 kyo | Carries Power. Craft one from a Rock Ore at a campfire, then place it in build mode to link a Generator, Batteries, and machines. |
+| **Void Ore** | 150 kyo | Mined from void stone and void trees in the deepest, highest-level biome. For now it sells for a lot of kyo at the Black Market — future gear and machines will use it as a crafting material. |
 | **Raw Meat** | 9 kyo | From hunted animals. Cook on a campfire before eating in Hardcore. Heals 22 (or 7.3% of max HP, whichever is more) in TurboHunt. |
 | **Hide Leather** | 14 kyo | From hunted animals. Ten hides and ten mushrooms stitch a random gear piece at your level (Bag → Stitch gear). Three hides and two logs build a bed. |
 | **Shroom** | 11 kyo | From mushroom patches. Used in potions, stews and gear stitching; in Hardcore you can eat one raw for 8 hunger. |

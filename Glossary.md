@@ -4,7 +4,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
-*939 terms.*
+*940 terms.*
 
 ## A
 
@@ -5427,6 +5427,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 - Account skill. +0.6% damage with Void verses (yours and your ghosts'), and they recharge +0.1% faster. 0.6% and 0.1% per level, no cap. — [Leveling and Skills › Skills](Leveling-and-Skills#skills)
 - *Skill* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%20Mastery%22&type=wikis)
+
+### Void Ore
+
+- Item. Mined from void stone and void trees in the deepest, highest-level biome. For now it sells for a lot of kyo at the Black Market — future gear and machines will use it as a crafting material. — [Items › All items](Items#all-items)
+- *Mentioned in:* [Items](Items) ([All items](Items#all-items))
+- *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%20Ore%22&type=wikis)
 
 ### Void Prowl
 
