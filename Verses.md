@@ -203,6 +203,7 @@ if everything is capped the points stay in your pocket.
 | **Banshee Howl** | Air | Strike | Spell | 46 | 90% | 10% | 2 | Gloom | 252 | 1.22s | Fear in a clean note. |
 | **Banshee Reel** | Air | Strike | Ranged (fast) | 40 | 96% | 12% | 3 | Gloom | 177 | 0.75s | A dancing cut that arrives early. |
 | **Bounce Cut** | Air | Strike | Ranged (volley) | 30 | 98% | 18% | 3 | — | 132 | 0.64s | Moonhopper starter. A cut on the bounce. |
+| **Call the Gale** | Air | Channel | Spell | 0 | 100% | 0% | 3 | — | 135 | 0.53s | Get a wind up that nobody stands straight in. Everything caught is thrown open; the ground is pinned under it. |
 | **Chorus** | Air | Strike | Spell | 28 | 100% | 8% | 1 | Gloom | 263 | 1.05s | Songweaver starter. The chorus hits everyone in the ring. |
 | **Crater Crash** | Air | Heavy | Melee | 54 | 88% | 14% | 0 | Root | 60 | 1.95s | Hop to the moon and land on them. |
 | **Crescendo** | Air | Strike | Spell | 26 | 100% | 8% | 1 | Gloom | 194 | 1.02s | Each note louder than the last, four in all. |
@@ -263,6 +264,7 @@ if everything is capped the points stay in your pocket.
 | **Coffin Thorn** | Earth | Strike | Melee | 46 | 90% | 10% | 1 | — | 36 | 0.78s | A thorn from the lid. |
 | **Crash Down** | Earth | Lunge | Melee | 72 | 82% | 10% | 1 | Root | 160 | 1.02s | Sprint at them and land like a stone dropped from height. The ground cracks. |
 | **Crypt Spore** | Earth | Strike | Ranged (fast) | 28 | 95% | 6% | 1 | Sleep | 182 | 0.78s | Dust that makes eyelids heavy. |
+| **Dust Strike** | Earth | Strike | Melee | 48 | 86% | 8% | 1 | Expose | 64 | 0.8s | Kick the field into the air and put your weight behind it in the same motion. |
 | **Earth Ward** | Earth | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Stonecaller starter. Wrap the body in packed earth. Blocks the next hit. |
 | **Grave Hammer** | Earth | Heavy | Melee | 78 | 78% | 8% | 0 | Root | 64 | 2.41s | A heavy windup. You cannot weave through it. |
 | **Grave Quake** | Earth | Strike | Spell | 50 | 88% | 10% | 0 | Expose | 130 | 1.49s | The floor takes a side. |
@@ -280,6 +282,7 @@ if everything is capped the points stay in your pocket.
 | **Root Step** | Earth | Lunge | Melee | 28 | 88% | 8% | 1 | Root | 64 | 0.62s | Earthshaker starter. The roots drag you in and hold them. |
 | **Root Tithe** | Earth | Strike | Ranged (fast) | 50 | 90% | 6% | 0 | Leech | 184 | 1.11s | Fine roots find a vein and drink slowly. Heavy and unhurried, like everything the ground does. |
 | **Root Ward** | Earth | Ward | Spell | 0 | 100% | 0% | 2 | Shell | 40 | 5.5s | Roots stand between the witch and the blow. |
+| **Sandstorm** | Earth | Channel | Spell | 0 | 100% | 0% | 3 | — | 168 | 0.53s | Bring the ground up into the sky. It scours what it catches and nobody can aim in it, which includes you. |
 | **Scree Slide** | Earth | Dash | Melee | 0 | 100% | 0% | 5 | — | 40 | 1.6s | Ride the loose stone sideways. Ugly, fast, and hard to follow. |
 | **Settle** | Earth | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | Stand still, let it run down into the ground, and let the ground keep it. |
 | **Shield Bash** | Earth | Heavy | Melee | 58 | 92% | 6% | 1 | Root | 40 | 1.89s | Bulwark signature. A shield to the face roots them in place. |
@@ -357,6 +360,7 @@ if everything is capped the points stay in your pocket.
 | **Fury Dash** | Fire | Dash | Melee | 14 | 100% | 10% | 3 | Burn | 40 | 1.6s | Bloodrager starter. Dash through and leave a scorch. |
 | **Glass Grin** | Fire | Strike | Melee | 48 | 90% | 28% | 1 | Expose | 64 | 0.8s | A smiling cut that opens guard. |
 | **Hearth Line** | Fire | Strike | Ranged (fast) | 34 | 96% | 8% | 1 | Burn | 222 | 0.85s | A straight road of coals. |
+| **Heatwave** | Fire | Channel | Spell | 0 | 100% | 0% | 3 | — | 124 | 0.53s | Thicken the air until it shimmers. Everything standing in it burns, and ice cannot keep its shape. |
 | **Held Flame** | Fire | Channel | Spell | 58 | 86% | 10% | 0 | Burn | 208 | 2.03s | Channeler starter. Hold it until the flame is too big to keep. |
 | **Iaido Draw** | Fire | Strike | Melee | 58 | 94% | 32% | 3 | Burn | 64 | 0.76s | Ronin signature. Draw and cut before they blink. |
 | **Inferno** | Fire | Channel | Spell | 76 | 86% | 10% | 0 | Burn | 150 | 2.37s | Channeler signature. Become the fire for a heartbeat. |
@@ -549,6 +553,7 @@ if everything is capped the points stay in your pocket.
 | **Warpath** | Normal | Lunge | Melee | 44 | 90% | 10% | 1 | Expose | 64 | 0.77s | Lead the charge: a lunge, a cleave, a shoulder. |
 | **Absolve** | Spirit | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | The dead have heard worse. They take it off you without comment. |
 | **Bell Step** | Spirit | Blink | Spell | 12 | 100% | 8% | 3 | — | 239 | 0.6s | Spirit Caller starter. A bell, and you are somewhere else. |
+| **Bewilder** | Spirit | Channel | Spell | 0 | 100% | 0% | 3 | — | 145 | 0.53s | Loosen the field's grip on what is where. Foes lose the thread entirely and swing at nothing. |
 | **Blood Pact** | Spirit | Channel | Spell | 60 | 88% | 12% | 0 | Leech | 190 | 2.07s | Hexbinder signature. A signed curse that pays you back. |
 | **Choir Pull** | Spirit | Strike | Spell | 36 | 94% | 8% | 1 | Leech | 241 | 1.17s | Spirit Caller starter. The choir takes a sip and hands it back. |
 | **Debt Ring** | Spirit | Strike | Spell | 26 | 100% | 8% | 1 | Gloom | 247 | 1.02s | Hexbinder starter. Everyone near you owes a little life. |
@@ -605,6 +610,7 @@ if everything is capped the points stay in your pocket.
 | **Chain Hex** | Void | Strike | Spell | 40 | 92% | 16% | 1 | Spark | 210 | 1.23s | Hexes leap once. |
 | **Curse Drain** | Void | Channel | Spell | 20 | 96% | 8% | 1 | Gloom | 113 | 1.18s | Ruinmage bonus. A stream of cursed mana that gloom-stacks everything it touches. |
 | **Dark Ward** | Void | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Ruinmage starter. A ward woven from the dark between stars. |
+| **Eclipse Cut** | Void | Strike | Melee | 50 | 88% | 14% | 1 | Gloom | 44 | 0.82s | Put the light out and cut while nothing can see the stroke coming. |
 | **Event Horizon** | Void | Channel | Spell | 44 | 90% | 12% | 0 | Gloom | 117 | 1.77s | A small black hole that chews everything near it. |
 | **Feint** | Void | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Nightblade starter. Sell the feint. Feet and crits sharpen. |
 | **Hex Carousel** | Void | Strike | Ranged (long) | 42 | 90% | 16% | 1 | Spark | 275 | 0.94s | Hexes ride a wheel and hop once. |
@@ -632,6 +638,7 @@ if everything is capped the points stay in your pocket.
 | **Unmake** | Void | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | Take the part of you it was holding on to out of the world for a moment. It does not come back with it. |
 | **Veil Interrupt** | Void | Strike | Ranged (volley) | 22 | 100% | 8% | 4 | Silence | 168 | 0.47s | Cut their verse. Yours is small on purpose. |
 | **Veil Step** | Void | Blink | Melee | 16 | 100% | 10% | 3 | — | 64 | 0.39s | A short blink and a nick. It slips if you spam it. |
+| **Void Blackout** | Void | Channel | Spell | 0 | 100% | 0% | 3 | — | 204 | 0.53s | Take the light out of the air and let what is behind it feed. Everything under it is gloomed and gnawed at. |
 | **Void Crack** | Void | Strike | Spell | 42 | 90% | 12% | 1 | Expose | 235 | 1.26s | Ruinmage starter. A crack in the veil that exposes every foe it touches. |
 | **Void Hymn** | Void | Channel | Spell | 72 | 84% | 12% | 0 | Gloom | 135 | 2.29s | The long note. Your hands are busy. |
 | **Void Lantern** | Void | Strike | Ranged (volley) | 33 | 100% | 6% | 2 | Gloom | 169 | 0.76s | A light that eats light. |
@@ -673,6 +680,8 @@ if everything is capped the points stay in your pocket.
 | **Spring Mend** | Water | Heal | Spell | 40 | 100% | 0% | 2 | Mend | 40 | 3.2s | Wellspring starter. The spring closes the cut. |
 | **Spring Tide** | Water | Surge | Melee | 0 | 100% | 0% | 4 | — | 40 | 8s | The tide comes in behind you and you go with it. Everything is suddenly faster. |
 | **Spring Well** | Water | Strike | Spell | 34 | 94% | 6% | 1 | Soak | 180 | 1.14s | Wellspring starter. A well opens under them and soaks the ring. |
+| **Storm Break** | Water | Strike | Ranged (long) | 44 | 90% | 10% | 1 | Soak | 334 | 0.96s | Open with the rain and bring it down on one of them at the same time. The field turns on the backswing. |
+| **Summon Rain** | Water | Channel | Spell | 0 | 100% | 0% | 3 | — | 151 | 0.53s | Call the weather down. Everything on the field is soaked while it lasts, you included — water runs strong in it and fire struggles to hold. |
 | **Tear Lance** | Water | Strike | Spell | 48 | 94% | 12% | 1 | Soak | 189 | 1.35s | Crying Girl signature. A lance of tears that pierces three foes. |
 | **Tidal Mend** | Water | Heal | Spell | 34 | 100% | 0% | 2 | Mend | 40 | 3.2s | Tidewitch starter. The tide pulls the hurt out. Heals a steady amount. |
 | **Tide Court** | Water | Strike | Ranged (fast) | 46 | 92% | 8% | 1 | Soak | 228 | 0.98s | A court of waves sits on them. |

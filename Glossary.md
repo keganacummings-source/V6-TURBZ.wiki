@@ -4,7 +4,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y)
 
-*968 terms.*
+*977 terms.*
 
 ## A
 
@@ -361,6 +361,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Classes](Classes) ([Spirit Caller](Classes#spirit-caller)) · [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Bell%20Step%22&type=wikis)
 
+### Bewilder
+
+- Spirit verse (channel, spell). Power 0, 100% accuracy. Loosen the field's grip on what is where. Foes lose the thread entirely and swing at nothing. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Bewilder%22&type=wikis)
+
 ### Big Potion
 
 - Item. The good bottle. Heals 50% of your health at once and 20% more over 8 seconds. — [Items › All items](Items#all-items)
@@ -704,6 +710,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Burning%20Edge%22&type=wikis)
 
 ## C
+
+### Call the Gale
+
+- Air verse (channel, spell). Power 0, 100% accuracy. Get a wind up that nobody stands straight in. Everything caught is thrown open; the ground is pinned under it. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Call%20the%20Gale%22&type=wikis)
 
 ### Campfire
 
@@ -1371,6 +1383,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([Dungeon rifts](Bosses-and-Dungeons#dungeon-rifts), [Dungeon layouts](Bosses-and-Dungeons#dungeon-layouts)) · [Bounties](Bounties) ([Wanted](Bounties#wanted)) · [Classes](Classes) ([Phasewalker](Classes#phasewalker), [Ruinmage](Classes#ruinmage)) · [Controls and Interface](Controls-and-Interface) ([Keyboard and mouse](Controls-and-Interface#keyboard-and-mouse), [Autoplay](Controls-and-Interface#autoplay)) · [Death and Account](Death-and-Account) ([In short](Death-and-Account#in-short), [Knock-outs (TurboHunt)](Death-and-Account#knock-outs-turbohunt)) · [Enemies](Enemies) ([Respawns and spawns](Enemies#respawns-and-spawns), [Under the hood](Enemies#under-the-hood)) · [Gear FX](Gear-FX) ([What the gene decides](Gear-FX#what-the-gene-decides), [Wings — what changed](Gear-FX#wings--what-changed)) · [Getting Started](Getting-Started) ([6. Things to try next](Getting-Started#6-things-to-try-next)) · [Hardcore Survival](Hardcore-Survival) ([Other Hardcore rules](Hardcore-Survival#other-hardcore-rules)) · [Patch Notes](Patch-Notes) ([Autoplay mines, quests and delves; quieter glued sound effects; travellers on the TURBZ wild](Patch-Notes#autoplay-mines-quests-and-delves-quieter-glued-sound-effects-travellers-on-the-turbz-wild), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes), [Dungeon layouts and TURBZ witches](Patch-Notes#dungeon-layouts-and-turbz-witches)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([The map (M)](World-and-Regions#the-map-m), [Fast travel (Hardcore)](World-and-Regions#fast-travel-hardcore), [Landmarks](World-and-Regions#landmarks))
 - *Mechanic* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dungeon%20rift%22&type=wikis)
 
+### Dust Strike
+
+- Earth verse (strike, melee). Power 48, 86% accuracy, Expose. Kick the field into the air and put your weight behind it in the same motion. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Dust%20Strike%22&type=wikis)
+
 ## E
 
 ### Earth
@@ -1413,6 +1431,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Spirit verse (strike, spell). Power 26, 98% accuracy, Expose. Veilsinger bonus. An echo of the last spell you cast, rebounding back. — [Verses › All verses](Verses#all-verses)
 - *Mentioned in:* [Classes](Classes) ([Veilsinger](Classes#veilsinger)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Echo%20Pulse%22&type=wikis)
+
+### Eclipse Cut
+
+- Void verse (strike, melee). Power 50, 88% accuracy, Gloom. Put the light out and cut while nothing can see the stroke coming. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Eclipse%20Cut%22&type=wikis)
 
 ### Eclipse Sentinel
 
@@ -2393,6 +2417,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Item. Two cuts of meat over the fire. Restores 70 hunger. — [Items › All items](Items#all-items)
 - *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Hardcore Survival](Hardcore-Survival) ([Food and water](Hardcore-Survival#food-and-water)) · [Items](Items) ([All items](Items#all-items))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Hearty%20Skewer%22&type=wikis)
+
+### Heatwave
+
+- Fire verse (channel, spell). Power 0, 100% accuracy. Thicken the air until it shimmers. Everything standing in it burns, and ice cannot keep its shape. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Heatwave%22&type=wikis)
 
 ### Held Flame
 
@@ -4212,6 +4242,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Mining blocks (TURBZ, New Texture Mode)](Gathering-and-Crafting#mining-blocks-turbz-new-texture-mode)) · [Items](Items) ([All items](Items#all-items))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Sand%22&type=wikis)
 
+### Sandstorm
+
+- Earth verse (channel, spell). Power 0, 100% accuracy. Bring the ground up into the sky. It scours what it catches and nobody can aim in it, which includes you. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Sandstorm%22&type=wikis)
+
 ### Scaling
 
 - Foes resize to your power four times a second: health in your hits, damage as a share of your health. — [Enemies › How scaling works](Enemies#how-scaling-works)
@@ -4890,6 +4926,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - *Mentioned in:* [Classes](Classes) ([Stonecaller](Classes#stonecaller)) · [Patch Notes](Patch-Notes) ([New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Class passives, Crying Girl builder, Trophy Skins, music and fixes](Patch-Notes#class-passives-crying-girl-builder-trophy-skins-music-and-fixes)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [All verses](Verses#all-verses))
 - *Class* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Stonecaller%22&type=wikis)
 
+### Storm Break
+
+- Water verse (strike, ranged). Power 44, 90% accuracy, Soak. Open with the rain and bring it down on one of them at the same time. The field turns on the backswing. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Storm%20Break%22&type=wikis)
+
 ### Storm Cleave
 
 - Electric verse (lunge, melee). Power 66, 84% accuracy, Spark. Close the gap in a bolt and cleave on arrival. The charge sparks everything near the landing. — [Verses › All verses](Verses#all-verses)
@@ -4951,6 +4993,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Void verse (channel, spell). Power 12, 100% accuracy. A bell for things that should stay buried. — [Verses › All verses](Verses#all-verses)
 - *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
 - *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Summon%20Bell%22&type=wikis)
+
+### Summon Rain
+
+- Water verse (channel, spell). Power 0, 100% accuracy. Call the weather down. Everything on the field is soaked while it lasts, you included — water runs strong in it and fire struggles to hold. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Summon%20Rain%22&type=wikis)
 
 ### Sun Pillar
 
@@ -5561,6 +5609,12 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 - Element. Strong against Spirit, Normal; weak against Light. — [Elements › Element list](Elements#element-list)
 - *Mentioned in:* [Bosses and Dungeons](Bosses-and-Dungeons) ([World bosses](Bosses-and-Dungeons#world-bosses)) · [Classes](Classes) ([Nightblade](Classes#nightblade), [Phasewalker](Classes#phasewalker), [Ruinmage](Classes#ruinmage)) · [Elements](Elements) ([Type chart](Elements#type-chart), [Element list](Elements#element-list), [Hides: magic or physical](Elements#hides-magic-or-physical)) · [Enemies](Enemies) ([By element](Enemies#by-element), [Enemy kits](Enemies#enemy-kits), [Monsters](Enemies#monsters), [Animals](Enemies#animals)) · [Gear FX](Gear-FX) ([In short](Gear-FX#in-short), [What the gene decides](Gear-FX#what-the-gene-decides), [Slot signatures](Gear-FX#slot-signatures), [Wings — what changed](Gear-FX#wings--what-changed)) · [Getting Started](Getting-Started) ([Beginner tips](Getting-Started#beginner-tips)) · [Items](Items) ([All items](Items#all-items)) · [Leveling and Skills](Leveling-and-Skills) ([Element mastery skills (11 total)](Leveling-and-Skills#element-mastery-skills-11-total)) · [Patch Notes](Patch-Notes) ([Every element can drain, mend and cleanse; auto-level verses; autoplay stops hoarding ghosts](Patch-Notes#every-element-can-drain-mend-and-cleanse-auto-level-verses-autoplay-stops-hoarding-ghosts), [New looks for the ten casters](Patch-Notes#new-looks-for-the-ten-casters), [Reaver Update — melee ignores all armor](Patch-Notes#reaver-update--melee-ignores-all-armor)) · [Races and Traits](Races-and-Traits) ([Races](Races-and-Traits#races)) · [Sets](Sets) ([Set auras](Sets#set-auras), [Vesper sets](Sets#vesper-sets), [Cinder sets](Sets#cinder-sets), [Tide sets](Sets#tide-sets), [Thorn sets](Sets#thorn-sets), [Rime sets](Sets#rime-sets)) · [Status Effects](Status-Effects) ([Under the hood](Status-Effects#under-the-hood)) · [Verses](Verses) ([The Starfall batch](Verses#the-starfall-batch), [Coverage: what every element can do](Verses#coverage-what-every-element-can-do), [All verses](Verses#all-verses)) · [World and Regions](World-and-Regions) ([Regions](World-and-Regions#regions), [Taverns](World-and-Regions#taverns), [Landmarks](World-and-Regions#landmarks), [Veilreach](World-and-Regions#veilreach))
 - *Element* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%22&type=wikis)
+
+### Void Blackout
+
+- Void verse (channel, spell). Power 0, 100% accuracy. Take the light out of the air and let what is behind it feed. Everything under it is gloomed and gnawed at. — [Verses › All verses](Verses#all-verses)
+- *Mentioned in:* [Verses](Verses) ([All verses](Verses#all-verses))
+- *Verse* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Void%20Blackout%22&type=wikis)
 
 ### Void Cantor
 
