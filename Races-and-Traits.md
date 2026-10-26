@@ -10,7 +10,7 @@ Your race comes from your class's element, and it decides which **armor sets** y
 | **Cinder** | Fire | Bloodrager, Channeler, Ronin, Embermage | Ash-court daughters. Short flame-cut hair and a hotter basic strike. |
 | **Tide** | Water | Wellspring, Corsair, Tidewitch, Crying Girl | Reach-born. Wave hair, fin-tips at the ear, brine on every lash. |
 | **Thorn** | Earth | Bulwark, Earthshaker, Stonecaller | Hollow gardeners. Braided briar, wider stance, roots that answer. |
-| **Rime** | Ice | Spellweaver, Pathfinder, Vanguard, Outrider, Songweaver, Moonhopper, Stormwitch, Frostweaver, Arcanist | March glass. Crystal bob, a cold priority, sleeps that stick. |
+| **Rime** | Ice | Spellweaver, Pathfinder, Vanguard, Outrider, Songweaver, Moonhopper, Stormwitch, Frostweaver, Arcanist, Engineer | March glass. Crystal bob, a cold priority, sleeps that stick. |
 
 Electric and Air classes count as **Rime**. Light, Spirit, Ghoul, Void and Normal classes count as **Vesper**.
 

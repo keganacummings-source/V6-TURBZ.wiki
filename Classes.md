@@ -52,7 +52,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 
 #### Bulwark
 
-*A wall that walks.* Takes less damage than anyone. Grinds Mining.
+*A wall that walks.* Takes less damage than anyone. Grinds Mining and Building.
 
 |  |  |
 | --- | --- |
@@ -63,12 +63,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Shield Wall**: Hits from foes in front of you deal 40% less damage. |
 | Gimmick (R) | Iron Bastion (R): plant the shield, take 80% less damage and send half of every blow back. |
 | Signature verse | Shield Bash |
-| Starting verses | Shield Bash, Rampart, Wall Drop, Bulwark Ward, Shield Rush, Aegis Quake, Bulwark Charge |
-| Skill aptitudes | Mining ×2.5 |
+| Starting verses | Shield Bash, Rampart, Bulwark Ward, Shield Rush |
+| Skill aptitudes | Mining ×2.5, Building ×1.7 |
 
 #### Dreadknight
 
-*Plate that hungers.* Heals by hitting. Grinds Bounty Hunting.
+*Plate that hungers.* Heals by hitting. Grinds Bounty Hunting and Skinning.
 
 |  |  |
 | --- | --- |
@@ -79,12 +79,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Grave Bargain**: Once every 90s, a killing blow leaves you at 1 health and you heal 30% over 3s. |
 | Gimmick (R) | Grave Tether (R): chain up to four foes and drink their health for 8s. |
 | Signature verse | Soul Reap |
-| Starting verses | Soul Reap, Plate Bite, Bone Ward, Grave Surge, Hunger Step, Death Knell, Marrow Cleave |
-| Skill aptitudes | Bounty Hunting ×2.5 |
+| Starting verses | Soul Reap, Plate Bite, Bone Ward, Hunger Step |
+| Skill aptitudes | Bounty Hunting ×2.5, Skinning ×1.7 |
 
 #### Vanguard
 
-*The last one standing in the line.* The deepest health pool in the veil. Grinds Survival.
+*The last one standing in the line.* The deepest health pool in the veil. Grinds Survival and Cooking.
 
 |  |  |
 | --- | --- |
@@ -95,12 +95,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Unbroken**: Below 30% health you regenerate 3% of your health every second. |
 | Gimmick (R) | Glacier Path (R): for 10s you leave a trail of ice that roots and cuts every foe that crosses it. |
 | Signature verse | Glacier Charge |
-| Starting verses | Glacier Charge, Long Winter, Ice Breath, Rime Guard, Skate, Permafrost, Avalanche |
-| Skill aptitudes | Survival ×2.5 |
+| Starting verses | Long Winter, Rime Guard, Ice Breath, Glacier Charge |
+| Skill aptitudes | Survival ×2.5, Cooking ×1.7 |
 
 #### Earthshaker
 
-*A hill with a temper.* Huge slams that hit everything close. Grinds Woodcutting.
+*A hill with a temper.* Huge slams that hit everything close. Grinds Woodcutting and Building.
 
 |  |  |
 | --- | --- |
@@ -111,12 +111,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Aftershock**: Melee hits quake the ground: every other foe within 60px takes 35% of the hit. |
 | Gimmick (R) | Meteor Leap (R): leap to your mouse and slam down, rooting everything you land near. |
 | Signature verse | Tectonic Slam |
-| Starting verses | Tectonic Slam, Hill Drop, Quake, Stone Ward, Root Step, Tectonic Fury, Boulder Toss |
-| Skill aptitudes | Woodcutting ×2.5 |
+| Starting verses | Tectonic Slam, Quake, Stone Ward, Root Step |
+| Skill aptitudes | Woodcutting ×2.5, Building ×1.8 |
 
 #### Oathkeeper
 
-*Sworn steel.* Hits back as hard as it is hit. Grinds Building.
+*Sworn steel.* Hits back as hard as it is hit. Grinds Building and Mining.
 
 |  |  |
 | --- | --- |
@@ -127,14 +127,14 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Vengeance**: After you take a hit, your next hit within 3s deals 60% more. |
 | Gimmick (R) | Oath of Retribution (R): for 6s store every blow you take (you feel half), then release it twice over. |
 | Signature verse | Judgment |
-| Starting verses | Judgment, Answer, Vow, Sworn Ward, Oath Charge, Divine Smite, Crusade |
-| Skill aptitudes | Building ×2.5 |
+| Starting verses | Judgment, Answer, Sworn Ward, Oath Charge |
+| Skill aptitudes | Building ×2.5, Mining ×1.8 |
 
 ### Bruisers
 
 #### Ironpalm
 
-*Fists tempered by a thousand mornings.* Verses come back faster than anyone's. Grinds Physical.
+*Fists tempered by a thousand mornings.* Verses come back faster than anyone's. Grinds Physical and Stamina.
 
 |  |  |
 | --- | --- |
@@ -145,12 +145,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Flowing Strikes**: Each hit has a 20% chance to reset that verse's cooldown. |
 | Gimmick (R) | Hundred Fists (R): plant your feet and strike everything around you ten times a second. |
 | Signature verse | Hundred Palm |
-| Starting verses | Hundred Palm, Palm Check, Temple Bell, Breath Roll, Iron Rush, Dragon Combo, Shockwave Palm |
-| Skill aptitudes | Physical ×2.5 |
+| Starting verses | Hundred Palm, Temple Bell, Palm Check, Breath Roll |
+| Skill aptitudes | Physical ×2.5, Stamina ×1.8 |
 
 #### Bloodrager
 
-*Pain is fuel.* The heaviest weapon hits in the veil. Grinds Skinning.
+*Pain is fuel.* The heaviest weapon hits in the veil. Grinds Skinning and Physical.
 
 |  |  |
 | --- | --- |
@@ -161,12 +161,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Hunting Cat**: A pet cat follows you and harvests trees, ore and mushrooms near you every few seconds. |
 | Gimmick (R) | Trophy Skins (R): wear the hide of a boss you have killed. Every boss slain joins your catalog. |
 | Signature verse | Rampage |
-| Starting verses | Rampage, Rage Cleave, Pain Well, Fury Dash, Blood Rush, Carnage, Skullsplitter |
-| Skill aptitudes | Skinning ×2.5 |
+| Starting verses | Rampage, Rage Cleave, Pain Well, Blood Rush |
+| Skill aptitudes | Skinning ×2.5, Physical ×1.7 |
 
 #### Corsair
 
-*Salt, steel, and a grin.* Flurries, grapples and plunder. Grinds Fishing.
+*Salt, steel, and a grin.* Flurries, grapples and plunder. Grinds Fishing and Trading.
 
 |  |  |
 | --- | --- |
@@ -177,12 +177,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Plunder**: Hits on rooted, sleeping or soaked foes deal 40% more and steal 1-4 kyo. |
 | Gimmick (R) | Grapple Hook (R): hook the spot under your mouse. A foe is yanked to you and stunned, a wall pulls you to it. |
 | Signature verse | Cutlass Flurry |
-| Starting verses | Cutlass Flurry, Low Blow, Plunder, Salt Roll, Boarding Lunge, Broadside, Riptide Slash |
-| Skill aptitudes | Fishing ×2.5 |
+| Starting verses | Cutlass Flurry, Plunder, Salt Roll, Boarding Lunge |
+| Skill aptitudes | Fishing ×2.5, Trading ×1.7 |
 
 #### Warlord
 
-*Commands the ring.* No weakness, no single strength. Grinds Physical.
+*Commands the ring.* No weakness, no single strength. Grinds Physical and Bounty Hunting.
 
 |  |  |
 | --- | --- |
@@ -193,28 +193,28 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Battle Rhythm**: Each foe within 150px gives +6% damage and -4% damage taken (up to five foes). |
 | Gimmick (R) | War Banner (R): plant a banner for 15s. Inside its ring you hit 30% harder and take 25% less. |
 | Signature verse | Rally Cry |
-| Starting verses | Rally Cry, Command Strike, Field Mend, Banner Ward, Line Charge, Warpath, Commander's Arc |
-| Skill aptitudes | Physical ×2 |
+| Starting verses | Command Strike, Rally Cry, Banner Ward, Line Charge |
+| Skill aptitudes | Physical ×2, Bounty Hunting ×1.8 |
 
 #### Nightlord
 
-*Old blood, older hunger.* Spells that drink deep. Grinds Skinning.
+*Old blood, older hunger.* Spells that drink deep. Grinds Skinning and Bounty Hunting.
 
 |  |  |
 | --- | --- |
 | Element / race | Ghoul · Vesper |
 | Role | Bruiser |
-| Buffs | +24% Arcana, +16% Lifesteal, +5% Affinity |
+| Buffs | +24% Might, +16% Lifesteal, +5% Affinity |
 | Drawbacks | -25% Recovery, -8% Guard |
 | Class passive | **Sanguine Spells**: Spells heal you for 12% of the damage they deal. |
 | Gimmick (R) | Blood Moon (R): for 8s every hit you land heals you for 40% of it, and bats lash the foes near you. |
-| Signature verse | Crimson Drain |
-| Starting verses | Crimson Drain, Drink, Deep Thirst, Vein Ward, Blood Blink, Bat Swarm, Hemorrhage |
-| Skill aptitudes | Skinning ×2 |
+| Signature verse | Fang Rend |
+| Starting verses | Fang Rend, Claw Sweep, Vein Ward, Mist Lunge |
+| Skill aptitudes | Skinning ×2, Bounty Hunting ×1.8 |
 
 #### Ronin
 
-*One draw, one cut.* Lightning-fast critical openers. Grinds Hunting.
+*One draw, one cut.* Lightning-fast critical openers. Grinds Hunting and Physical.
 
 |  |  |
 | --- | --- |
@@ -225,14 +225,30 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Iaijutsu**: Your first hit on every foe is a guaranteed crit. |
 | Gimmick (R) | Iaido Dash (R): dash in a line to your mouse and cut every foe on the path with a guaranteed crit. |
 | Signature verse | Iaido Draw |
-| Starting verses | Iaido Draw, Second Draw, Burning Edge, Sheath Dash, Draw Lunge, Crescent Moon, Eightfold Cut |
-| Skill aptitudes | Hunting ×2 |
+| Starting verses | Iaido Draw, Burning Edge, Second Draw, Sheath Dash |
+| Skill aptitudes | Hunting ×2, Physical ×1.8 |
+
+#### Engineer
+
+*Builds the thing that does the work.* Every machine she wires runs doubled. Grinds Building and Mining.
+
+|  |  |
+| --- | --- |
+| Element / race | Electric · Rime |
+| Role | Bruiser |
+| Buffs | +20% Might, +12% Haste, +10% Guard, +10% Insight, +5% Affinity, Immune to Spark |
+| Drawbacks | -20% Arcana, -8% Agility |
+| Class passive | — |
+| Gimmick (R) | Overclock (R): for 10s the whole grid runs doubled again on top of her own doubling, and the air around her arcs into anything close. |
+| Signature verse | Wrench Swing |
+| Starting verses | Wrench Swing, Piston Punch, Coolant Ward, Jet Boot |
+| Skill aptitudes | Building ×2.6, Mining ×1.9 |
 
 ### Mobilitys
 
 #### Nightblade
 
-*Gone before the blade lands.* Crits more often than any class. Grinds Evasion.
+*Gone before the blade lands.* Crits more often than any class. Grinds Evasion and Looting.
 
 |  |  |
 | --- | --- |
@@ -243,60 +259,60 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Killing Edge**: Crits deal 50% more, and every crit lets you slip the next hit that comes within 3s. |
 | Gimmick (R) | Shadow Cat (R): turn into a black cat with 4x movement speed. The first hit after you leave cat form deals double damage. |
 | Signature verse | Shadow Strike |
-| Starting verses | Shadow Strike, Throat Nick, Opening Cut, Feint, Void Roll, Thousand Cuts, Umbral Step |
-| Skill aptitudes | Evasion ×2.5 |
+| Starting verses | Opening Cut, Throat Nick, Feint, Shadow Strike |
+| Skill aptitudes | Evasion ×2.5, Looting ×1.7 |
 
 #### Outrider
 
-*Already over the next hill.* The fastest feet in the veil. Grinds Adventuring.
+*Already over the next hill.* The fastest feet in the veil. Grinds Adventuring and Wayfinding.
 
 |  |  |
 | --- | --- |
 | Element / race | Air · Rime |
 | Role | Mobility |
-| Buffs | +45% Agility, +5% Affinity, Immune to Root |
-| Drawbacks | -15% Vitality, -10% Guard |
+| Buffs | +40% Agility, +10% Might, +5% Affinity, Immune to Root |
+| Drawbacks | -18% Vitality, -12% Guard |
 | Class passive | **Slipstream**: While moving you deal 25% more damage. |
 | Gimmick (R) | Cyclone Ride (R): become a cyclone for 6s, double speed, shredding foes you pass through. |
-| Signature verse | Cyclone |
-| Starting verses | Cyclone, Tail Strike, Gust Roll, Over the Hill, Slipstream, Gale Blades, Jetstream |
-| Skill aptitudes | Adventuring ×2.5 |
+| Signature verse | Rider's Cut |
+| Starting verses | Rider's Cut, Spur Kick, Gust Roll, Slipstream |
+| Skill aptitudes | Adventuring ×2.5, Wayfinding ×1.8 |
 
 #### Seraph
 
-*Wings that cut.* Aerial blinks and mending on the wing. Grinds Wayfinding.
+*Wings that cut.* Aerial blinks and mending on the wing. Grinds Wayfinding and Adventuring.
 
 |  |  |
 | --- | --- |
 | Element / race | Light · Vesper |
 | Role | Mobility |
-| Buffs | +26% Agility, +16% Recovery, +5% Affinity, Immune to Root |
-| Drawbacks | -10% Might, -10% Guard |
+| Buffs | +26% Agility, +14% Recovery, +8% Might, +5% Affinity, Immune to Root |
+| Drawbacks | -12% Guard, -15% Arcana |
 | Class passive | **Guardian Wings**: A hit worth more than 25% of your health is halved (once every 10s). |
 | Gimmick (R) | Skyborne (R): take flight for 10s. Fly over walls and water, 60% faster, untouchable by melee. |
 | Signature verse | Wingburst |
-| Starting verses | Wingburst, Feather Cut, Sky Mend, Glide Ward, Ascent, Feather Storm, Divebomb |
-| Skill aptitudes | Wayfinding ×2.5 |
+| Starting verses | Wing Blade, Divebomb, Sky Mend, Wingburst |
+| Skill aptitudes | Wayfinding ×2.5, Adventuring ×1.8 |
 
 #### Moonhopper
 
-*Bounces off the moon.* Huge hops and flips: almost impossible to pin. Grinds Wayfinding.
+*Bounces off the moon.* Huge hops and flips: almost impossible to pin. Grinds Wayfinding and Evasion.
 
 |  |  |
 | --- | --- |
 | Element / race | Air · Rime |
 | Role | Mobility |
-| Buffs | +36% Agility, +8 crit Precision, +6% Haste, +5% Affinity, Immune to Root |
-| Drawbacks | -20% Vitality, -15% Guard |
+| Buffs | +36% Agility, +6% Might, +8 crit Precision, +6% Haste, +5% Affinity, Immune to Root |
+| Drawbacks | -24% Vitality, -17% Guard |
 | Class passive | **Lunar Grace**: 12% chance to slip any hit; after a slip your next hit is a crit. |
 | Gimmick (R) | Moon Rabbit (R): turn into a rabbit with a moon aura for 15s. Hop toward your mouse and every landing thumps the foes below. |
 | Signature verse | Moon Hop |
-| Starting verses | Moon Hop, Bounce Cut, Moon Kick, Flip, Hop Dash, Lunar Barrage, Crater Crash |
-| Skill aptitudes | Wayfinding ×2 |
+| Starting verses | Crater Crash, Moon Kick, Flip, Moon Hop |
+| Skill aptitudes | Wayfinding ×2, Evasion ×1.8 |
 
 #### Bladedancer
 
-*Every swing is a step.* Spinning melee that never stops moving. Grinds Adventuring.
+*Every swing is a step.* Spinning melee that never stops moving. Grinds Adventuring and Evasion.
 
 |  |  |
 | --- | --- |
@@ -307,14 +323,14 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Momentum**: Each hit within 2s of the last stacks +5% damage, up to +50%. |
 | Gimmick (R) | Blade Waltz (R): three blades orbit you for 8s and cut whatever they touch. |
 | Signature verse | Whirling Veil |
-| Starting verses | Whirling Veil, Step Cut, Tempo, Silk Roll, Spin Lunge, Veil Storm, Ribbon Lunge |
-| Skill aptitudes | Adventuring ×2 |
+| Starting verses | Whirling Veil, Step Cut, Tempo, Silk Roll |
+| Skill aptitudes | Adventuring ×2, Evasion ×1.8 |
 
 ### Casters
 
 #### Spellweaver
 
-*Every word is a weapon.* Crackling spells that chain between foes. Grinds Magic.
+*Every word is a weapon.* Crackling spells that chain between foes. Grinds Magic and Mana.
 
 |  |  |
 | --- | --- |
@@ -325,12 +341,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Storm Chain**: Every 4th spell you land arcs to two more foes nearby for half damage. |
 | Gimmick (R) | Overload (R): for 10s every spell forks into two extra bolts. |
 | Signature verse | Arc Bolt |
-| Starting verses | Arc Bolt, Static Needle, Weaver Lash, Storm Ward, Storm Step, Storm Lattice, Thunder Glyph |
-| Skill aptitudes | Magic ×2.5 |
+| Starting verses | Arc Bolt, Weaver Lash, Storm Ward, Storm Step |
+| Skill aptitudes | Magic ×2.5, Mana ×1.8 |
 
 #### Channeler
 
-*Holds a spell until it breaks the world.* Long channels and lingering areas. Grinds Alchemy.
+*Holds a spell until it breaks the world.* Long channels and lingering areas. Grinds Alchemy and Magic.
 
 |  |  |
 | --- | --- |
@@ -341,12 +357,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Smoulder**: Burning foes take 20% more from you, and a burning foe that dies sets the nearest foe alight. |
 | Gimmick (R) | Living Pyre (R): become a walking bonfire for 10s that burns everything close. |
 | Signature verse | Inferno |
-| Starting verses | Inferno, Held Flame, Cinder Lane, Kiln Ward, Ash Blink, Firestorm, Flame Whip |
-| Skill aptitudes | Alchemy ×2.5 |
+| Starting verses | Inferno, Cinder Lane, Kiln Ward, Ash Blink |
+| Skill aptitudes | Alchemy ×2.5, Magic ×1.8 |
 
 #### Beacon
 
-*Shows every weakness.* Beams that expose foes for sharp crits. Grinds Magic.
+*Shows every weakness.* Beams that expose foes for sharp crits. Grinds Magic and Social.
 
 |  |  |
 | --- | --- |
@@ -357,12 +373,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Searing Light**: Every hit exposes the foe; exposed foes take 15% more from you. |
 | Gimmick (R) | Sun Lance (R): hold a beam from you to your mouse for 6s that burns and exposes all it touches. |
 | Signature verse | Sunburst |
-| Starting verses | Sunburst, Reveal Beam, Noon Lance, Lantern Ward, Dawn Blink, Prism Ray, Daybreak |
-| Skill aptitudes | Magic ×2 |
+| Starting verses | Sunburst, Noon Lance, Lantern Ward, Dawn Blink |
+| Skill aptitudes | Magic ×2, Social ×1.7 |
 
 #### Phasewalker
 
-*Never where you aimed.* Casts on the move and blinks out of reach. Grinds Evasion.
+*Never where you aimed.* Casts on the move and blinks out of reach. Grinds Evasion and Wayfinding.
 
 |  |  |
 | --- | --- |
@@ -373,28 +389,28 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Rift Step**: Blink verses have no cooldown. |
 | Gimmick (R) | Rift Blink: double-click anywhere on the map to teleport there (R also blinks to your mouse). |
 | Signature verse | Abyss Rift |
-| Starting verses | Abyss Rift, The Stare, Rift Ward, Nowhere, Phase Cut, Event Horizon, Mirror Rift |
-| Skill aptitudes | Evasion ×2 |
+| Starting verses | Abyss Rift, The Stare, Rift Ward, Phase Cut |
+| Skill aptitudes | Evasion ×2, Wayfinding ×1.7 |
 
 #### Hexbinder
 
-*Signs pacts in other people's blood.* Draining hexes and summoned bells. Grinds Catching.
+*Signs pacts in other people's blood.* Draining hexes and summoned bells. Grinds Catching and Ghostkeeping.
 
 |  |  |
 | --- | --- |
 | Element / race | Spirit · Vesper |
 | Role | Caster |
-| Buffs | +26% Arcana, +8% Lifesteal, +5% Affinity |
-| Drawbacks | -15% Vitality, -15% Recovery |
+| Buffs | +22% Might, +12% Lifesteal, +6 crit Precision, +5% Affinity |
+| Drawbacks | -16% Vitality, -20% Recovery |
 | Class passive | **Lingering Hex**: Hits curse the foe with gloom; hitting a foe already in gloom heals you for 15% of the damage. |
 | Gimmick (R) | Wraith Veil (R): phase into ghost mode for 20s. You can only hurt enemy ghosts and only enemy ghosts can hurt you. |
-| Signature verse | Blood Pact |
-| Starting verses | Blood Pact, Signed Cut, Debt Ring, Hex Ward, Pact Step, Hex Chain, Voodoo Doll |
-| Skill aptitudes | Catching ×2.5 |
+| Signature verse | Hex Blade |
+| Starting verses | Hex Blade, Pact Carve, Hex Ward, Binding Lunge |
+| Skill aptitudes | Catching ×2.5, Ghostkeeping ×1.8 |
 
 #### Embermage
 
-*Lit from the inside out.* Spells that keep burning long after they land. Grinds Magic.
+*Lit from the inside out.* Spells that keep burning long after they land. Grinds Magic and Alchemy.
 
 |  |  |
 | --- | --- |
@@ -405,12 +421,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Wildfire**: Burning foes that die explode, hurting every foe within 80px. |
 | Gimmick (R) | Immolation Loop (R): for 10s every spell you land wraps the target in a second burn ring that deals 30% of the hit again over 3 seconds. Stacks. |
 | Signature verse | Ember Blast |
-| Starting verses | Ember Blast, Cinder Ward, Scorch Beam, Ash Pulse, Flash Step, Ember Mend, Pyroclasm, Fire Torrent |
-| Skill aptitudes | Magic ×2.8 |
+| Starting verses | Ember Blast, Scorch Beam, Cinder Ward, Flash Step |
+| Skill aptitudes | Magic ×2.8, Alchemy ×1.8 |
 
 #### Tidewitch
 
-*The sea comes when she calls.* Wide water spells that soak whole groups. Grinds Magic.
+*The sea comes when she calls.* Wide water spells that soak whole groups. Grinds Magic and Fishing.
 
 |  |  |
 | --- | --- |
@@ -421,12 +437,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Rising Tide**: Spells soak foes 30% of the time, and soaked foes take 25% more from your spells. |
 | Gimmick (R) | Tidal Surge (R): a wave explodes outward from your feet for 10s, knocking back and soaking every foe it crosses. Each crossing deals damage. |
 | Signature verse | Tide Crash |
-| Starting verses | Tide Crash, Salt Ward, Deluge, Tidal Mend, Current Step, Maelstrom Ring, Undertow Surge |
-| Skill aptitudes | Magic ×2.7 |
+| Starting verses | Tide Crash, Deluge, Salt Ward, Current Step |
+| Skill aptitudes | Magic ×2.7, Fishing ×1.7 |
 
 #### Stonecaller
 
-*The ground obeys.* Root spells and crushing earth magic. Grinds Magic.
+*The ground obeys.* Root spells and crushing earth magic. Grinds Magic and Mining.
 
 |  |  |
 | --- | --- |
@@ -437,12 +453,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Crushing Weight**: Rooted foes take 60% more damage from you. |
 | Gimmick (R) | Earthen Throne (R): plant yourself and call six pillars of stone in a ring around your mouse. Each pillar roots whatever it hits. |
 | Signature verse | Stone Call |
-| Starting verses | Stone Call, Earth Ward, Rock Spike, Stone Mend, Ground Step, Quake Burst, Landslide |
-| Skill aptitudes | Magic ×2.7 |
+| Starting verses | Stone Call, Rock Spike, Earth Ward, Ground Step |
+| Skill aptitudes | Magic ×2.7, Mining ×1.8 |
 
 #### Stormwitch
 
-*The wind fires when she thinks.* Rapid volley spells that blanket the air. Grinds Magic.
+*The wind fires when she thinks.* Rapid volley spells that blanket the air. Grinds Magic and Wayfinding.
 
 |  |  |
 | --- | --- |
@@ -453,12 +469,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Static Volley**: Every spell you land fires a free bolt at another foe nearby for 30%. |
 | Gimmick (R) | Storm Crown (R): for 8s air bolts fire automatically every 0.4s toward the nearest foe while you cast freely from any range. |
 | Signature verse | Storm Volley |
-| Starting verses | Storm Volley, Gale Ward, Wind Lance, Wind Mend, Gust Blink, Storm Fury, Cyclone Burst |
-| Skill aptitudes | Magic ×2.7 |
+| Starting verses | Storm Volley, Wind Lance, Gale Ward, Gust Blink |
+| Skill aptitudes | Magic ×2.7, Wayfinding ×1.7 |
 
 #### Frostweaver
 
-*Cold has a memory.* Spells that stack freeze — then shatter it for massive damage. Grinds Magic.
+*Cold has a memory.* Spells that stack freeze — then shatter it for massive damage. Grinds Magic and Survival.
 
 |  |  |
 | --- | --- |
@@ -469,12 +485,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Shatter Point**: Hitting a rooted foe breaks the ice for 80% more damage (and frees it). |
 | Gimmick (R) | Shatter (R): instantly freeze every foe near your mouse and shatter them for 3× their frozen-damage total. Crits through shatter deal 5× instead. |
 | Signature verse | Frost Weave |
-| Starting verses | Frost Weave, Ice Ward, Blizzard Needle, Frost Mend, Ice Blink, Blizzard, Glacial Burst |
-| Skill aptitudes | Magic ×2.8 |
+| Starting verses | Frost Weave, Blizzard Needle, Ice Ward, Ice Blink |
+| Skill aptitudes | Magic ×2.8, Survival ×1.7 |
 
 #### Radiant
 
-*Everything she touches is illuminated.* High-accuracy light spells — never misses, never blocked. Grinds Magic.
+*Everything she touches is illuminated.* High-accuracy light spells — never misses, never blocked. Grinds Magic and Social.
 
 |  |  |
 | --- | --- |
@@ -485,12 +501,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Perfect Aim**: Your verses never miss and cannot be dodged. |
 | Gimmick (R) | Luminary (R): for 10s all your spells pierce ward shields and hit twice — once as light, once as the target type's weakness. |
 | Signature verse | Radiant Burst |
-| Starting verses | Radiant Burst, Light Ward, Solar Beam, Light Mend, Dawn Step, Nova Lance, Sunstorm |
-| Skill aptitudes | Magic ×2.9 |
+| Starting verses | Radiant Burst, Solar Beam, Light Ward, Dawn Step |
+| Skill aptitudes | Magic ×2.9, Social ×1.7 |
 
 #### Gravemage
 
-*Spells written on the inside of coffin lids.* Curses that devour health over time. Grinds Magic.
+*Spells written on the inside of coffin lids.* Curses that devour health over time. Grinds Magic and Ghostkeeping.
 
 |  |  |
 | --- | --- |
@@ -501,12 +517,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Soul Harvest**: Each kill within 8s of the last stacks +8% damage, up to six stacks. |
 | Gimmick (R) | Grave Hunger (R): for 10s every active curse on any foe siphons 6% of their max health per second and returns half to you. |
 | Signature verse | Grave Curse |
-| Starting verses | Grave Curse, Crypt Ward, Death Pulse, Grave Mend, Shadow Step, Death Storm, Curse Cascade |
-| Skill aptitudes | Magic ×2.8 |
+| Starting verses | Grave Curse, Death Pulse, Crypt Ward, Shadow Step |
+| Skill aptitudes | Magic ×2.8, Ghostkeeping ×1.8 |
 
 #### Arcanist
 
-*Melee is beneath them.* Every move is a spell, with the second-highest Arcana in the veil. Mana regenerates faster than anyone. Grinds Magic.
+*Melee is beneath them.* Every move is a spell, with the second-highest Arcana in the veil. Mana regenerates faster than anyone. Grinds Magic and Mana.
 
 |  |  |
 | --- | --- |
@@ -517,12 +533,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Mana Font**: Spells cool down 15% faster and cost half the mana (TURBZ). |
 | Gimmick (R) | Arcane Font (R): for 12s all spell cooldowns drain to zero and mana costs drop by half. Landing a spell restores 15 mana. |
 | Signature verse | Arc Prism |
-| Starting verses | Arc Prism, Mana Veil, Ley Beam, Spell Pulse, Arc Blink, Overcharge, Mana Flood |
-| Skill aptitudes | Magic ×3 |
+| Starting verses | Arc Prism, Ley Beam, Mana Veil, Arc Blink |
+| Skill aptitudes | Magic ×3, Mana ×2.4 |
 
 #### Ruinmage
 
-*Casts things that should not be cast.* The most Arcana and the thinnest health in the veil: the single heaviest spell hits. One massive ruin every fight. Grinds Magic.
+*Casts things that should not be cast.* The most Arcana and the thinnest health in the veil: the single heaviest spell hits. One massive ruin every fight. Grinds Magic and Evasion.
 
 |  |  |
 | --- | --- |
@@ -533,12 +549,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Gathering Ruin**: Every 12s, your next spell deals triple damage. |
 | Gimmick (R) | Cataclysm (R): load every ounce of mana into one point under your mouse. The bigger the mana pool spent, the wider the blast. |
 | Signature verse | Ruin Strike |
-| Starting verses | Ruin Strike, Dark Ward, Void Crack, Abyss Drain, Rift Slip, Annihilate, Curse Drain |
-| Skill aptitudes | Magic ×2.8 |
+| Starting verses | Ruin Strike, Void Crack, Dark Ward, Rift Slip |
+| Skill aptitudes | Magic ×2.8, Evasion ×1.6 |
 
 #### Veilsinger
 
-*One spell calls the next.* Each spell cast reduces the cooldown of the next. Grinds Magic.
+*One spell calls the next.* Each spell cast reduces the cooldown of the next. Grinds Magic and Ghostkeeping.
 
 |  |  |
 | --- | --- |
@@ -549,14 +565,14 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Harmonics**: Each spell you land cuts 0.4s off your other verses' cooldowns. |
 | Gimmick (R) | Resonant Verse (R): for 10s landing any spell immediately readies your two longest-cooldown spells and amplifies their next hit by 40%. |
 | Signature verse | Veil Song |
-| Starting verses | Veil Song, Spirit Mend, Veil Ward, Harmony Strike, Ghost Step, Final Crescendo, Echo Pulse |
-| Skill aptitudes | Magic ×2.6 |
+| Starting verses | Veil Song, Harmony Strike, Veil Ward, Ghost Step |
+| Skill aptitudes | Magic ×2.6, Ghostkeeping ×1.9 |
 
 ### Supports
 
 #### Spirit Caller
 
-*Keeps a choir of the dead at their heel.* Six spirits out at once. Grinds Ghostkeeping.
+*Keeps a choir of the dead at their heel.* Six spirits out at once. Grinds Ghostkeeping and Catching.
 
 |  |  |
 | --- | --- |
@@ -567,12 +583,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Choir of Six**: Six spirits can follow you at once instead of three. |
 | Gimmick (R) | Choir Lead (R): an aura that makes your spirits follow your mouse and pulse the foes they touch. |
 | Signature verse | Soul Mend |
-| Starting verses | Soul Mend, Choir Pull, Sixfold Ring, Grave Ward, Bell Step, Requiem, Soul Weave |
-| Skill aptitudes | Ghostkeeping ×2.6 |
+| Starting verses | Choir Pull, Sixfold Ring, Soul Mend, Bell Step |
+| Skill aptitudes | Ghostkeeping ×2.6, Catching ×1.8 |
 
 #### Wellspring
 
-*Never runs dry.* Recovers between fights faster than anyone. Grinds Survival.
+*Never runs dry.* Recovers between fights faster than anyone. Grinds Survival and Fishing.
 
 |  |  |
 | --- | --- |
@@ -583,12 +599,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Tidal Rest**: Out of combat you heal 5% of your health every second. |
 | Gimmick (R) | Tide Pool (R): open a healing pool at your mouse. You mend inside it, foes are soaked. |
 | Signature verse | Maelstrom |
-| Starting verses | Maelstrom, Spring Well, Spring Mend, Brine Ward, Tide Step, Tsunami, Whirlpool |
-| Skill aptitudes | Survival ×2 |
+| Starting verses | Maelstrom, Spring Well, Spring Mend, Tide Step |
+| Skill aptitudes | Survival ×2, Fishing ×1.8 |
 
 #### Absolver
 
-*Forgives, then mends.* The strongest heals in the veil. Grinds Social.
+*Forgives, then mends.* The strongest heals in the veil. Grinds Social and Shroom.
 
 |  |  |
 | --- | --- |
@@ -599,28 +615,28 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Absolution**: Every kill heals you and every spirit with you for 10% of their health. |
 | Gimmick (R) | Halo of Mercy (R): for 8s you cannot fall below 1 health and half of every hit heals you instead. |
 | Signature verse | Absolution |
-| Starting verses | Absolution, Forgiven, Full Grace, Mercy Ward, Pilgrim Step, Sanctuary, Judgment Bell |
-| Skill aptitudes | Social ×2.5 |
+| Starting verses | Absolution, Forgiven, Mercy Ward, Pilgrim Step |
+| Skill aptitudes | Social ×2.5, Shroom ×1.6 |
 
 #### Vigilant
 
-*Keeps the night watch.* Wards, fear and protective chants. Grinds Shroom.
+*Keeps the night watch.* Wards, fear and protective chants. Grinds Shroom and Survival.
 
 |  |  |
 | --- | --- |
 | Element / race | Spirit · Vesper |
 | Role | Support |
-| Buffs | +24% Guard, +12% Recovery, +5% Affinity, Immune to Sleep |
-| Drawbacks | -5% Agility, -4 crit Precision |
+| Buffs | +24% Guard, +10% Might, +10% Recovery, +5% Affinity, Immune to Sleep |
+| Drawbacks | -8% Agility, -4 crit Precision, -5% Arcana |
 | Class passive | **Watchful Ward**: Every 8s a ward forms that blocks the next hit completely. |
 | Gimmick (R) | Night Watch Lantern (R): set a lantern at your mouse that terrifies and burns foes for 12s. |
-| Signature verse | Vigil Ward |
-| Starting verses | Vigil Ward, Watch Mend, Lantern Ring, Night Watch, Fear Step, Warding Circle, Sentinel Shot |
-| Skill aptitudes | Shroom ×2.5 |
+| Signature verse | Lantern Haft |
+| Starting verses | Lantern Haft, Night Watch, Watch Mend, Vigil Step |
+| Skill aptitudes | Shroom ×2.5, Survival ×1.7 |
 
 #### Coinmaster
 
-*Every fight is a deal.* Kills pay far more kyo. Grinds Trading.
+*Every fight is a deal.* Kills pay far more kyo. Grinds Trading and Looting.
 
 |  |  |
 | --- | --- |
@@ -631,12 +647,12 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Golden Touch**: Every kill pays a bonus of 5% of the kyo you carry (up to 200). |
 | Gimmick (R) | Coin Rain (R): rain coins on the spot under your mouse. The more kyo you carry, the harder they hit. |
 | Signature verse | Gilded Toss |
-| Starting verses | Gilded Toss, Odds Mark, Interest, Deal Dash, Purse Hook, Jackpot, Gold Rush |
-| Skill aptitudes | Trading ×2.6 |
+| Starting verses | Gilded Toss, Interest, Odds Mark, Deal Dash |
+| Skill aptitudes | Trading ×2.6, Looting ×1.8 |
 
 #### Songweaver
 
-*A tune that bends the fight.* Learns from every fight: the most XP in the veil. Grinds Cooking.
+*A tune that bends the fight.* Learns from every fight: the most XP in the veil. Grinds Cooking and Social.
 
 |  |  |
 | --- | --- |
@@ -647,28 +663,28 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Ballad of Ten**: Every 10th kill resets every verse cooldown. |
 | Gimmick (R) | Tempo Shift (R): for 8s foes near you stagger in place while your verses come back twice as fast. |
 | Signature verse | Dread Ballad |
-| Starting verses | Dread Ballad, Verse Hook, Rest Note, Chorus, Dance Step, Crescendo, Lullaby |
-| Skill aptitudes | Cooking ×2.5 |
+| Starting verses | Dread Ballad, Verse Hook, Rest Note, Dance Step |
+| Skill aptitudes | Cooking ×2.5, Social ×1.8 |
 
 #### Sovereign
 
-*Crowned by the veil.* Decrees that silence, and a royal purse. Grinds Looting.
+*Crowned by the veil.* Decrees that silence, and a royal purse. Grinds Looting and Trading.
 
 |  |  |
 | --- | --- |
 | Element / race | Light · Vesper |
 | Role | Support |
-| Buffs | +20% Fortune, +20% Insight, +12% Guard, +10% Vitality, +5% Affinity, Immune to Silence |
-| Drawbacks | -15% Agility, -5% Haste |
+| Buffs | +20% Fortune, +18% Insight, +12% Might, +12% Guard, +8% Vitality, +5% Affinity, Immune to Silence |
+| Drawbacks | -18% Agility, -10% Haste |
 | Class passive | **Royal Guard**: Your spirits deal 35% more damage. |
 | Gimmick (R) | Royal Decree (R): every foe near you kneels (sleeps) and takes 30% more damage for 6s. |
-| Signature verse | Royal Decree |
-| Starting verses | Royal Decree, Edict, Levy, Crown Ward, Court Step, Crownfall, Royal Guard |
-| Skill aptitudes | Looting ×2.5 |
+| Signature verse | Scepter Blow |
+| Starting verses | Scepter Blow, Regal Cleave, Crown Ward, Court Step |
+| Skill aptitudes | Looting ×2.5, Trading ×1.8 |
 
 #### Crying Girl
 
-*Every tear is a choice.* Builds her own loadout from every perk in the veil. Grinds Social.
+*Every tear is a choice.* Builds her own loadout from every perk in the veil. Grinds Social and Magic.
 
 |  |  |
 | --- | --- |
@@ -679,14 +695,14 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | Borrows up to 2 passives from other classes (picked in her builder) |
 | Gimmick (R) | Tearstorm (R): a weeping storm follows her for 12s, soaking and cutting foes and mending her for each one it hits. Fully custom: choose her element, role, fight style and stat lean, then pick any 4 perks from the full pool. |
 | Signature verse | Tear Lance |
-| Starting verses | Tear Lance, Sob Wave, Sorrow Mend, Puddle Step, Monsoon, Weeping Blade, Heartbreak |
-| Skill aptitudes | Social ×2 |
+| Starting verses | Tear Lance, Sob Wave, Sorrow Mend, Puddle Step |
+| Skill aptitudes | Social ×2, Magic ×1.6 |
 
 ### Marksmans
 
 #### Pathfinder
 
-*Reads the wind, then the throat.* Long-range volleys that land true. Grinds Hunting.
+*Reads the wind, then the throat.* Long-range volleys that land true. Grinds Hunting and Skinning.
 
 |  |  |
 | --- | --- |
@@ -697,8 +713,8 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Class passive | **Hybrid Arrows**: Every verse deals half physical and half magic damage: armor, spell resistance and element immunity only stop their own half. |
 | Gimmick (R) | Hawk Volley (R): for 8s an arrow flies every half second at the foe nearest your mouse. |
 | Signature verse | Piercing Volley |
-| Starting verses | Piercing Volley, Wind Pin, Marking Flare, Crow Shot, Range Step, Storm Volley, Hunter's Trap |
-| Skill aptitudes | Hunting ×2.5 |
+| Starting verses | Piercing Volley, Crow Shot, Marking Flare, Range Step |
+| Skill aptitudes | Hunting ×2.5, Skinning ×1.8 |
 
 
 ## Starter sets per class

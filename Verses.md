@@ -243,7 +243,9 @@ if everything is capped the points stay in your pocket.
 | **Reed Lunge** | Air | Lunge | Melee | 26 | 90% | 12% | 2 | — | 64 | 0.54s | Dash in, nick, spring back. It can snag. |
 | **Reed Slash** | Air | Strike | Melee | 34 | 98% | 20% | 3 | — | 60 | 0.55s | A whip-fast cut. Always first. |
 | **Rest Note** | Air | Heal | Spell | 32 | 100% | 0% | 2 | Mend | 40 | 3.2s | Songweaver starter. The quiet bar. It mends. |
+| **Rider's Cut** | Air | Strike | Melee | 38 | 96% | 18% | 2 | — | 48 | 0.65s | Outrider starter. Taken at full tilt, without breaking stride. |
 | **Slipstream** | Air | Dash | Melee | 12 | 100% | 12% | 3 | — | 40 | 1.6s | Outrider starter. Dash on the slipstream and nick what you pass. |
+| **Spur Kick** | Air | Lunge | Melee | 34 | 92% | 12% | 1 | Expose | 64 | 0.68s | Outrider starter. Close the gap with a heel and leave them open. |
 | **Storm Fury** | Air | Channel | Spell | 24 | 98% | 10% | 1 | — | 172 | 1.25s | Stormwitch bonus. Unleash a storm — eight bolts in two seconds, sweeping across the field. |
 | **Storm Volley** | Air | Strike | Ranged (long) | 30 | 92% | 12% | 1 | — | 289 | 0.8s | Six arrows in a fan; the far ones still bite. |
 | **Storm Volley** | Air | Strike | Spell | 36 | 96% | 12% | 1 | — | 174 | 1.17s | Stormwitch signature. Three air bolts fired in a rapid spread. |
@@ -304,13 +306,16 @@ if everything is capped the points stay in your pocket.
 | **Arc Prism** | Electric | Strike | Spell | 52 | 96% | 14% | 1 | Spark | 205 | 1.41s | Arcanist signature. A prism that splits and forks across three paths. |
 | **Arc Step** | Electric | Dash | Melee | 0 | 100% | 0% | 5 | — | 40 | 1.6s | Jump the gap the way a spark does: along the shortest path, whether or not it is dignified. |
 | **Chain Bolt** | Electric | Strike | Spell | 38 | 95% | 10% | 2 | Spark | 203 | 1.1s | A bolt that leaps to three more foes, weaker each jump. |
+| **Coolant Ward** | Electric | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Engineer starter. Vent the coolant line across the plating. The next hit meets a cold wall. |
 | **Discharge** | Electric | Heal | Spell | 0 | 100% | 0% | 4 | Cleanse | 40 | 3.2s | Dump the whole charge at once. Everything riding on it goes with it. |
 | **Earthing Roll** | Electric | Roll | Melee | 0 | 100% | 0% | 5 | — | 64 | 2.6s | Go to ground before it reaches you, and let the ground have it instead. |
 | **Grave Jolt** | Electric | Strike | Ranged (volley) | 36 | 97% | 12% | 3 | Spark | 170 | 0.71s | A precise electrical jab. |
+| **Jet Boot** | Electric | Lunge | Melee | 30 | 92% | 10% | 1 | Spark | 64 | 0.64s | Engineer starter. Boots fire once, hard, and you are standing in their guard. |
 | **Ley Beam** | Electric | Channel | Spell | 44 | 92% | 10% | 1 | Spark | 201 | 1.63s | Arcanist starter. A sustained electric beam. Each moment it holds, the damage climbs. |
 | **Mana Flood** | Electric | Channel | Spell | 24 | 98% | 6% | 1 | Spark | 191 | 1.25s | Arcanist bonus. Spend mana freely: a rapid torrent of bolts for 2 seconds. |
 | **Mana Veil** | Electric | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Arcanist starter. Wraps a shell of condensed mana around the body. |
 | **Overcharge** | Electric | Heavy | Spell | 58 | 88% | 18% | 0 | Spark | 171 | 2.03s | Arcanist bonus. Build up charge and release it — the delayed hit lands twice as hard. |
+| **Piston Punch** | Electric | Heavy | Melee | 68 | 84% | 14% | 0 | Spark | 54 | 2.22s | Engineer starter. A gauntlet with one job, done all at once. |
 | **Pulse Mend** | Electric | Heal | Spell | 0 | 100% | 0% | 3 | Mend | 40 | 3.2s | Restart the heart of it. A shock given deliberately, for once. |
 | **Spark Haste** | Electric | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Lightning in the witch's heels. |
 | **Spark Jab** | Electric | Strike | Melee | 32 | 98% | 14% | 3 | Spark | 40 | 0.53s | A knuckle full of static. |
@@ -326,6 +331,7 @@ if everything is capped the points stay in your pocket.
 | **Thunder Glyph** | Electric | Channel | Spell | 62 | 86% | 10% | 0 | Spark | 174 | 2.11s | Draw a glyph and let it strike four times. |
 | **Time Wisp** | Electric | Strike | Ranged (volley) | 0 | 100% | 0% | 3 | — | 175 | 0.31s | Winds the witch's verses forward: every cooldown 1.5 s shorter. |
 | **Weaver Lash** | Electric | Strike | Spell | 46 | 92% | 14% | 1 | Spark | 279 | 1.32s | Spellweaver starter. A lash that jumps to one more foe. |
+| **Wrench Swing** | Electric | Strike | Melee | 40 | 96% | 12% | 2 | Spark | 48 | 0.67s | Engineer signature. A heavy spanner with a live lead taped to it. Not to code. |
 | **Ash Blink** | Fire | Blink | Spell | 14 | 100% | 8% | 3 | Burn | 185 | 0.63s | Channeler starter. Leave as ash and arrive as fire. |
 | **Ash Counter** | Fire | Strike | Ranged (fast) | 28 | 94% | 14% | 2 | Burn | 185 | 0.7s | A cinder flicked back. Small, mean, unreliable. |
 | **Ash Maul** | Fire | Heavy | Melee | 74 | 80% | 10% | 0 | Burn | 64 | 2.33s | A hammer packed with embers. It lands like a verdict. |
@@ -386,6 +392,7 @@ if everything is capped the points stay in your pocket.
 | **Blood Step** | Ghoul | Blink | Melee | 20 | 92% | 14% | 2 | Leech | 64 | 0.49s | Step through them and keep a drop. |
 | **Bone Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Dreadknight starter. Ribs lock across the next hit. |
 | **Carrion Rend** | Ghoul | Strike | Melee | 40 | 94% | 20% | 2 | Leech | 48 | 0.67s | Claws that remember the last meal. |
+| **Claw Sweep** | Ghoul | Heavy | Melee | 66 | 84% | 12% | 0 | Leech | 56 | 2.18s | Nightlord starter. A wide opening of the ribs. Neighbours get the spray. |
 | **Crimson Drain** | Ghoul | Strike | Spell | 48 | 94% | 10% | 1 | Leech | 170 | 1.35s | Nightlord signature. Pull their blood across the air. |
 | **Crypt Ward** | Ghoul | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Gravemage starter. A shield woven from the boundary between living and dead. |
 | **Curse Cascade** | Ghoul | Channel | Spell | 22 | 96% | 8% | 1 | Gloom | 155 | 1.21s | Gravemage bonus. Curses cascade — each hit jumps to a new target. |
@@ -395,6 +402,7 @@ if everything is capped the points stay in your pocket.
 | **Deep Thirst** | Ghoul | Channel | Spell | 62 | 84% | 10% | 0 | Leech | 114 | 2.11s | Nightlord starter. Hold the thirst until it is a river. |
 | **Double Rake** | Ghoul | Strike | Melee | 36 | 98% | 12% | 2 | Leech | 44 | 0.63s | Two drags of the claws. The second follows a heartbeat later. |
 | **Drink** | Ghoul | Strike | Spell | 42 | 92% | 12% | 1 | Leech | 181 | 1.26s | Nightlord starter. A short drink across the air. |
+| **Fang Rend** | Ghoul | Strike | Melee | 44 | 94% | 14% | 1 | Leech | 46 | 0.77s | Nightlord starter. Teeth first, questions later. What it takes, you keep. |
 | **Ghost Pact** | Ghoul | Strike | Ranged (fast) | 0 | 100% | 0% | 2 | — | 196 | 0.39s | For six seconds the witch's hits drink a tenth of what they deal. |
 | **Ghoul Gift** | Ghoul | Heal | Spell | 16 | 100% | 0% | 1 | Mend | 40 | 3.2s | A sip of stolen life, offered back. |
 | **Ghoul Maw** | Ghoul | Strike | Melee | 48 | 90% | 16% | 1 | Leech | 44 | 0.8s | Teeth first, manners never. |
@@ -408,6 +416,7 @@ if everything is capped the points stay in your pocket.
 | **Hunger Step** | Ghoul | Lunge | Melee | 28 | 92% | 14% | 2 | Leech | 64 | 0.56s | Dreadknight starter. Step in and take a mouthful. |
 | **Marrow Cleave** | Ghoul | Heavy | Melee | 72 | 84% | 12% | 0 | Leech | 62 | 2.29s | A slow cleave that drinks from everyone it touches. |
 | **Marrow Comet** | Ghoul | Channel | Spell | 62 | 82% | 14% | 0 | Leech | 183 | 2.11s | A rib torn into a comet. |
+| **Mist Lunge** | Ghoul | Lunge | Melee | 32 | 90% | 18% | 2 | Leech | 64 | 0.6s | Nightlord starter. Go to mist, arrive as a mouth. |
 | **Plate Bite** | Ghoul | Strike | Melee | 42 | 92% | 12% | 1 | Leech | 48 | 0.75s | Dreadknight starter. The plate bites, and you drink. |
 | **Play Dead** | Ghoul | Roll | Melee | 0 | 100% | 0% | 5 | — | 64 | 2.6s | Drop. Be uninteresting. It works more often than it has any right to. |
 | **Purge** | Ghoul | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | Bring it up, be rid of it, carry on. The ghoul way is not a dignified one. |
@@ -495,10 +504,12 @@ if everything is capped the points stay in your pocket.
 | **Prism Bloom** | Light | Strike | Spell | 38 | 98% | 16% | 2 | Expose | 209 | 1.1s | Shards of light unfold like petals and open their guard. |
 | **Prism Ray** | Light | Strike | Spell | 40 | 96% | 18% | 1 | Expose | 230 | 1.23s | A ray that splits through a prism to four more foes. |
 | **Radiant Burst** | Light | Strike | Spell | 52 | 100% | 16% | 1 | Expose | 268 | 1.41s | Radiant signature. A burst of pure light — never misses, always exposes. |
+| **Regal Cleave** | Light | Heavy | Melee | 70 | 84% | 14% | 0 | Expose | 58 | 2.26s | Sovereign starter. One stroke, delivered as a sentence. |
 | **Reveal Beam** | Light | Strike | Spell | 34 | 98% | 10% | 2 | Expose | 191 | 1.04s | Beacon starter. A beam that shows the gap. |
 | **Royal Guard** | Light | Strike | Spell | 30 | 100% | 6% | 1 | Expose | 253 | 1.08s | Phantom guards strike every foe near the throne. |
 | **Royal Procession** | Light | Surge | Melee | 0 | 100% | 0% | 3 | — | 40 | 8s | Make way. Faster stride for four seconds. |
 | **Sanctuary** | Light | Heal | Spell | 44 | 100% | 0% | 2 | Mend | 40 | 3.2s | A long mend that keeps knitting after the prayer. |
+| **Scepter Blow** | Light | Strike | Melee | 40 | 94% | 12% | 1 | Expose | 50 | 0.73s | Sovereign starter. The scepter is not ceremonial. It has a weight to it. |
 | **Sky Mend** | Light | Heal | Spell | 28 | 100% | 0% | 2 | Mend | 40 | 3.2s | Seraph starter. Mend on the wing. |
 | **Smiting Rod** | Light | Heavy | Melee | 70 | 84% | 12% | 0 | Expose | 60 | 2.26s | A sentence carried out with a rod. |
 | **Solar Beam** | Light | Channel | Spell | 42 | 100% | 12% | 1 | Expose | 196 | 1.59s | Radiant starter. A steady beam of light that exposes everything it touches. |
@@ -510,6 +521,7 @@ if everything is capped the points stay in your pocket.
 | **Tithe of Noon** | Light | Strike | Ranged (volley) | 42 | 95% | 10% | 1 | Leech | 152 | 0.94s | Light gives freely and takes the same way. What it draws out of them it carries straight back. |
 | **Unhex** | Light | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | Pull a hex off the witch. |
 | **Vow** | Light | Heavy | Melee | 68 | 82% | 12% | 0 | Expose | 60 | 2.22s | Oathkeeper starter. The vow, spoken with steel. |
+| **Wing Blade** | Light | Strike | Melee | 40 | 94% | 16% | 1 | Expose | 50 | 0.73s | Seraph starter. The leading edge of a wing, drawn across the throat on the way past. |
 | **Wingburst** | Light | Blink | Melee | 30 | 96% | 14% | 3 | — | 64 | 0.51s | Seraph signature. Fly to them on a burst of feathers. |
 | **Banner Ward** | Normal | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Warlord starter. The banner takes the hit. |
 | **Bone Boomerang** | Normal | Strike | Ranged (fast) | 30 | 96% | 12% | 2 | Spark | 183 | 0.72s | A thrown rib that rattles back to your hand. |
@@ -554,6 +566,7 @@ if everything is capped the points stay in your pocket.
 | **Absolve** | Spirit | Heal | Spell | 0 | 100% | 0% | 3 | Cleanse | 40 | 3.2s | The dead have heard worse. They take it off you without comment. |
 | **Bell Step** | Spirit | Blink | Spell | 12 | 100% | 8% | 3 | — | 239 | 0.6s | Spirit Caller starter. A bell, and you are somewhere else. |
 | **Bewilder** | Spirit | Channel | Spell | 0 | 100% | 0% | 3 | — | 145 | 0.53s | Loosen the field's grip on what is where. Foes lose the thread entirely and swing at nothing. |
+| **Binding Lunge** | Spirit | Lunge | Melee | 30 | 90% | 12% | 1 | Root | 64 | 0.64s | Hexbinder starter. Close the distance and knot them to the spot. |
 | **Blood Pact** | Spirit | Channel | Spell | 60 | 88% | 12% | 0 | Leech | 190 | 2.07s | Hexbinder signature. A signed curse that pays you back. |
 | **Choir Pull** | Spirit | Strike | Spell | 36 | 94% | 8% | 1 | Leech | 241 | 1.17s | Spirit Caller starter. The choir takes a sip and hands it back. |
 | **Debt Ring** | Spirit | Strike | Spell | 26 | 100% | 8% | 1 | Gloom | 247 | 1.02s | Hexbinder starter. Everyone near you owes a little life. |
@@ -567,13 +580,16 @@ if everything is capped the points stay in your pocket.
 | **Grave Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Spirit Caller starter. The dead stand between you and the blow. |
 | **Grave Whisper** | Spirit | Strike | Ranged (long) | 30 | 100% | 6% | 3 | Gloom | 304 | 0.64s | A low chill. |
 | **Harmony Strike** | Spirit | Strike | Spell | 36 | 96% | 10% | 1 | Expose | 174 | 1.17s | Veilsinger starter. Three ascending notes, each one louder than the last. |
+| **Hex Blade** | Spirit | Strike | Melee | 42 | 94% | 14% | 1 | Leech | 46 | 0.75s | Hexbinder starter. The sigil is cut into them, not drawn in the air. |
 | **Hex Chain** | Spirit | Strike | Spell | 36 | 94% | 10% | 1 | Leech | 168 | 1.17s | A cursed chain that binds four foes together. |
 | **Hex Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Hexbinder starter. The hex sits on the next blow instead. |
 | **Keen Whisper** | Spirit | Surge | Melee | 0 | 100% | 0% | 2 | Expose | 40 | 8s | Sharpen the witch's next cuts. |
+| **Lantern Haft** | Spirit | Strike | Melee | 36 | 96% | 10% | 2 | Gloom | 48 | 0.63s | Vigilant starter. The watch does not only hold the light up. Sometimes it swings it. |
 | **Lantern Ring** | Spirit | Strike | Spell | 28 | 100% | 6% | 1 | Gloom | 255 | 1.05s | Vigilant starter. Fear rolls out in a ring. |
 | **Night Bite** | Spirit | Strike | Melee | 52 | 86% | 18% | 1 | Leech | 52 | 0.84s | Teeth with a receipt. |
 | **Night Watch** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vigilant starter. The watch takes the hit. |
 | **Pack Fear** | Spirit | Strike | Ranged (fast) | 18 | 100% | 4% | 2 | Gloom | 205 | 0.59s | The ring flinches. Little damage, long chill. |
+| **Pact Carve** | Spirit | Heavy | Melee | 62 | 86% | 12% | 0 | Leech | 54 | 2.11s | Hexbinder starter. The whole clause, in one stroke. It costs them more than you. |
 | **Pact Step** | Spirit | Blink | Spell | 16 | 96% | 12% | 3 | Leech | 199 | 0.66s | Hexbinder starter. Step through the pact and take a drop. |
 | **Phantom Hands** | Spirit | Strike | Spell | 44 | 94% | 10% | 1 | Leech | 188 | 1.29s | The dead reach up through the floor and take a sip. |
 | **Requiem** | Spirit | Strike | Spell | 40 | 96% | 8% | 1 | Gloom | 104 | 1.23s | The choir sings in a ring, then sings again. |
@@ -597,6 +613,7 @@ if everything is capped the points stay in your pocket.
 | **Veil Song** | Spirit | Strike | Spell | 46 | 94% | 12% | 1 | Expose | 284 | 1.32s | Veilsinger signature. A resonant note that bounces between nearby foes. |
 | **Veil Storm** | Spirit | Strike | Melee | 26 | 98% | 16% | 2 | Gloom | 50 | 0.54s | A spinning storm of silk and steel, six cuts around you. |
 | **Veil Ward** | Spirit | Ward | Spell | 0 | 100% | 0% | 3 | Shell | 40 | 5.5s | Veilsinger starter. A ward woven from the edge of the veil. |
+| **Vigil Step** | Spirit | Lunge | Melee | 28 | 92% | 10% | 1 | Gloom | 64 | 0.62s | Vigilant starter. Step into the dark where it is thickest and plant the lantern there. |
 | **Vigil Ward** | Spirit | Ward | Spell | 10 | 100% | 0% | 3 | Shell | 40 | 5.5s | Vigilant signature. Spirits stand guard for three seconds. |
 | **Voodoo Doll** | Spirit | Strike | Spell | 24 | 100% | 8% | 1 | Gloom | 233 | 0.99s | Pins in the doll, one at a time. |
 | **Warding Circle** | Spirit | Strike | Spell | 30 | 100% | 6% | 1 | Gloom | 290 | 1.08s | A circle of lanterns that frightens and then flares. |
