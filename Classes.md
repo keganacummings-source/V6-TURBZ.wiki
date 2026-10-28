@@ -238,7 +238,7 @@ Aptitudes multiply the experience you earn in a skill. ×1.5 Hunting means every
 | Role | Bruiser |
 | Buffs | +20% Might, +12% Haste, +10% Guard, +10% Insight, +5% Affinity, Immune to Spark |
 | Drawbacks | -20% Arcana, -8% Agility |
-| Class passive | — |
+| Class passive | **Powered Hands**: Every powered machine you wire runs doubled — batteries, generators, duplicators and the XP Producer — and the work they finish hands you experience. |
 | Gimmick (R) | Overclock (R): for 10s the whole grid runs doubled again on top of her own doubling, and the air around her arcs into anything close. |
 | Signature verse | Wrench Swing |
 | Starting verses | Wrench Swing, Piston Punch, Coolant Ward, Jet Boot |

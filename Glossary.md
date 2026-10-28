@@ -6044,7 +6044,7 @@ Every term in TURBZ, what it means, and **every place in this wiki that mentions
 ### Wire
 
 - Item. Carries Power. Craft one from a Rock Ore at a campfire, then place it in build mode to link a Generator, Batteries, and machines. — [Items › All items](Items#all-items)
-- *Mentioned in:* [Gathering and Crafting](Gathering-and-Crafting) ([Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Tile Builder rebuild, power block art, Mining XP (TURBZ, New Texture Mode)](Patch-Notes#tile-builder-rebuild-power-block-art-mining-xp-turbz-new-texture-mode), [Duplicator (TURBZ, New Texture Mode)](Patch-Notes#duplicator-turbz-new-texture-mode))
+- *Mentioned in:* [Classes](Classes) ([Engineer](Classes#engineer)) · [Gathering and Crafting](Gathering-and-Crafting) ([Campfire recipes (Hardcore)](Gathering-and-Crafting#campfire-recipes-hardcore)) · [Items](Items) ([All items](Items#all-items)) · [Patch Notes](Patch-Notes) ([Tile Builder rebuild, power block art, Mining XP (TURBZ, New Texture Mode)](Patch-Notes#tile-builder-rebuild-power-block-art-mining-xp-turbz-new-texture-mode), [Duplicator (TURBZ, New Texture Mode)](Patch-Notes#duplicator-turbz-new-texture-mode))
 - *Item* · [search everywhere](https://github.com/keganacummings-source/V6-TURBZ/search?q=%22Wire%22&type=wikis)
 
 ### Wisp Bloom
