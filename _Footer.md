@@ -1,1 +1,1 @@
-*Built from the game's own data on 2026-10-29 (commit `3c531b4`). Tables update automatically every time the game changes. Looking for a word? Use the [Glossary](Glossary) or [search the wiki](https://github.com/keganacummings-source/V6-TURBZ/search?type=wikis&q=).*
+*Built from the game's own data on 2026-11-02 (commit `bd9a874`). Tables update automatically every time the game changes. Looking for a word? Use the [Glossary](Glossary) or [search the wiki](https://github.com/keganacummings-source/V6-TURBZ/search?type=wikis&q=).*
